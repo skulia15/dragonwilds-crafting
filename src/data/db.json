@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-11-23T18:11:38.845Z",
+	"fetchedAt": "2026-11-30T19:16:14.771Z",
 	"categories": [
 		{
 			"slug": "weapons",
@@ -3532,7 +3532,7 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "A brutal weapon crafted from the spine of a terrifying Abyssal Demon.",
-			"extract": "The abyssal whip is a power level 7 one-handed masterwork melee weapon that can be created at a blacksmith's bench. To create this, it requires the Abysmal Whip to be wielded when interacting with a dragonkin statue near the Fight Cave. It is located directly North, in the lava.",
+			"extract": "The abyssal whip is a power level 7 one-handed masterwork melee weapon that can be created at a blacksmith's bench. To learn the recipe, players must interact with a dragonkin statue near the Fight Cave with the Abysmal Whip in their inventory.\n\nThe statue is located directly north of the Fight Cave entrance, partially submerged in lava.",
 			"recipes": [
 				{
 					"outputLabel": "Abyssal Whip",
@@ -6720,7 +6720,7 @@
 			"type": "Trinket",
 			"category": "jewellery",
 			"description": "",
-			"extract": "The amulet of glory is an amulet that boosts melee, magic, and ranged critical damage while also increasing defence. While worn, the amulet provides an additional +5 defence to all combat styles, a 12.5% increase to melee and magic damage, and a 15% increase to ranged critical damage.\nTo unlock the recipe, players must find and study the commemorative coin vestige.",
+			"extract": "The amulet of glory is an amulet that boosts all melee and magic damage by 12.5%, boosts ranged critical damage by 15%, and provides +5 defence to all combat styles.\nTo unlock the recipe, players must study the commemorative coin vestige, which is a drop from red dragons in Umbral Sands.",
 			"recipes": [
 				{
 					"outputLabel": "Amulet of Glory",
@@ -17896,6 +17896,11 @@
 					"seller": "Fishy Facade",
 					"cost": 15,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 15,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -17923,6 +17928,11 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
+					"cost": 15,
+					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
 					"cost": 15,
 					"currency": "Penguin Coin"
 				}
@@ -28861,6 +28871,11 @@
 					"seller": "Fishy Facade",
 					"cost": 15,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 15,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -36750,7 +36765,7 @@
 			"type": "Bolt",
 			"category": "materials",
 			"description": "Rune bolts infused with magical energy and a diamond tip. Their targets rarely appreciate the distinction. Has a chance to pierce through several enemies at once.",
-			"extract": "Enchanted rune bolts are a power level 8 ammunition crafted at a fletching bench. It has a 15% chance to increase critical hit damage by 20% for that shot on a successful hit. When the special effect activates, the shot also pierces enemies. Despite being power level 8, these bolts deal the same base damage as Enchanted Adamant Bolts.",
+			"extract": "Enchanted rune bolts are a power level 8 ammunition crafted at a fletching bench. It has a 15% chance to increase critical hit damage by 20% for that shot on a successful hit. When the special effect activates, the shot also pierces enemies.",
 			"recipes": [
 				{
 					"outputLabel": "Enchanted Rune Bolt",
@@ -75185,6 +75200,11 @@
 					"seller": "Fishy Facade",
 					"cost": 8,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 8,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -75212,6 +75232,11 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
+					"cost": 7,
+					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
 					"cost": 7,
 					"currency": "Penguin Coin"
 				}
@@ -76215,6 +76240,11 @@
 					"seller": "Fishy Facade",
 					"cost": 15,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 15,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -77003,6 +77033,11 @@
 					"seller": "Fishy Facade",
 					"cost": 1,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 1,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -77030,6 +77065,11 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
+					"cost": 5,
+					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
 					"cost": 5,
 					"currency": "Penguin Coin"
 				}
@@ -77061,6 +77101,11 @@
 					"seller": "Fishy Facade",
 					"cost": 50,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 50,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -77088,6 +77133,11 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
+					"cost": 5,
+					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
 					"cost": 5,
 					"currency": "Penguin Coin"
 				}
@@ -77777,6 +77827,11 @@
 					"seller": "Fishy Facade",
 					"cost": 10,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 10,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -77938,6 +77993,11 @@
 					"seller": "Fishy Facade",
 					"cost": 3,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 3,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -77965,6 +78025,11 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
+					"cost": 10,
+					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
 					"cost": 10,
 					"currency": "Penguin Coin"
 				}
@@ -77996,6 +78061,11 @@
 					"seller": "Fishy Facade",
 					"cost": 10,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 10,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -78025,6 +78095,11 @@
 					"seller": "Fishy Facade",
 					"cost": 10,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 10,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -78052,6 +78127,11 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
+					"cost": 10,
+					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
 					"cost": 10,
 					"currency": "Penguin Coin"
 				}
@@ -78115,6 +78195,11 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
+					"cost": 5,
+					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
 					"cost": 5,
 					"currency": "Penguin Coin"
 				}
@@ -79769,7 +79854,7 @@
 			"icon": "Prestigious Prototype.png",
 			"type": "Vestige",
 			"category": "vestiges",
-			"description": "",
+			"description": "Perhaps you could learn something from it.",
 			"extract": "Prestigious Prototype is a vestige that unlocks the Penguin Cape.\nThe vestige can be obtained through Façade's Front for 30Penguin Coins.",
 			"recipes": [],
 			"usedIn": [],
@@ -79779,10 +79864,15 @@
 					"seller": "Fishy Facade",
 					"cost": 30,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 30,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
-			"weight": null,
+			"weight": 0,
 			"power": null,
 			"stats": [
 				{
@@ -90959,6 +91049,11 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
+					"cost": 30,
+					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
 					"cost": 30,
 					"currency": "Penguin Coin"
 				}
@@ -110796,6 +110891,11 @@
 					"seller": "Fishy Facade",
 					"cost": 15,
 					"currency": "Penguin Coin"
+				},
+				{
+					"seller": "Penguin Coin",
+					"cost": 15,
+					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -122197,7 +122297,7 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "Made in the style of an ancient axe often found in the hands of zombies, it is capable of dealing both Crush and Slash damage at the same time. There seems to be more to this axe though...",
-			"extract": "The zombie axe is a power level 5 one-handed melee weapon that can be crafted at a blacksmith's bench. The axe and its recipe are received by completing Doric's Quest. It can be ascended at the mystic forge using ascension cores.\nIts special effect is that it deals both crush and slash damage simultaneously. Both damage types are taken into account when considering monsters' weaknesses and resistances. This weapon is effective against enemies that are weak to crush but not resistant to slash (including vault guardians, putrid rats, garou thanes, skeletal marauders, and skeletal necromancers). However, against enemies that are weak to crush but resistant to slash damage (including skeletal hoplites, zogres, black knight guardians, black knight warriors, and the black knight titan), this weapon will deal slightly less damage to them because resistances lower damage (-33%) more than weaknesses increase it (+25%). Note that this damage is additive rather than multiplicative, unlike other damage modifiers (i.e. it will lower damage by a factor of 0.92 rather than 0.8375).\nThis weapon has a higher base damage than other similar one-handed crush weapons, but that benefit is lost against enemies that are also resistant to slash, making Skullsplitter with its +15% critical strike chance more valuable. This weapon also uses the mace moveset, which hits slower than the sword, scimitar, or whip move set, therefore against enemies that are weak to slash but not resistant to crush (including abyssal demons, lost souls, zombies, Zamorakian acolytes, and mages of zamorak), weapons like the black sword, Imaru's talon, or abyssal whip may be better choices.",
+			"extract": "The zombie axe is a power level 5 one-handed melee weapon that can be crafted at a blacksmith's bench. The axe and its recipe are received by completing Doric's Quest. It can be ascended at the mystic forge using ascension cores.\nIts special effect is that it deals both crush and slash damage simultaneously. Both damage types are taken into account when considering monsters' weaknesses and resistances. This weapon is effective against enemies that are weak to crush but not resistant to slash (including vault guardians, putrid rats, garou thanes, skeletal marauders, and skeletal necromancers). However, against enemies that are weak to crush but resistant to slash damage (including skeletal hoplites, zogres, black knight guardians, black knight warriors, and the black knight titan), this weapon will deal slightly less damage to them because resistances lower damage (-33%) more than weaknesses increase it (+25%). Note that this damage is additive rather than multiplicative, unlike other damage modifiers (i.e. it will lower damage by a factor of 0.92 rather than 0.8375).\nThis weapon has a higher base damage than other similar one-handed crush weapons, but that benefit is lost against enemies that are also resistant to slash. This weapon also uses the mace moveset, which hits slower than the sword, scimitar, or whip move set, therefore against enemies that are weak to slash but not resistant to crush (including abyssal demons, lost souls, zombies, Zamorakian acolytes, and mages of zamorak), weapons like the black sword, Imaru's talon, or abyssal whip may be better choices.",
 			"recipes": [
 				{
 					"outputLabel": "Zombie Axe",
