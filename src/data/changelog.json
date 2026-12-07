@@ -1,5 +1,148 @@
 [
 	{
+		"date": "2026-12-07",
+		"added": [
+			{
+				"slug": "penguin-statue-01",
+				"name": "Penguin Statue 01"
+			},
+			{
+				"slug": "penguin-tapestry",
+				"name": "Penguin Tapestry"
+			},
+			{
+				"slug": "plan-coiled-desert-rope",
+				"name": "PLAN: Coiled Desert Rope"
+			},
+			{
+				"slug": "plan-desert-vase-collection-01",
+				"name": "PLAN: Desert Vase Collection 01"
+			},
+			{
+				"slug": "plan-desert-vase-collection-02",
+				"name": "PLAN: Desert Vase Collection 02"
+			},
+			{
+				"slug": "plan-desert-vase-collection-03",
+				"name": "PLAN: Desert Vase Collection 03"
+			},
+			{
+				"slug": "plan-desert-vase-collection-04",
+				"name": "PLAN: Desert Vase Collection 04"
+			},
+			{
+				"slug": "plan-dowdun-postbox",
+				"name": "PLAN: Dowdun Postbox"
+			},
+			{
+				"slug": "plan-large-desert-vase",
+				"name": "PLAN: Large Desert Vase"
+			},
+			{
+				"slug": "plan-medium-desert-vase",
+				"name": "PLAN: Medium Desert Vase"
+			},
+			{
+				"slug": "plan-moon-garou-armchair",
+				"name": "PLAN: Moon Garou Armchair"
+			},
+			{
+				"slug": "plan-moon-garou-carpet-01",
+				"name": "PLAN: Moon Garou Carpet 01"
+			},
+			{
+				"slug": "plan-moon-garou-carpet-02",
+				"name": "PLAN: Moon Garou Carpet 02"
+			},
+			{
+				"slug": "plan-moon-garou-chair-01",
+				"name": "PLAN: Moon Garou Chair 01"
+			},
+			{
+				"slug": "plan-moon-garou-chair-02",
+				"name": "PLAN: Moon Garou Chair 02"
+			},
+			{
+				"slug": "plan-moon-garou-sunshade-01",
+				"name": "PLAN: Moon Garou Sunshade 01"
+			},
+			{
+				"slug": "plan-moon-garou-sunshade-02",
+				"name": "PLAN: Moon Garou Sunshade 02"
+			},
+			{
+				"slug": "plan-moon-garou-table-01",
+				"name": "PLAN: Moon Garou Table 01"
+			},
+			{
+				"slug": "plan-moon-garou-table-02",
+				"name": "PLAN: Moon Garou Table 02"
+			},
+			{
+				"slug": "plan-rolled-moon-garou-carpet-01",
+				"name": "PLAN: Rolled Moon Garou Carpet 01"
+			},
+			{
+				"slug": "plan-rolled-moon-garou-carpet-02",
+				"name": "PLAN: Rolled Moon Garou Carpet 02"
+			},
+			{
+				"slug": "plan-small-desert-vase",
+				"name": "PLAN: Small Desert Vase"
+			},
+			{
+				"slug": "plan-standing-moon-garou-carpet-01",
+				"name": "PLAN: Standing Moon Garou Carpet 01"
+			},
+			{
+				"slug": "plan-standing-moon-garou-carpet-02",
+				"name": "PLAN: Standing Moon Garou Carpet 02"
+			},
+			{
+				"slug": "plan-umbral-postbox",
+				"name": "PLAN: Umbral Postbox"
+			},
+			{
+				"slug": "polar-bear-tapestry",
+				"name": "Polar Bear Tapestry"
+			},
+			{
+				"slug": "scarecrows-treasure-map-1",
+				"name": "Scarecrow's Treasure Map 1"
+			},
+			{
+				"slug": "scarecrows-treasure-map-2",
+				"name": "Scarecrow's Treasure Map 2"
+			},
+			{
+				"slug": "scarecrows-treasure-map-3",
+				"name": "Scarecrow's Treasure Map 3"
+			}
+		],
+		"removed": [
+			"Brynmoor Lake Flora Tapestry",
+			"Mucher's Basket"
+		],
+		"changed": [
+			{
+				"slug": "desert-vase-collection-01",
+				"name": "Desert Vase Collection 01"
+			},
+			{
+				"slug": "desert-vase-collection-03",
+				"name": "Desert Vase Collection 03"
+			},
+			{
+				"slug": "desert-vase-collection-04",
+				"name": "Desert Vase Collection 04"
+			},
+			{
+				"slug": "large-desert-vase",
+				"name": "Large Desert Vase"
+			}
+		]
+	},
+	{
 		"date": "2026-11-23",
 		"added": [
 			{

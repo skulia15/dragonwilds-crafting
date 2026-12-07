@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-11-30T19:16:14.771Z",
+	"fetchedAt": "2026-12-07T19:36:17.709Z",
 	"categories": [
 		{
 			"slug": "weapons",
@@ -58,7 +58,7 @@
 		{
 			"slug": "materials",
 			"name": "Materials",
-			"count": 374,
+			"count": 412,
 			"craftable": 85
 		},
 		{
@@ -88,8 +88,8 @@
 		{
 			"slug": "buildings",
 			"name": "Buildings & Decor",
-			"count": 515,
-			"craftable": 515
+			"count": 516,
+			"craftable": 516
 		},
 		{
 			"slug": "seeds",
@@ -100,7 +100,7 @@
 		{
 			"slug": "quest",
 			"name": "Quest Items",
-			"count": 52,
+			"count": 54,
 			"craftable": 6
 		},
 		{
@@ -118,7 +118,7 @@
 		{
 			"slug": "vestiges",
 			"name": "Vestiges",
-			"count": 131,
+			"count": 117,
 			"craftable": 0
 		}
 	],
@@ -3276,7 +3276,7 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "It's... not quite finished.",
-			"extract": "The abysmal whip is a power level 4 one-handed melee weapon that can be created at a blacksmith's bench. The recipe, Abyssal Remains, can be acquired by killing an Abyssal Demon. It can be ascended at a mystic forge with ascension cores. Note, if you ascend the Abysmal Whip to power level 8, and upgrade it to the Abyssal Whip, it will be brought down to Power Level 7.\nThis weapon's special effect is that regular attacks also build up bleed, and after five rapid hits, it will proc 28 damage at power level 4 and 40 damage at power level 7, despite only listing 25 for each. As this weapon deals slash damage, compared to swords, its attacks are slightly slower but slightly harder; however, its forward lunge distance is much shorter, and since enemies are knocked back significantly by most attacks, they will often be knocked out of this weapon's combos. It also does not have increased block without a shield compared to other similar weapons.",
+			"extract": "The abysmal whip is a power level 4 one-handed melee weapon that can be created at a blacksmith's bench. The recipe, Abyssal Remains, can be acquired by killing an Abyssal Demon. It can be ascended at a mystic forge with ascension cores. If you ascend the Abysmal Whip to power level 8, and upgrade it to the Abyssal Whip, it will be brought down to Power Level 7.\nThis weapon's special effect is that regular attacks also build up bleed, and after five rapid hits, it will proc 28 damage at power level 4 and 40 damage at power level 7, despite only listing 25 for each. As this weapon deals slash damage, compared to swords, its attacks are slightly slower but slightly harder; however, its forward lunge distance is much shorter, and since enemies are knocked back significantly by most attacks, they will often be knocked out of this weapon's combos. It also does not have increased block without a shield compared to other similar weapons.",
 			"recipes": [
 				{
 					"outputLabel": "Abysmal Whip",
@@ -3537,10 +3537,7 @@
 				{
 					"outputLabel": "Abyssal Whip",
 					"outputQty": 1,
-					"requires": {
-						"label": "Abyssal Whip",
-						"slug": "abyssal-whip"
-					},
+					"requires": null,
 					"skills": [
 						{
 							"name": "Artisan",
@@ -3623,7 +3620,7 @@
 				},
 				{
 					"label": "Special effect",
-					"value": "* '''Abyssal Snare''' (50) Launches DEMONIC ENERGY that homes in on a target, dealing DAMAGE and KNOCKING them DOWN * '''Barbed Attacks'''' build up Bleed on Enemies. (25) * '''Reckless''' Can only BLOCK using UNARMED BLOCK"
+					"value": "* '''Abyssal Snare''' (50) Launches DEMONIC ENERGY that homes in on a target, dealing DAMAGE and KNOCKING them DOWN * '''Barbed Attacks''' build up Bleed on Enemies. (25) * '''Reckless''' Can only BLOCK using UNARMED BLOCK"
 				}
 			]
 		},
@@ -10190,7 +10187,6 @@
 				"bronze-arrow",
 				"bronze-logging-axe",
 				"brynmoor-hills-tapestry",
-				"brynmoor-lake-flora-tapestry",
 				"brynmoor-lake-tapestry",
 				"brynmoor-swamp-night-tapestry",
 				"brynmoor-swamp-tapestry",
@@ -10273,7 +10269,9 @@
 				"open-wooden-barrel",
 				"outer-corner-45-stairs",
 				"padded-cloth-bin",
+				"penguin-tapestry",
 				"pioneers-tapestry",
+				"polar-bear-tapestry",
 				"postbox",
 				"pots-on-a-bench",
 				"pottery-wheel",
@@ -10491,6 +10489,11 @@
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "12–24",
 					"rarity": "20/100"
+				},
+				{
+					"source": "Ash Sapling",
+					"qty": "1",
+					"rarity": "Always"
 				}
 			],
 			"shops": [
@@ -11351,7 +11354,7 @@
 			"icon": "Ava's Accumulator.png",
 			"type": "Basic Item",
 			"category": "materials",
-			"description": "A bagged chicken ready to serve you, magnet in claw. \n\nIncreases Arrow Recovery Chance and automatically picks up recovered arrows.",
+			"description": "A bagged chicken ready to serve you, magnet in claw. <br><br> Increases Arrow Recovery Chance and automatically picks up recovered arrows.",
 			"extract": "Ava's accumulator is an armour item equipped in the cape slot. It is a reward from Animal Magnetism, and additional ones can also be crafted via the Armour Bench after the quest. Ava's accumulator adds a 10% chance of recovering arrows when worn. It will not recover spectral arrows of any kind.",
 			"recipes": [
 				{
@@ -13377,15 +13380,15 @@
 			"stats": [
 				{
 					"label": "Melee defence",
-					"value": "2"
+					"value": "+2"
 				},
 				{
 					"label": "Ranged defence",
-					"value": "2"
+					"value": "+2"
 				},
 				{
 					"label": "Magic defence",
-					"value": "2"
+					"value": "+2"
 				}
 			]
 		},
@@ -16445,7 +16448,7 @@
 			"name": "Blurite Bar",
 			"wiki": "Blurite Bar",
 			"icon": "Blurite Bar.png",
-			"type": "Basic Item",
+			"type": "Processed Material",
 			"category": "bars",
 			"description": "A rare bar of refined blurite, thought to be a myth.",
 			"extract": "A blurite bar can be made in a furnace by smelting three blurite ore. This bar is used in the smithing anvil to create blurite limbs for a blurite crossbow and make the blurite bolts in the fletching bench.",
@@ -17896,11 +17899,6 @@
 					"seller": "Fishy Facade",
 					"cost": 15,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 15,
-					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -17928,11 +17926,6 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
-					"cost": 15,
-					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
 					"cost": 15,
 					"currency": "Penguin Coin"
 				}
@@ -18107,7 +18100,7 @@
 			"name": "Bronze Bar",
 			"wiki": "Bronze Bar",
 			"icon": "Bronze Bar.png",
-			"type": "Basic Item",
+			"type": "Processed Material",
 			"category": "bars",
 			"description": "A versatile crafting material, smelted from bars of copper and tin.",
 			"extract": "A bronze bar is a material used to craft weapons and armour. It is created by smelting 3 copper ore and 3 tin ore at a furnace. \nReceiving the bronze bar in the player's inventory will unlock the following:\n\nLoom\nSawmill\nBlacksmith's bench\nArmour bench\nMystic forge\nTanner's kit",
@@ -18662,7 +18655,7 @@
 			"type": "Arrow",
 			"category": "ammunition",
 			"description": "Burning arrows with tips forged from bronze coated in fire oil.",
-			"extract": "Bronze fire arrows are bronze arrows with fire oil applied with level 45 Ranged. Targets that are hit by a bronze fire arrow will be inflicted with the burning debuff, damaging the enemy by 5% of their max health for six seconds. Like other fire arrows, the icon will have a fire icon placed on the top right of the arrow to distinguish itself from regular arrows.",
+			"extract": "Bronze fire arrows are bronze arrows with fire oil applied with level 45 Ranged. Targets that are hit by a bronze fire arrow will be inflicted with the Burning debuff, damaging the enemy by 5% of their max health for six seconds. Like other fire arrows, the icon will have a fire icon placed on the top right of the arrow to distinguish itself from regular arrows.",
 			"recipes": [
 				{
 					"outputLabel": "Bronze Fire Arrow",
@@ -20051,7 +20044,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Brynmoor Hills Tapestry is a decoration.",
+			"extract": "Brynmoor Hills Tapestry is a decoration that is part of the Deluxe Edition DLC.",
 			"recipes": [
 				{
 					"outputLabel": "Brynmoor Hills Tapestry",
@@ -20060,7 +20053,7 @@
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 20
 						}
 					],
 					"materials": [
@@ -20093,55 +20086,6 @@
 			"stats": []
 		},
 		{
-			"slug": "brynmoor-lake-flora-tapestry",
-			"name": "Brynmoor Lake Flora Tapestry",
-			"wiki": "Brynmoor Lake Flora Tapestry",
-			"icon": "Brynmoor Lake Flora Tapestry.png",
-			"type": null,
-			"category": "buildings",
-			"description": "",
-			"extract": "The Brynmoor Lake Flora Tapestry is a decoration.",
-			"recipes": [
-				{
-					"outputLabel": "Brynmoor Lake Flora Tapestry",
-					"outputQty": 1,
-					"requires": null,
-					"skills": [
-						{
-							"name": "Construction",
-							"xp": 0
-						}
-					],
-					"materials": [
-						{
-							"label": "Coarse Thread",
-							"qty": 4,
-							"icon": "Coarse Thread.png",
-							"slug": "coarse-thread"
-						},
-						{
-							"label": "Ash Logs",
-							"qty": 2,
-							"icon": "Ash Logs.png",
-							"slug": "ash-logs"
-						}
-					],
-					"id": "00e2b67e92",
-					"station": {
-						"name": "Build Menu",
-						"slug": null
-					}
-				}
-			],
-			"usedIn": [],
-			"drops": [],
-			"shops": [],
-			"unlockedBy": [],
-			"weight": null,
-			"power": null,
-			"stats": []
-		},
-		{
 			"slug": "brynmoor-lake-tapestry",
 			"name": "Brynmoor Lake Tapestry",
 			"wiki": "Brynmoor Lake Tapestry",
@@ -20149,7 +20093,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Brynmoor Lake Tapestry is a decoration.",
+			"extract": "Brynmoor Lake Tapestry is a decoration that is part of the Deluxe Edition DLC.",
 			"recipes": [
 				{
 					"outputLabel": "Brynmoor Lake Tapestry",
@@ -20158,7 +20102,7 @@
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 20
 						}
 					],
 					"materials": [
@@ -20198,7 +20142,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Brynmoor Swamp Night Tapestry is a decoration.",
+			"extract": "Brynmoor Swamp Night Tapestry is a decoration that is part of the Deluxe Edition DLC.",
 			"recipes": [
 				{
 					"outputLabel": "Brynmoor Swamp Night Tapestry",
@@ -20247,7 +20191,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Brynmoor Swamp Tapestry is a decoration.",
+			"extract": "Brynmoor Swamp Tapestry is a decoration that is part of the Deluxe Edition DLC.",
 			"recipes": [
 				{
 					"outputLabel": "Brynmoor Swamp Tapestry",
@@ -20256,7 +20200,7 @@
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 20
 						}
 					],
 					"materials": [
@@ -20296,7 +20240,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Brynmoor Swamp Toxic Tapestry is a decoration.",
+			"extract": "Brynmoor Swamp Toxic Tapestry is a decoration that is part of the Deluxe Edition DLC.",
 			"recipes": [
 				{
 					"outputLabel": "Brynmoor Swamp Toxic Tapestry",
@@ -20305,7 +20249,7 @@
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 20
 						}
 					],
 					"materials": [
@@ -20345,7 +20289,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "The Brynmoor Valley Tapestry is a decoration unlocked by those who purchased the Deluxe Edition or Deluxe Edition Upgrade.",
+			"extract": "The Brynmoor Valley Tapestry is a decoration that is part of the Deluxe Edition DLC.",
 			"recipes": [
 				{
 					"outputLabel": "Brynmoor Valley Tapestry",
@@ -20354,7 +20298,7 @@
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 20
 						}
 					],
 					"materials": [
@@ -20454,7 +20398,7 @@
 			"icon": "Bundle of Undead Twigs.png",
 			"type": "Quest Item",
 			"category": "quest",
-			"description": "[[Manktongue]] needs these undead twigs to make [[Ava's accumulator]]",
+			"description": "Manktongue needs these undead twigs to make Ava's Accumulator.",
 			"extract": "A bundle of undead twigs is a quest item obtained during the quest Animal Magnetism. The item is acquired upon interacting with the \"red\" undead tree in the middle of Bloodblight Swamp, near the abyssal demon.",
 			"recipes": [],
 			"usedIn": [],
@@ -20463,7 +20407,12 @@
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
-			"stats": []
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
 		},
 		{
 			"slug": "bunny-cactus-seeds",
@@ -24199,7 +24148,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "A chair is a type of furniture that is unlocked after creating ash planks. Players can place decorations and can also sit on top of the chair. If used at night, players will recieve the message \"Resting. Waiting for 1/1 Players to Sleep.\" and allow others to skip to daytime IF playing Multiplayer and someone else uses a bed while sitting in the chair; if used during the day, players will sit down and slowly regain their rest meter over time.",
+			"extract": "A chair is a type of furniture that is unlocked after creating ash planks. Players can place decorations and can also sit on top of the chair. \nIf used at night, players will receive the message \"Resting. Waiting for 1/1 Players to Sleep.\" and allow others to skip to daytime in Multiplayer. If used during the day, players will slowly regain their rest meter over time at the same rate as sleeping during the day.",
 			"recipes": [
 				{
 					"outputLabel": "Chair",
@@ -25614,6 +25563,7 @@
 				"desert-vase-collection-02",
 				"desert-vase-collection-03",
 				"desert-vase-collection-04",
+				"large-desert-vase",
 				"lesser-antipoison-potion",
 				"lesser-attack-potion",
 				"lesser-focused-agility-potion",
@@ -26253,7 +26203,6 @@
 				"brewing-cauldron",
 				"bronze-logging-axe",
 				"brynmoor-hills-tapestry",
-				"brynmoor-lake-flora-tapestry",
 				"brynmoor-lake-tapestry",
 				"brynmoor-swamp-night-tapestry",
 				"brynmoor-swamp-tapestry",
@@ -26298,8 +26247,11 @@
 				"mystic-forge",
 				"penguin-body",
 				"penguin-legs",
+				"penguin-statue-01",
+				"penguin-tapestry",
 				"pescaling-amulet",
 				"pioneers-tapestry",
+				"polar-bear-tapestry",
 				"pottery-wheel",
 				"rough-cloth",
 				"simple-rug",
@@ -26461,12 +26413,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Coiled desert rope",
+			"extract": "Coiled desert rope is a building piece unlocked by studying PLAN: Coiled Desert Rope.",
 			"recipes": [
 				{
 					"outputLabel": "Coiled Desert Rope",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Coiled Desert Rope",
+						"slug": "plan-coiled-desert-rope"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -28871,11 +28826,6 @@
 					"seller": "Fishy Facade",
 					"cost": 15,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 15,
-					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -31048,12 +30998,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Desert vase collection 01",
+			"extract": "Desert vase collection 01 is a building piece unlocked by studying PLAN: Desert Vase Collection 01.",
 			"recipes": [
 				{
 					"outputLabel": "Desert Vase Collection 01",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Desert Vase Collection 01",
+						"slug": "plan-desert-vase-collection-01"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -31063,12 +31016,12 @@
 					"materials": [
 						{
 							"label": "Clay Vessel",
-							"qty": 1,
+							"qty": 6,
 							"icon": "Clay Vessel.png",
 							"slug": "clay-vessel"
 						}
 					],
-					"id": "2efd3f0bda",
+					"id": "82fca96131",
 					"station": {
 						"name": "Build Menu",
 						"slug": null
@@ -31091,12 +31044,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Desert vase collection 02",
+			"extract": "Desert vase collection 02 is a building piece unlocked by studying PLAN: Desert Vase Collection 02.",
 			"recipes": [
 				{
 					"outputLabel": "Desert Vase Collection 02",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Desert Vase Collection 02",
+						"slug": "plan-desert-vase-collection-02"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -31134,12 +31090,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Desert vase collection 03",
+			"extract": "Desert vase collection 03 is a building piece unlocked by studying PLAN: Desert Vase Collection 03.",
 			"recipes": [
 				{
 					"outputLabel": "Desert Vase Collection 03",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Desert Vase Collection 03",
+						"slug": "plan-desert-vase-collection-03"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -31149,12 +31108,12 @@
 					"materials": [
 						{
 							"label": "Clay Vessel",
-							"qty": 1,
+							"qty": 6,
 							"icon": "Clay Vessel.png",
 							"slug": "clay-vessel"
 						}
 					],
-					"id": "59f9ee8257",
+					"id": "b9ad8e66a0",
 					"station": {
 						"name": "Build Menu",
 						"slug": null
@@ -31177,12 +31136,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Desert vase collection 04",
+			"extract": "Desert vase collection 04 is a building piece unlocked by studying PLAN: Desert Vase Collection 04.",
 			"recipes": [
 				{
 					"outputLabel": "Desert Vase Collection 04",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Desert Vase Collection 04",
+						"slug": "plan-desert-vase-collection-04"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -31192,12 +31154,12 @@
 					"materials": [
 						{
 							"label": "Clay Vessel",
-							"qty": 1,
+							"qty": 38,
 							"icon": "Clay Vessel.png",
 							"slug": "clay-vessel"
 						}
 					],
-					"id": "4f561b984c",
+					"id": "9e3d57bb2f",
 					"station": {
 						"name": "Build Menu",
 						"slug": null
@@ -31821,7 +31783,7 @@
 			"type": "Ranged Weapon",
 			"category": "weapons",
 			"description": "The signature weapon of the Dorgeshuun Goblin tribe. It fires Bone bolts and is surprisingly well made!",
-			"extract": "The dorgeshuun crossbow is a power level 5 crossbow that can be crafted at a fletching bench. The recipe is unlocked from the quest Even More Restless Ghosts. It can be ascended at a mystic forge using ascension cores.\nIts special effect is a hidden -25% Reload Duration, making it reload faster than other crossbows. It also can only fire bone bolts, which can similarly only be fired from this crossbow. Unlike other crossbows and bolts that split the damage between them, all of it is on the crossbow. This is to ensure that the weapon ascends correctly, and isn't forced to use weaker bolts than other crossbows. The bone bolts additionally build bleed, and with three hits in a short time, deal 40 damage. This damage does not scale with power level.\nExcluding the bleed damage from the bone bolts, this weapon has the same base damage, reload speed, and durability as the blurite crossbow at similar power levels. With that in mind, the choice comes down to what bolts are desired, particularly enchanted bolts, as the difference is entirely down to their effects. The shadow crossbow is a notable mention as it can squeeze more damage out of enchanted bolts with +15% weakpoint damage, but it does so far slower than this or the blurite crossbow.",
+			"extract": "The dorgeshuun crossbow is a power level 5 crossbow that can be crafted at a fletching bench. The recipe is unlocked from the quest Even More Restless Ghosts. It can be ascended at a mystic forge using ascension cores.\nIts special effect is a hidden -25% Reload Duration, making it reload faster than other crossbows. It also can only fire bone bolts, which can similarly only be fired from this crossbow. Unlike other crossbows and bolts that split the damage between them, all of it is on the crossbow. This is to ensure that the weapon ascends correctly, and isn't forced to use weaker bolts than other crossbows. The bone bolts additionally build Bleed, and with three hits in a short time, deal 40 damage. This damage does not scale with power level.\nExcluding the bleed damage from the bone bolts, this weapon has the same base damage, reload speed, and durability as the blurite crossbow at similar power levels. With that in mind, the choice comes down to what bolts are desired, particularly enchanted bolts, as the difference is entirely down to their effects. The shadow crossbow is a notable mention as it can squeeze more damage out of enchanted bolts with +15% weakpoint damage, but it does so far slower than this or the blurite crossbow.",
 			"recipes": [
 				{
 					"outputLabel": "Dorgeshuun Crossbow",
@@ -32023,7 +31985,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Dowdun Reach Approach Tapestry is a decoration.",
+			"extract": "Dowdun Reach Approach Tapestry is a decoration that is part of the Deluxe Edition DLC.",
 			"recipes": [
 				{
 					"outputLabel": "Dowdun Reach Approach Tapestry",
@@ -32032,7 +31994,7 @@
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 20
 						}
 					],
 					"materials": [
@@ -32146,7 +32108,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Dowdun Reach Courtyard Tapestry is a decoration.",
+			"extract": "Dowdun Reach Courtyard Tapestry is a decoration that is part of the Deluxe Edition DLC.",
 			"recipes": [
 				{
 					"outputLabel": "Dowdun Reach Courtyard Tapestry",
@@ -32155,7 +32117,7 @@
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 20
 						}
 					],
 					"materials": [
@@ -36004,7 +35966,6 @@
 			"usedIn": [
 				"enchanted-steel-bolts",
 				"fellhollow-spectral-magpie-perch",
-				"muchers-basket",
 				"munchers-basket",
 				"sacred-oil",
 				"shroud-of-noggin",
@@ -38823,7 +38784,6 @@
 			],
 			"usedIn": [
 				"ascension-core",
-				"muchers-basket",
 				"munchers-basket",
 				"necromancers-crown",
 				"necromancers-robe-bottom",
@@ -44175,7 +44135,7 @@
 			"type": "Quest Item",
 			"category": "quest",
 			"description": "A cake requested by Slopfinger, made by you, and intended for Manktongue.",
-			"extract": "The Glorious Cake is a quest item made exclusively at the Goblin Stove during the Cook's Assistant quest.\nThis item is required for the following quests:\n\nCook's Assistant",
+			"extract": "The Glorious Cake is a quest item made exclusively at the Goblin Stove during the Cook's Assistant quest.",
 			"recipes": [
 				{
 					"outputLabel": "Glorious Cake",
@@ -44218,9 +44178,14 @@
 			"drops": [],
 			"shops": [],
 			"unlockedBy": [],
-			"weight": null,
+			"weight": 0,
 			"power": null,
-			"stats": []
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
 		},
 		{
 			"slug": "goblin-swingslash",
@@ -44451,7 +44416,7 @@
 			"name": "Gold Bar",
 			"wiki": "Gold Bar",
 			"icon": "Gold Bar.png",
-			"type": "Basic Item",
+			"type": "Processed Material",
 			"category": "bars",
 			"description": "A precious metal found in the deepest parts of Ghornfell; used for crafting valuable items.",
 			"extract": "A gold bar is a component of making a variety of armour. Gold bars are used for making dragonkin mage and wild archer armour.",
@@ -55867,20 +55832,30 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Large desert vase",
+			"extract": "Large desert vase is a building piece unlocked by studying PLAN: Large Desert Vase.",
 			"recipes": [
 				{
 					"outputLabel": "Large Desert Vase",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Large Desert Vase",
+						"slug": "plan-large-desert-vase"
+					},
 					"skills": [
 						{
 							"name": "Construction",
 							"xp": 0
 						}
 					],
-					"materials": [],
-					"id": "1785e3b335",
+					"materials": [
+						{
+							"label": "Clay Vessel",
+							"qty": 3,
+							"icon": "Clay Vessel.png",
+							"slug": "clay-vessel"
+						}
+					],
+					"id": "9f68498df6",
 					"station": {
 						"name": "Build Menu",
 						"slug": null
@@ -57895,8 +57870,8 @@
 					"requires": null,
 					"skills": [
 						{
-							"name": "Artisan",
-							"xp": 0
+							"name": "Magic",
+							"xp": 34
 						}
 					],
 					"materials": [
@@ -59186,6 +59161,16 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "5–10",
 					"rarity": "1/17.8"
+				},
+				{
+					"source": "Magic Tree Stump",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Magic Sapling",
+					"qty": "1",
+					"rarity": "Always"
 				}
 			],
 			"shops": [],
@@ -59391,6 +59376,11 @@
 					"source": "Magic Tree",
 					"qty": "1",
 					"rarity": "Unknown"
+				},
+				{
+					"source": "Magic Tree Stump",
+					"qty": "1",
+					"rarity": "Always"
 				}
 			],
 			"shops": [],
@@ -59466,7 +59456,7 @@
 			"type": "Quest Item",
 			"category": "quest",
 			"description": "A Magnet smithed by Pulpknuckle.",
-			"extract": "Magnet  is a quest item required for Animal Magnetism, which is created by giving an iron bar and 5 law runes to Pulpknuckle.",
+			"extract": "A magnet  is a quest item required for Animal Magnetism, which is created by giving an iron bar and 5 law runes to Pulpknuckle.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
@@ -59672,6 +59662,16 @@
 					"source": "Maple Tree",
 					"qty": "28",
 					"rarity": "Always"
+				},
+				{
+					"source": "Maple Stump",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Maple Sapling",
+					"qty": "1",
+					"rarity": "Always"
 				}
 			],
 			"shops": [
@@ -59854,6 +59854,11 @@
 					"source": "Maple Tree",
 					"qty": "1",
 					"rarity": "50/100"
+				},
+				{
+					"source": "Maple Stump",
+					"qty": "1",
+					"rarity": "1/2"
 				}
 			],
 			"shops": [
@@ -62907,12 +62912,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Medium desert vase",
+			"extract": "Medium desert vase is a building piece unlocked by studying PLAN: Medium Desert Vase.",
 			"recipes": [
 				{
 					"outputLabel": "Medium Desert Vase",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Medium Desert Vase",
+						"slug": "plan-medium-desert-vase"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -66732,12 +66740,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "A Moon Garou armchair is a type of furniture. Players can place decorations and can also sit on top of the chair.",
+			"extract": "Moon Garou armchair is a building piece unlocked by studying PLAN: Moon Garou Armchair. Players can place decorations and can also sit on top of the armchair to regain their rest over time. This rate is similar to sleeping during the day on their bed or bed roll.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Armchair",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Moon Garou Armchair",
+						"slug": "plan-moon-garou-armchair"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -66833,12 +66844,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Moon Garou carpet 01",
+			"extract": "Moon Garou carpet 01 is a building piece unlocked by studying PLAN: Moon Garou Carpet 01.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Carpet 01",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Moon Garou Carpet 01",
+						"slug": "plan-moon-garou-carpet-01"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -66876,12 +66890,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Moon Garou carpet 02",
+			"extract": "Moon Garou carpet 02 is a building piece unlocked by studying PLAN: Moon Garou Carpet 02.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Carpet 02",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Moon Garou Carpet 02",
+						"slug": "plan-moon-garou-carpet-02"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -66919,14 +66936,14 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "A Moon Garou armchair 01 is a type of furniture. Players can place decorations and can also sit on top of the chair.",
+			"extract": "A Moon Garou armchair 01 is a type of furniture unlocked by studying PLAN: Moon Garou Chair 01. Players can place decorations and can also sit on top of the chair.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Chair 01",
 					"outputQty": 1,
 					"requires": {
 						"label": "PLAN: Moon Garou Chair 01",
-						"slug": null
+						"slug": "plan-moon-garou-chair-01"
 					},
 					"skills": [
 						{
@@ -66971,14 +66988,14 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "A Moon Garou armchair 02 is a type of furniture. Players can place decorations and can also sit on top of the chair.",
+			"extract": "A Moon Garou armchair 02 is a type of furniture unlocked by studying PLAN: Moon Garou Chair 02. Players can place decorations and can also sit on top of the chair to regain their rest over time. This rate is similar to sleeping during the day on their bed or bed roll.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Chair 02",
 					"outputQty": 1,
 					"requires": {
 						"label": "PLAN: Moon Garou Chair 02",
-						"slug": null
+						"slug": "plan-moon-garou-chair-02"
 					},
 					"skills": [
 						{
@@ -67023,7 +67040,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "The Moon Garou bed is a buildable piece of decoration",
+			"extract": "The Moon Garou bed  is a building piece unlocked by studying PLAN: Moon Garou Cushion 01.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Cushion 01",
@@ -67092,12 +67109,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Moon Garou sunshade 01",
+			"extract": "Moon Garou sunshade 01 is a building piece unlocked by studying PLAN: Moon Garou Sunshade 01.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Sunshade 01",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Moon Garou Sunshade 01",
+						"slug": "plan-moon-garou-sunshade-01"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -67141,12 +67161,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Moon Garou sunshade 02",
+			"extract": "Moon Garou sunshade 02 is a building piece unlocked by studying PLAN: Moon Garou Sunshade 02.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Sunshade 02",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Moon Garou Sunshade 02",
+						"slug": "plan-moon-garou-sunshade-02"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -67190,16 +67213,19 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Moon Garou table 01 is a type of furniture.",
+			"extract": "Moon Garou table 01 is a building piece unlocked by studying PLAN: Moon Garou Table 01.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Table 01",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Moon Garou Table 01",
+						"slug": "plan-moon-garou-table-01"
+					},
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 40
 						}
 					],
 					"materials": [
@@ -67239,12 +67265,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Moon Garou table 02 is a type of furniture. Players can place decorations on top of the table.",
+			"extract": "Moon Garou table 02 is a building piece unlocked by studying PLAN: Moon Garou Table 02. Players can place decorations on top of the table.",
 			"recipes": [
 				{
 					"outputLabel": "Moon Garou Table 02",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Moon Garou Table 02",
+						"slug": "plan-moon-garou-table-02"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -67633,10 +67662,10 @@
 			"name": "MOUNT: Applefeather Mosstail",
 			"wiki": "MOUNT: Applefeather Mosstail",
 			"icon": "MOUNT: Applefeather Mosstail.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
-			"extract": "MOUNT: applefeather mosstail is a Vestige that grants the player the applefeather mosstail mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians and chests found in Umbral Sands.",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "MOUNT: applefeather mosstail is a Vestige that grants the player the applefeather mosstail mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians, and chests found in Umbral Sands.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -67682,9 +67711,9 @@
 			"name": "MOUNT: Astralbeak Warbler",
 			"wiki": "MOUNT: Astralbeak Warbler",
 			"icon": "MOUNT: Astralbeak Warbler.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: astralbeak warbler is a Vestige that grants the player the astralbeak warbler mount when used. It can be bought from Postie Petes Evil Emporium for 2000 infernal fragments.",
 			"recipes": [],
 			"usedIn": [],
@@ -67711,9 +67740,9 @@
 			"name": "MOUNT: Coastal Sunbeak",
 			"wiki": "MOUNT: Coastal Sunbeak",
 			"icon": "MOUNT: Coastal Sunbeak.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: coastal sunbeak is a Vestige that grants the player the coastal sunbeak mount when used. It can be bought from Postie Petes Evil Emporium for 2000 infernal fragments.",
 			"recipes": [],
 			"usedIn": [],
@@ -67740,10 +67769,10 @@
 			"name": "MOUNT: Crimson Crybaby",
 			"wiki": "MOUNT: Crimson Crybaby",
 			"icon": "MOUNT: Crimson Crybaby.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
-			"extract": "MOUNT: crimson crybaby is a vestige that grants the player the crimson crybaby mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians and chests found in Umbral Sands.",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "MOUNT: crimson crybaby is a vestige that grants the player the crimson crybaby mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians, and chests found in Umbral Sands.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -67789,9 +67818,9 @@
 			"name": "MOUNT: Eclipseborn Sharpbeak",
 			"wiki": "MOUNT: Eclipseborn Sharpbeak",
 			"icon": "MOUNT: Eclipseborn Sharpbeak.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"No full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: eclipseborn sharpbeak is a Vestige that grants the player the eclipseborn sharpbeak mount when used. It can be obtained as a drop from blue dragons, lesser demons, elite Black Knights and chests found in Dowdun Reach.",
 			"recipes": [],
 			"usedIn": [],
@@ -67845,8 +67874,8 @@
 			"icon": "MOUNT: Grassfoot Screecher.png",
 			"type": "Vestige",
 			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
-			"extract": "MOUNT: grassfoot screecher is a Vestige that grants the player the grassfoot screecher mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels and chests found in Fellhollow.",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "MOUNT: grassfoot screecher is a Vestige that grants the player the grassfoot screecher mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels, and chests found in Fellhollow.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -67892,9 +67921,9 @@
 			"name": "MOUNT: Infernal Blightbeak",
 			"wiki": "MOUNT: Infernal Blightbeak",
 			"icon": "MOUNT: Infernal Blightbeak.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: infernal blightbeak is a vestige that grants the player the infernal blightbeak mount when used. It can be bought from Domri - The Merchant for 9999 garou chits.",
 			"recipes": [],
 			"usedIn": [],
@@ -67921,10 +67950,10 @@
 			"name": "MOUNT: Leafwood Strider",
 			"wiki": "MOUNT: Leafwood Strider",
 			"icon": "MOUNT: Leafwood Strider.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
-			"extract": "MOUNT: leafwood strider is a Vestige that grants the player the leafwood strider mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels and chests found in Fellhollow.",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "MOUNT: leafwood strider is a Vestige that grants the player the leafwood strider mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels, and chests found in Fellhollow.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -68035,9 +68064,9 @@
 			"name": "MOUNT: Mossbreak Hunter",
 			"wiki": "MOUNT: Mossbreak Hunter",
 			"icon": "MOUNT: Mossbeak Hunter.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: mossbreak hunter is a vestige that grants the player the mossbreak hunter mount when used. It can be bought from Death's Exchange for 2000 soul fragments.",
 			"recipes": [],
 			"usedIn": [],
@@ -68064,9 +68093,9 @@
 			"name": "MOUNT: Oakfeather Raptor",
 			"wiki": "MOUNT: Oakfeather Raptor",
 			"icon": "MOUNT: Oakfeather Raptor.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: oakfeather raptor is a Vestige that grants the player the oakfeather raptor mount when used. It can be bought from Death's Exchange for 2000 soul fragments.",
 			"recipes": [],
 			"usedIn": [],
@@ -68093,9 +68122,9 @@
 			"name": "MOUNT: Scorchsummer Ashbeak",
 			"wiki": "MOUNT: Scorchsummer Ashbeak",
 			"icon": "MOUNT: Scorchsummer Ashbeak.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: scorchsummer ashbeak is a Vestige that grants the player the scorchsummer ashbeak mount when used. It can be obtained as a drop from red dragons, KotHaar-Kal, kalphite guardians and chests found in Umbral Sands.",
 			"recipes": [],
 			"usedIn": [],
@@ -68160,10 +68189,10 @@
 			"name": "MOUNT: Springdown Runner",
 			"wiki": "MOUNT: Springdown Runner",
 			"icon": "MOUNT: Springdown Runner.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
-			"extract": "MOUNT: springdown runner is a vestige that grants the player the springdown runner mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels and chests found in Fellhollow.",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "MOUNT: springdown runner is a vestige that grants the player the springdown runner mount when used. It can be obtained as a drop from green dragons, zogres, soulstone sentinels, and chests found in Fellhollow.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -68209,9 +68238,9 @@
 			"name": "MOUNT: Summerbellied Wagtail",
 			"wiki": "MOUNT: Summerbellied Wagtail",
 			"icon": "MOUNT: Summerbellied Wagtail.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: summerbellied wagtail is a Vestige that grants the player the summerbellied wagtail mount when used. It can be obtained as a drop from blue dragons, lesser demons, elite Black Knights and chests found in Dowdun Reach.",
 			"recipes": [],
 			"usedIn": [],
@@ -68263,10 +68292,10 @@
 			"name": "MOUNT: Sunkissed Clawfoot",
 			"wiki": "MOUNT: Sunkissed Clawfoot",
 			"icon": "MOUNT: Sunkissed Clawfoot.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
-			"extract": "MOUNT: sunkissed clawfoot is a Vestige that grants the player the sunkissed clawfoot mount when used. It can be obtained as a drop from blue dragons, lesser demons, elite Black Knights and chests found in Dowdun Reach.",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "MOUNT: sunkissed clawfoot is a Vestige that grants the player the sunkissed clawfoot mount when used. It can be obtained as a drop from blue dragons, lesser demons, elite Black Knights, and chests found in Dowdun Reach.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -68346,9 +68375,9 @@
 			"name": "MOUNT: Zamorakian Pledgesaddle",
 			"wiki": "MOUNT: Zamorakian Pledgesaddle",
 			"icon": "MOUNT: Zamorakian Pledgesaddle.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Grants access to a visual mount variant",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "Grants access to a visual mount variant<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "MOUNT: Zamorakian pledgesaddle is a Vestige that grants the player the Zamorakian pledgesaddle mount when used. It can be bought from Domri - The Merchant for 9999 garou chits.",
 			"recipes": [],
 			"usedIn": [],
@@ -68369,67 +68398,6 @@
 					"value": "50"
 				}
 			]
-		},
-		{
-			"slug": "muchers-basket",
-			"name": "Mucher's Basket",
-			"wiki": "Mucher's Basket",
-			"icon": "Mucher's Basket.png",
-			"type": null,
-			"category": "buildings",
-			"description": "",
-			"extract": "Mucher's Basket is a decoration unlocked by purchasing the Deluxe Edition of the game.",
-			"recipes": [
-				{
-					"outputLabel": "Mucher's Basket",
-					"outputQty": 1,
-					"requires": null,
-					"skills": [
-						{
-							"name": "Construction",
-							"xp": 0
-						}
-					],
-					"materials": [
-						{
-							"label": "Undead Bone",
-							"qty": 2,
-							"icon": "Undead Bone.png",
-							"slug": "undead-bone"
-						},
-						{
-							"label": "Fine Cloth",
-							"qty": 2,
-							"icon": "Fine Cloth.png",
-							"slug": "fine-cloth"
-						},
-						{
-							"label": "Willow Logs",
-							"qty": 2,
-							"icon": "Willow Logs.png",
-							"slug": "willow-logs"
-						},
-						{
-							"label": "Ectoplasm",
-							"qty": 2,
-							"icon": "Ectoplasm.png",
-							"slug": "ectoplasm"
-						}
-					],
-					"id": "270be0c22e",
-					"station": {
-						"name": "Build Menu",
-						"slug": null
-					}
-				}
-			],
-			"usedIn": [],
-			"drops": [],
-			"shops": [],
-			"unlockedBy": [],
-			"weight": null,
-			"power": null,
-			"stats": []
 		},
 		{
 			"slug": "mule-ring",
@@ -68474,7 +68442,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Muncher's basket is a companion that can be placed.\nThe recipe for this item is obtained from purchasing the Deluxe Edition.",
+			"extract": "Muncher's basket is a decoration companion that can be placed. The recipe for this item is obtained from purchasing the Deluxe Edition.",
 			"recipes": [
 				{
 					"outputLabel": "Muncher's Basket",
@@ -69546,7 +69514,7 @@
 			"icon": "Nature Rune.png",
 			"type": "Rune",
 			"category": "runes",
-			"description": "Nature runes are used for casting transumation spells. Runes are retained if you happen to die.",
+			"description": "Nature runes are used for casting transmutation spells.<br><br>Runes are retained if you happen to die.",
 			"extract": "Nature runes can be crafted at a rune altar at level 38 Runecrafting or higher.",
 			"recipes": [
 				{
@@ -70064,7 +70032,7 @@
 			"type": "Magic Weapon",
 			"category": "weapons",
 			"description": "Necromantic essence still emanates from this staff.",
-			"extract": "The necromancer's staff is a power level 5 staff that can be crafted at a mystic forge. The recipe can be obtained by entering a spectral door and interacting with a dragonkin effigy in Vekchenven Kara, the dragonkin vault in central Fellhollow. It can be ascended at the mystic forge using ascension cores.\nIts special effect is the highest rune damage modifier of all staves at the same power level but with lower durability.\nIt's only higher than the staff of light by 0.1. At power level 7, this equates to only a 0 - 4 damage difference between the two depending on the rune type, hit of the combo, whether it crits, and whether a magic focus is used. This will only make a difference if that damage hits a breakpoint on certain enemies (i.e. if it takes one less hit with this weapon to defeat an enemy than with the staff of light). The staff of light has 20% more durability with 1300. Although managing durability with Magical Mending is trivial, it could make a difference in, say, the 30 waves of the fight caves.",
+			"extract": "The necromancer's staff is a power level 5 staff that can be crafted at a mystic forge. The recipe can be obtained by entering a spectral door and interacting with a dragonkin effigy in Vekchenven Kara, the dragonkin vault in central Fellhollow. It can be ascended at the mystic forge using ascension cores.\nIts special effect is the highest rune damage modifier of all staves at the same power level but with lower durability.\nIt's only higher than the staff of light by 0.1. At power level 7, this equates to only a 0 - 4 damage difference between the two depending on the rune type, hit of the combo, whether it crits, and whether a magic focus is used. This will only make a difference if that damage hits a breakpoint on certain enemies (i.e. if it takes one less hit with this weapon to defeat an enemy than with the staff of light). The staff of light has 20% more durability with 1300. Although managing durability with Magical Mending is trivial, it could make a difference in, say, the 30 waves of the Fight Cave.",
 			"recipes": [
 				{
 					"outputLabel": "Necromancer's Staff",
@@ -70310,7 +70278,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "An oak chair is a type of furniture that is unlocked after creating oak planks. Players can place decorations and can also sit on top of the chair.",
+			"extract": "An oak chair is a type of furniture that is unlocked after creating oak planks. Players can place decorations and can also sit on top of the chair to regain their rest.",
 			"recipes": [
 				{
 					"outputLabel": "Oak Chair",
@@ -70586,6 +70554,11 @@
 				{
 					"source": "Oak Tree",
 					"qty": "28",
+					"rarity": "Always"
+				},
+				{
+					"source": "Oak Sapling",
+					"qty": "1",
 					"rarity": "Always"
 				}
 			],
@@ -73111,10 +73084,6 @@
 				{
 					"label": "Magic defence",
 					"value": "+2"
-				},
-				{
-					"label": "Durability",
-					"value": "no"
 				}
 			]
 		},
@@ -73316,6 +73285,104 @@
 					"value": "no"
 				}
 			]
+		},
+		{
+			"slug": "penguin-statue-01",
+			"name": "Penguin Statue 01",
+			"wiki": "Penguin Statue 01",
+			"icon": "Penguin Statue 01.png",
+			"type": null,
+			"category": "buildings",
+			"description": "",
+			"extract": "Penguin Statue 01 is a decoration that is unlocked after studying PLAN: Penguin Statue 01.\nThe plan can be purchased from the Façade's Front shop for 50Penguin Coins.",
+			"recipes": [
+				{
+					"outputLabel": "Penguin Statue 01",
+					"outputQty": 1,
+					"requires": {
+						"label": "PLAN: Penguin Statue 01",
+						"slug": "plan-penguin-statue-01"
+					},
+					"skills": [
+						{
+							"name": "Construction",
+							"xp": 20
+						}
+					],
+					"materials": [
+						{
+							"label": "Coarse Thread",
+							"qty": 24,
+							"icon": "Coarse Thread.png",
+							"slug": "coarse-thread"
+						}
+					],
+					"id": "747623ecb5",
+					"station": {
+						"name": "Build Menu",
+						"slug": null
+					}
+				}
+			],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": null,
+			"power": null,
+			"stats": []
+		},
+		{
+			"slug": "penguin-tapestry",
+			"name": "Penguin Tapestry",
+			"wiki": "Penguin Tapestry",
+			"icon": "Penguin Tapestry.png",
+			"type": null,
+			"category": "buildings",
+			"description": "",
+			"extract": "A Polar Bear Tapestry is a decoration that is unlocked after studying PLAN: Penguin Decorative Tapestry.\nThe plan can be purchased from the Façade's Front shop for 5Penguin Coins.",
+			"recipes": [
+				{
+					"outputLabel": "Penguin Tapestry",
+					"outputQty": 1,
+					"requires": {
+						"label": "PLAN: Penguin Decorative Tapestry",
+						"slug": "plan-penguin-decorative-tapestry"
+					},
+					"skills": [
+						{
+							"name": "Construction",
+							"xp": 20
+						}
+					],
+					"materials": [
+						{
+							"label": "Coarse Thread",
+							"qty": 4,
+							"icon": "Coarse Thread.png",
+							"slug": "coarse-thread"
+						},
+						{
+							"label": "Ash Logs",
+							"qty": 2,
+							"icon": "Ash Logs.png",
+							"slug": "ash-logs"
+						}
+					],
+					"id": "71467e1957",
+					"station": {
+						"name": "Build Menu",
+						"slug": null
+					}
+				}
+			],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": null,
+			"power": null,
+			"stats": []
 		},
 		{
 			"slug": "personal-chest-chest",
@@ -75200,13 +75267,37 @@
 					"seller": "Fishy Facade",
 					"cost": 8,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 8,
-					"currency": "Penguin Coin"
 				}
 			],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-coiled-desert-rope",
+			"name": "PLAN: Coiled Desert Rope",
+			"wiki": "PLAN: Coiled Desert Rope",
+			"icon": "PLAN- Coiled Desert Rope.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Coiled Desert Rope is a consumable that unlocks the Coiled Desert Rope building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -75234,13 +75325,147 @@
 					"seller": "Fishy Facade",
 					"cost": 7,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 7,
-					"currency": "Penguin Coin"
 				}
 			],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-desert-vase-collection-01",
+			"name": "PLAN: Desert Vase Collection 01",
+			"wiki": "PLAN: Desert Vase Collection 01",
+			"icon": "PLAN- Desert Vase Collection 01.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Desert Vase Collection 01 is a consumable that unlocks the Desert Vase Collection 01 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-desert-vase-collection-02",
+			"name": "PLAN: Desert Vase Collection 02",
+			"wiki": "PLAN: Desert Vase Collection 02",
+			"icon": "PLAN- Desert Vase Collection 02.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Desert Vase Collection 02 is a consumable that unlocks the Desert Vase Collection 02 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-desert-vase-collection-03",
+			"name": "PLAN: Desert Vase Collection 03",
+			"wiki": "PLAN: Desert Vase Collection 03",
+			"icon": "PLAN- Desert Vase Collection 03.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Desert Vase Collection 03 is a consumable that unlocks the Desert Vase Collection 03 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-desert-vase-collection-04",
+			"name": "PLAN: Desert Vase Collection 04",
+			"wiki": "PLAN: Desert Vase Collection 04",
+			"icon": "PLAN- Desert Vase Collection 04.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Desert Vase Collection 04 is a consumable that unlocks the Desert Vase Collection 04 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-dowdun-postbox",
+			"name": "PLAN: Dowdun Postbox",
+			"wiki": "PLAN: Dowdun Postbox",
+			"icon": "PLAN- Dowdun Postbox.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Dowdun Postbox is a consumable that has an unknown unlock.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -76240,11 +76465,6 @@
 					"seller": "Fishy Facade",
 					"cost": 15,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 15,
-					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -76885,6 +77105,93 @@
 			]
 		},
 		{
+			"slug": "plan-large-desert-vase",
+			"name": "PLAN: Large Desert Vase",
+			"wiki": "PLAN: Large Desert Vase",
+			"icon": "PLAN- Large Desert Vase.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Large Desert Vase is a consumable that unlocks the Large Desert Vase building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-medium-desert-vase",
+			"name": "PLAN: Medium Desert Vase",
+			"wiki": "PLAN: Medium Desert Vase",
+			"icon": "PLAN- Medium Desert Vase.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Medium Desert Vase is a consumable that unlocks the Medium Desert Vase building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-moon-garou-armchair",
+			"name": "PLAN: Moon Garou Armchair",
+			"wiki": "PLAN: Moon Garou Armchair",
+			"icon": "PLAN- Moon Garou Armchair.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Armchair is a consumable that unlocks the Moon Garou Armchair building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
 			"slug": "plan-moon-garou-bed",
 			"name": "PLAN: Moon Garou Bed",
 			"wiki": "PLAN: Moon Garou Bed",
@@ -76914,6 +77221,122 @@
 			]
 		},
 		{
+			"slug": "plan-moon-garou-carpet-01",
+			"name": "PLAN: Moon Garou Carpet 01",
+			"wiki": "PLAN: Moon Garou Carpet 01",
+			"icon": "PLAN- Moon Garou Carpet 01.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Carpet 01 is a consumable that unlocks the Moon Garou Carpet 01 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-moon-garou-carpet-02",
+			"name": "PLAN: Moon Garou Carpet 02",
+			"wiki": "PLAN: Moon Garou Carpet 02",
+			"icon": "PLAN- Moon Garou Carpet 02.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Carpet 02 is a consumable that unlocks the Moon Garou Carpet 02 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-moon-garou-chair-01",
+			"name": "PLAN: Moon Garou Chair 01",
+			"wiki": "PLAN: Moon Garou Chair 01",
+			"icon": "PLAN- Moon Garou Chair 01.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Chair 01 is a consumable that unlocks the Moon Garou Chair 01 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-moon-garou-chair-02",
+			"name": "PLAN: Moon Garou Chair 02",
+			"wiki": "PLAN: Moon Garou Chair 02",
+			"icon": "PLAN- Moon Garou Chair 02.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Chair 02 is a consumable that unlocks the Moon Garou Chair 02 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
 			"slug": "plan-moon-garou-cushion-01",
 			"name": "PLAN: Moon Garou Cushion 01",
 			"wiki": "PLAN: Moon Garou Cushion 01",
@@ -76922,6 +77345,122 @@
 			"category": "materials",
 			"description": "",
 			"extract": "PLAN: Moon Garou bed is a consumable item that unlocks the Moon Garou Cushion 01.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-moon-garou-sunshade-01",
+			"name": "PLAN: Moon Garou Sunshade 01",
+			"wiki": "PLAN: Moon Garou Sunshade 01",
+			"icon": "PLAN- Moon Garou Sunshade 01.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Sunshade 01 is a consumable item that unlocks the Moon Garou Sunshade 01 decoration.\nThe plan can be obtained by opening chests through the Umbral Sands region.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-moon-garou-sunshade-02",
+			"name": "PLAN: Moon Garou Sunshade 02",
+			"wiki": "PLAN: Moon Garou Sunshade 02",
+			"icon": "PLAN- Moon Garou Sunshade 02.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Sunshade 02 is a consumable item that unlocks the Moon Garou Sunshade 02 decoration.\nThe plan can be obtained by opening chests through the Umbral Sands region.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-moon-garou-table-01",
+			"name": "PLAN: Moon Garou Table 01",
+			"wiki": "PLAN: Moon Garou Table 01",
+			"icon": "PLAN- Moon Garou Table 01.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Table 01 is a consumable that unlocks the Moon Garou Table 01 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-moon-garou-table-02",
+			"name": "PLAN: Moon Garou Table 02",
+			"wiki": "PLAN: Moon Garou Table 02",
+			"icon": "PLAN- Moon Garou Table 02.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Moon Garou Table 02 is a consumable that unlocks the Moon Garou Table 02 building decoration.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -77033,11 +77572,6 @@
 					"seller": "Fishy Facade",
 					"cost": 1,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 1,
-					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -77058,18 +77592,13 @@
 			"type": "Plan",
 			"category": "materials",
 			"description": "Unlocks a new decoration for your home.",
-			"extract": "PLAN: Penguin Decorative Tapestry is a plan that can be obtained at Façade's Front for 5Penguin Coins. This plan unlocks the Penguin Decorative Tapestry decoration.",
+			"extract": "PLAN: Penguin Decorative Tapestry is a plan that can be obtained at Façade's Front for 5Penguin Coins. This plan unlocks the Penguin Tapestry decoration.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
 			"shops": [
 				{
 					"seller": "Fishy Facade",
-					"cost": 5,
-					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
 					"cost": 5,
 					"currency": "Penguin Coin"
 				}
@@ -77101,11 +77630,6 @@
 					"seller": "Fishy Facade",
 					"cost": 50,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 50,
-					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -77126,18 +77650,13 @@
 			"type": "Plan",
 			"category": "materials",
 			"description": "Unlocks a new decoration for your home.",
-			"extract": "PLAN: Polar Bear Decorative Tapestry is a plan that can be obtained at Façade's Front for 5Penguin Coins. This plan unlocks the Polar Bear Decorative Tapestry decoration.",
+			"extract": "PLAN: Polar Bear Decorative Tapestry is a plan that can be obtained at Façade's Front for 5Penguin Coins. This plan unlocks the Polar Bear Tapestry decoration.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
 			"shops": [
 				{
 					"seller": "Fishy Facade",
-					"cost": 5,
-					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
 					"cost": 5,
 					"currency": "Penguin Coin"
 				}
@@ -77462,6 +77981,64 @@
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
 					"rarity": "1/53.3"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-rolled-moon-garou-carpet-01",
+			"name": "PLAN: Rolled Moon Garou Carpet 01",
+			"wiki": "PLAN: Rolled Moon Garou Carpet 01",
+			"icon": "PLAN- Rolled Moon Garou Carpet 01.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Rolled Moon Garou Carpet 01 is a consumable that unlocks the Rolled Moon Garou Carpet 01 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-rolled-moon-garou-carpet-02",
+			"name": "PLAN: Rolled Moon Garou Carpet 02",
+			"wiki": "PLAN: Rolled Moon Garou Carpet 02",
+			"icon": "PLAN- Rolled Moon Garou Carpet 02.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Rolled Moon Garou Carpet 02 is a consumable that unlocks the Rolled Moon Garou Carpet 02 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
 				}
 			],
 			"shops": [],
@@ -77827,13 +78404,37 @@
 					"seller": "Fishy Facade",
 					"cost": 10,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 10,
-					"currency": "Penguin Coin"
 				}
 			],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-small-desert-vase",
+			"name": "PLAN: Small Desert Vase",
+			"wiki": "PLAN: Small Desert Vase",
+			"icon": "PLAN- Small Desert Vase.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Small Desert Vase is a consumable that unlocks the Small Desert Vase building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -77977,6 +78578,64 @@
 			]
 		},
 		{
+			"slug": "plan-standing-moon-garou-carpet-01",
+			"name": "PLAN: Standing Moon Garou Carpet 01",
+			"wiki": "PLAN: Standing Moon Garou Carpet 01",
+			"icon": "PLAN- Standing Moon Garou Carpet 01.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Standing Moon Garou Carpet 01 is a consumable that unlocks the Standing Moon Garou Carpet 01 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-standing-moon-garou-carpet-02",
+			"name": "PLAN: Standing Moon Garou Carpet 02",
+			"wiki": "PLAN: Standing Moon Garou Carpet 02",
+			"icon": "PLAN- Standing Moon Garou Carpet 02.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Standing Moon Garou Carpet 02 is a consumable that unlocks the Standing Moon Garou Carpet 02 building decoration.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [
+				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/23"
+				}
+			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
 			"slug": "plan-stone-penguin-miniature",
 			"name": "PLAN: Stone Penguin Miniature",
 			"wiki": "PLAN: Stone Penguin Miniature",
@@ -77991,11 +78650,6 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
-					"cost": 3,
-					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
 					"cost": 3,
 					"currency": "Penguin Coin"
 				}
@@ -78027,11 +78681,6 @@
 					"seller": "Fishy Facade",
 					"cost": 10,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 10,
-					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -78059,11 +78708,6 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
-					"cost": 10,
-					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
 					"cost": 10,
 					"currency": "Penguin Coin"
 				}
@@ -78095,11 +78739,6 @@
 					"seller": "Fishy Facade",
 					"cost": 10,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 10,
-					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -78127,11 +78766,6 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
-					"cost": 10,
-					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
 					"cost": 10,
 					"currency": "Penguin Coin"
 				}
@@ -78197,13 +78831,31 @@
 					"seller": "Fishy Facade",
 					"cost": 5,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 5,
-					"currency": "Penguin Coin"
 				}
 			],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "plan-umbral-postbox",
+			"name": "PLAN: Umbral Postbox",
+			"wiki": "PLAN: Umbral Postbox",
+			"icon": "PLAN- Umbral Postbox.png",
+			"type": "Consumable",
+			"category": "materials",
+			"description": "",
+			"extract": "PLAN: Umbral Postbox is a consumable that has an unknown unlock.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -79425,6 +80077,58 @@
 			]
 		},
 		{
+			"slug": "polar-bear-tapestry",
+			"name": "Polar Bear Tapestry",
+			"wiki": "Polar Bear Tapestry",
+			"icon": "Polar Bear Tapestry.png",
+			"type": null,
+			"category": "buildings",
+			"description": "",
+			"extract": "A Polar Bear Tapestry is a decoration that is unlocked after studying PLAN: Polar Bear Decorative Tapestry.\nThe plan can be purchased from the Façade's Front shop for 5Penguin Coins.",
+			"recipes": [
+				{
+					"outputLabel": "Polar Bear Tapestry",
+					"outputQty": 1,
+					"requires": {
+						"label": "PLAN: Polar Bear Decorative Tapestry",
+						"slug": "plan-polar-bear-decorative-tapestry"
+					},
+					"skills": [
+						{
+							"name": "Construction",
+							"xp": 20
+						}
+					],
+					"materials": [
+						{
+							"label": "Coarse Thread",
+							"qty": 4,
+							"icon": "Coarse Thread.png",
+							"slug": "coarse-thread"
+						},
+						{
+							"label": "Ash Logs",
+							"qty": 2,
+							"icon": "Ash Logs.png",
+							"slug": "ash-logs"
+						}
+					],
+					"id": "2f46631128",
+					"station": {
+						"name": "Build Menu",
+						"slug": null
+					}
+				}
+			],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": null,
+			"power": null,
+			"stats": []
+		},
+		{
 			"slug": "portal-reward-pack",
 			"name": "Portal Reward Pack",
 			"wiki": "Portal Reward Pack",
@@ -79862,11 +80566,6 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
-					"cost": 30,
-					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
 					"cost": 30,
 					"currency": "Penguin Coin"
 				}
@@ -83096,7 +83795,7 @@
 			"type": "Raw Ingredient",
 			"category": "food",
 			"description": "A raw desert sole, smelling rather ripe.",
-			"extract": "Raw desert sole is a Power Level 7 raw ingredient, which means it can be cooked at a campfire, grill, or with an Infernal Rod into sun baked sole. It can be gathered from rod fishing spots with a yew rod in Umbral Sands at level 3 Fishing. Using monkfish bait increases the chance of catching one. It is the normal variant of a pristine desert sole.",
+			"extract": "Raw desert sole is a Power Level 7 raw ingredient, which means it can be cooked at a campfire, grill, or with an Infernal Rod into sun baked sole. It can be gathered from rod fishing spots with a yew rod in Umbral Sands at level 3 Fishing (based on normal stamina drain it cannot reasonably be caught until at least level 30). Using monkfish bait increases the chance of catching one. It is the normal variant of a pristine desert sole.",
 			"recipes": [],
 			"usedIn": [
 				"burnt-desert-sole",
@@ -86215,7 +86914,7 @@
 			"type": "Trinket",
 			"category": "jewellery",
 			"description": "",
-			"extract": "The ring of life is a ring that can be crafted at a jeweler's bench. While equipped, the ring grants players automatic teleportation to their bed or bed roll upon reaching 10% health. Once that happens, the ring becomes broken, requiring 2 Vault Core to repair. The player can save the repair cost of 2 Vault Cores. by using magical mending upgrade requiring 90 Artisan on the ring. The recipe is unlocked through Death's Exchange for 800 soul fragments.\n\nThe ring is particularly useful playing in hard mode, as to not lose earned experience points in all skills when dying.\n\n*Note that the ring will currently save you from death no matter the amount of damage you take and will reduce your lifepoints to 1.",
+			"extract": "The ring of life is a ring that can be crafted at a jeweler's bench. While equipped, the ring grants players automatic teleportation to their bed or bed roll upon reaching 10% health. Once that happens, the ring becomes broken, requiring 2 Vault Core to repair. The player can save the repair cost of 2 Vault Cores by using magical mending upgrade requiring 90 Artisan on the ring. The recipe is unlocked through Death's Exchange for 800 soul fragments.\n\nThe ring is particularly useful playing in hard mode, as to not lose earned experience points in all skills when dying.\n\n*Note that the ring will currently save you from death no matter the amount of damage you take and will reduce your lifepoints to 1.",
 			"recipes": [
 				{
 					"outputLabel": "Ring of Life",
@@ -86752,12 +87451,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Rolled Moon Garou carpet 01",
+			"extract": "Rolled Moon Garou carpet 01 is a building piece unlocked by studying PLAN: Rolled Moon Garou Carpet 01.",
 			"recipes": [
 				{
 					"outputLabel": "Rolled Moon Garou Carpet 01",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Rolled Moon Garou Carpet 01",
+						"slug": "plan-rolled-moon-garou-carpet-01"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -86795,12 +87497,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Rolled Moon Garou carpet 02",
+			"extract": "Rolled Moon Garou carpet 02 is a building piece unlocked by studying PLAN: Rolled Moon Garou Carpet 02.",
 			"recipes": [
 				{
 					"outputLabel": "Rolled Moon Garou Carpet 02",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Rolled Moon Garou Carpet 02",
+						"slug": "plan-rolled-moon-garou-carpet-02"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -90942,6 +91647,60 @@
 			]
 		},
 		{
+			"slug": "scarecrows-treasure-map-1",
+			"name": "Scarecrow's Treasure Map 1",
+			"wiki": "Scarecrow's Treasure Map 1",
+			"icon": "Scarecrow's Treasure Map 1.png",
+			"type": "Quest Item",
+			"category": "quest",
+			"description": "A sketched map... but to what?",
+			"extract": "Scarecrow's Treasure Map 1 is a quest item that is found at an arch between Fractured Plains and Stormtouched Highlands.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": []
+		},
+		{
+			"slug": "scarecrows-treasure-map-2",
+			"name": "Scarecrow's Treasure Map 2",
+			"wiki": "Scarecrow's Treasure Map 2",
+			"icon": "Scarecrow's Treasure Map 2.png",
+			"type": "Quest Item",
+			"category": "quest",
+			"description": "A sketched map... but to what?",
+			"extract": "Scarecrow's Treasure Map 2 is a quest item that is found at the Stormtouched Highlands.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": []
+		},
+		{
+			"slug": "scarecrows-treasure-map-3",
+			"name": "Scarecrow's Treasure Map 3",
+			"wiki": "Scarecrow's Treasure Map 3",
+			"icon": "Scarecrow's Treasure Map 3.png",
+			"type": "Quest Item",
+			"category": "quest",
+			"description": "A sketched map... but to what?",
+			"extract": "Scarecrow's Treasure Map 3 is a quest item that is found near a bench at the Bloodblight Swamp.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": []
+		},
+		{
 			"slug": "scorch-leather",
 			"name": "Scorch Leather",
 			"wiki": "Scorch Leather",
@@ -91049,11 +91808,6 @@
 			"shops": [
 				{
 					"seller": "Fishy Facade",
-					"cost": 30,
-					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
 					"cost": 30,
 					"currency": "Penguin Coin"
 				}
@@ -94220,7 +94974,7 @@
 			"name": "Silver Bar",
 			"wiki": "Silver Bar",
 			"icon": "Silver Bar.png",
-			"type": "Basic Item",
+			"type": "Processed Material",
 			"category": "bars",
 			"description": "A precious and rare metal used to craft enchanting jewellery.",
 			"extract": "Silver bars are primarily obtained by smelting silver ore in a furnace. Silver bars are used for making dark mage armour, the ornate maul handle, and other decorations.",
@@ -97393,12 +98147,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Small desert vase",
+			"extract": "Small desert vase is a building piece unlocked by studying PLAN: Small Desert Vase.",
 			"recipes": [
 				{
 					"outputLabel": "Small Desert Vase",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Small Desert Vase",
+						"slug": "plan-small-desert-vase"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -100470,7 +101227,7 @@
 			"type": "Magic Weapon",
 			"category": "weapons",
 			"description": "A mystical weapon humming with power, wielded by mighty Saradominist Wizards ages past.",
-			"extract": "The staff of light is a power level 4 masterwork staff that can be crafted at a mystic forge. The recipe can be obtained by completing the quest Highlighting the Problem. It can be ascended at the mystic forge using ascension cores.\nIts special effect is a higher rune damage modifier than most other staves at the same power level.\nIt's only lower than the necromancer's staff by 0.1. At power level 7, this equates to only a 0 - 4 damage difference between the two depending on the rune type, hit of the combo, whether it crits, and whether a magic focus is used. This will only make a difference if that damage hits a breakpoint on certain enemies (i.e. if it takes one less hit with the necromancer's staff to defeat an enemy than with this weapon). The necromancer's staff also has 20% lower durability with only 1050. Although managing durability with Magical Mending is trivial, it could make a difference in, say, the 30 waves of the fight caves.",
+			"extract": "The staff of light is a power level 4 masterwork staff that can be crafted at a mystic forge. The recipe can be obtained by completing the quest Highlighting the Problem. It can be ascended at the mystic forge using ascension cores.\nIts special effect is a higher rune damage modifier than most other staves at the same power level.\nIt's only lower than the necromancer's staff by 0.1. At power level 7, this equates to only a 0 - 4 damage difference between the two depending on the rune type, hit of the combo, whether it crits, and whether a magic focus is used. This will only make a difference if that damage hits a breakpoint on certain enemies (i.e. if it takes one less hit with the necromancer's staff to defeat an enemy than with this weapon). The necromancer's staff also has 20% lower durability with only 1050. Although managing durability with Magical Mending is trivial, it could make a difference in, say, the 30 waves of the Fight Cave.",
 			"recipes": [
 				{
 					"outputLabel": "Staff of Light",
@@ -100728,12 +101485,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Standing Moon Garou carpet 01",
+			"extract": "Standing Moon Garou carpet 01 is a building piece unlocked by studying PLAN: Standing Moon Garou Carpet 01.",
 			"recipes": [
 				{
 					"outputLabel": "Standing Moon Garou Carpet 01",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Standing Moon Garou Carpet 01",
+						"slug": "plan-standing-moon-garou-carpet-01"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -100771,12 +101531,15 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Standing Moon Garou carpet 02",
+			"extract": "Standing Moon Garou carpet 02 is a building piece unlocked by studying PLAN: Standing Moon Garou Carpet 02.",
 			"recipes": [
 				{
 					"outputLabel": "Standing Moon Garou Carpet 02",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "PLAN: Standing Moon Garou Carpet 02",
+						"slug": "plan-standing-moon-garou-carpet-02"
+					},
 					"skills": [
 						{
 							"name": "Construction",
@@ -104392,7 +105155,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "A stool is a type of furniture that is unlocked after creating ash planks. Players can place decorations on top of the stool.",
+			"extract": "A stool is a type of furniture that is unlocked after creating ash planks. Players can place decorations on top of the stool and can sit on it to regain their rest over time. This rate is similar to sleeping during the day on their bed or bed roll.",
 			"recipes": [
 				{
 					"outputLabel": "Stool",
@@ -108714,7 +109477,7 @@
 			"type": "Magic Weapon",
 			"category": "weapons",
 			"description": "Forged from volcanic glass, its pointed tip bleeds fire as though the earth itself burns within. The heat never fades.",
-			"extract": "The toktz-mej-tal is a power level 7 staff that can be crafted at a mystic forge. The recipe is unlocked after studying the elongated obsidian construct vestige, which can be dropped by KotHaar-Hur and KotHaar-Xil in Umbral Sands with a 2/100 drop rate. It can be ascended at the mystic forge using ascension cores.\nIts special effect is that it has an increased chance of landing critical strikes, although the exact chance is unknown. If it functions similarly to other weapons that have an extra chance to crit, then it would be 15%. However, it also has reduced durability, 300 less than other staves from Ghornfell, Fellhollow, and Umbral Sands, and 600 less than staves from Dowdun Reach.\nWith a rune damage multiplier of 8.4, it is 0.3 and 0.4 less than the staff of light and the necromancer's staff, respectively, when ascended to power level 7. However, as we have calculated with the draconic staff (which has 15% additional chance to crit), the multipliers would need to increase to 12.x for the increased chance to crit to provide an average increase in overall damage done. And again, although durability is trivial to manage with Magical Mending, the extended duration of the fight caves may warrant a different choice.",
+			"extract": "The toktz-mej-tal is a power level 7 staff that can be crafted at a mystic forge. The recipe is unlocked after studying the elongated obsidian construct vestige, which can be dropped by KotHaar-Hur and KotHaar-Xil in Umbral Sands with a 2/100 drop rate. It can be ascended at the mystic forge using ascension cores.\nIts special effect is that it has an increased chance of landing critical strikes, although the exact chance is unknown. If it functions similarly to other weapons that have an extra chance to crit, then it would be 15%. However, it also has reduced durability, 300 less than other staves from Ghornfell, Fellhollow, and Umbral Sands, and 600 less than staves from Dowdun Reach.\nWith a rune damage multiplier of 8.4, it is 0.3 and 0.4 less than the staff of light and the necromancer's staff, respectively, when ascended to power level 7. However, as we have calculated with the draconic staff (which has 15% additional chance to crit), the multipliers would need to increase to 12.x for the increased chance to crit to provide an average increase in overall damage done. And again, although durability is trivial to manage with Magical Mending, the extended duration of the Fight Cave may warrant a different choice.",
 			"recipes": [
 				{
 					"outputLabel": "Toktz-Mej-Tal",
@@ -109003,8 +109766,8 @@
 			"slug": "tome-of-agility-vol-2",
 			"name": "Tome of Agility - Vol 2",
 			"wiki": "Tome of Agility - Vol 2",
-			"icon": "Tome of Agility - Vol 1.png",
-			"type": "Resource",
+			"icon": "Tome of Agility - Vol 2.png",
+			"type": "Tome",
 			"category": "materials",
 			"description": "A book filled with knowledge on how to move more efficiently. Awards a decent amount of Agility XP.",
 			"extract": "Tome of Agility - Vol 2 is a skill tome that can be found occasionally through gameplay. When read, the tome gives 400 Agility experience.",
@@ -110891,11 +111654,6 @@
 					"seller": "Fishy Facade",
 					"cost": 15,
 					"currency": "Penguin Coin"
-				},
-				{
-					"seller": "Penguin Coin",
-					"cost": 15,
-					"currency": "Penguin Coin"
 				}
 			],
 			"unlockedBy": [],
@@ -112138,7 +112896,6 @@
 				"fallen-hoplites-tassets",
 				"focused-farming-potion",
 				"infinity-zogre-trophy",
-				"muchers-basket",
 				"munchers-basket",
 				"necromancers-crown",
 				"necromancers-robe-bottom",
@@ -112257,7 +113014,7 @@
 			"type": "Quest Item",
 			"category": "quest",
 			"description": "Manktongue asked for an Undead Chicken.",
-			"extract": "Undead chickens  is a quest item required for Animal Magnetism. It was meant to be released with Fellhollow as part of the 0.10 update, but instead, one was released following the 0.11.1 update, which ends up being an ingredient for the Animal Magnetism to create the Ava's accumulator.",
+			"extract": "An undead chicken is a quest item required for Animal Magnetism. It was meant to be released with Fellhollow as part of the 0.10 update. It was instead released after the 0.11.1 update, which was an ingredient for Animal Magnetism to create Ava's accumulator.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
@@ -112368,8 +113125,8 @@
 			"name": "Undead Draconic Visage",
 			"wiki": "Undead Draconic Visage",
 			"icon": "Undead Draconic Visage.png",
-			"type": "Quest Item",
-			"category": "quest",
+			"type": "Component",
+			"category": "materials",
 			"description": "Dragon Visage",
 			"extract": "The undead draconic visage is an award obtained from Death in exchange for Imaru's head, which is obtained by killing Imaru during or after the quest Withering Heights. It can be used to upgrade the anti-dragon shield into the dragoncurse shield.",
 			"recipes": [],
@@ -118308,7 +119065,6 @@
 				"horizontal-thick-beam",
 				"horizontal-thin-beam",
 				"mithril-logging-axe",
-				"muchers-basket",
 				"munchers-basket",
 				"purple-chandelier",
 				"red-chandelier",
@@ -118354,6 +119110,16 @@
 				{
 					"source": "Doric's Superior Smithing Supplies",
 					"qty": "3–5",
+					"rarity": "Always"
+				},
+				{
+					"source": "Willow Stump",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Willow Sapling",
+					"qty": "1",
 					"rarity": "Always"
 				}
 			],
@@ -120648,6 +121414,16 @@
 					"source": "Yew Tree",
 					"qty": "26–28",
 					"rarity": "Always"
+				},
+				{
+					"source": "Yew Stump",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Yew Sapling",
+					"qty": "1",
+					"rarity": "Always"
 				}
 			],
 			"shops": [],
@@ -121175,7 +121951,7 @@
 			"type": "Basic Item",
 			"category": "capes",
 			"description": "A cape that proudly displays obeisance to the god Zamorak.",
-			"extract": "The Zamorak cape is a cape rewarded by Zanik after the completion of Biohazard. When worn by the player, casting the Afterimage spell will cause the burning debuff once it expires.",
+			"extract": "The Zamorak cape is a cape rewarded by Zanik after the completion of Biohazard. When worn by the player, casting the Afterimage spell will cause the Burning debuff once it expires.",
 			"recipes": [
 				{
 					"outputLabel": "Zamorak Cape",
@@ -121814,7 +122590,7 @@
 			"type": "Magic Weapon",
 			"category": "weapons",
 			"description": "Standard issue for any mage in Dowdun Reach.",
-			"extract": "The zamorak staff is a power level 6 staff that can be crafted with a mystic forge. This staff and its recipe are unlocked after completing What's Theirs is Mine!, the nodestone quest in Dowdun Reach. It can be ascended at the mystic forge using ascension cores.\nIts special effect, Burning Ambition, increases burning damage caused by fire magic by 33%. At power level 6, that's an increase from 15 to 20 per tick, and at power level 7 an increase from 17 to 23 per tick. Burning damage ticks once every second for 6 seconds. This weapon's special action, Flames of Zamorak, uses 18 stamina and charges up an attack that then slams the staff down to cause a significant area of effect of damage that also instantly causes burning on enemies. This attack deals 18 base rune damage, or 123 damage (plus burning) at power level 6 with a rune damage modifier of 6.8 and 150 damage (plus burning) at power level 7 with a rune damage modifier of 8.3. However, due to the other effect, Elemental Imbalance, this weapon deals only half damage with air magic, water magic, and earth magic.\nThis staff is therefore incredibly powerful as long as only fire magic is being used. Even being 0.4 - 0.5 rune damage modifier lower than the staff of light and necromancer's staff, the burning damage will surpass the rune damage. Not to mention, the special action deals an exceptional amount of damage all around the user, instantly burning enemies as well, which covers a staff's weakness when multiple enemies get close. However, using any other form of magic is a significant damage loss, and unfortunately a number of enemies are resistant to fire and burning (like the knights and mages of Dowdun Reach) or completely immune (like the KotHaar). Assuming one can manage the weight and inventory slot, taking this staff for fire magic and another for the others is a viable strategy. Also, although the fire cape doesn't have great synergy (since it requires blocking or taking damage to cause burning and only melee kills on burning targets restore stamina), the zamorak cape on the other hand will cause Afterimage to explode, for those mages with a penchant for explosives.",
+			"extract": "The zamorak staff is a power level 6 staff that can be crafted with a mystic forge. This staff and its recipe are unlocked after completing What's Theirs is Mine!, the nodestone quest in Dowdun Reach. It can be ascended at the mystic forge using ascension cores.\nIts special effect, Burning Ambition, increases Burning damage caused by fire magic by 33%. At power level 6, that's an increase from 15 to 20 per tick, and at power level 7 an increase from 17 to 23 per tick. Burning damage ticks once every second for 6 seconds. This weapon's special action, Flames of Zamorak, uses 18 stamina and charges up an attack that then slams the staff down to cause a significant area of effect of damage that also instantly causes Burning on enemies. This attack deals 18 base rune damage, or 123 damage (plus Burning) at power level 6 with a rune damage modifier of 6.8 and 150 damage (plus Burning) at power level 7 with a rune damage modifier of 8.3. However, due to the other effect, Elemental Imbalance, this weapon deals only half damage with air magic, water magic, and earth magic.\nThis staff is therefore incredibly powerful as long as only fire magic is being used. Even being 0.4 - 0.5 rune damage modifier lower than the staff of light and necromancer's staff, the Burning damage will surpass the rune damage. Not to mention, the special action deals an exceptional amount of damage all around the user, instantly Burning enemies as well, which covers a staff's weakness when multiple enemies get close. However, using any other form of magic is a significant damage loss, and unfortunately a number of enemies are resistant to fire and Burning (like the knights and mages of Dowdun Reach) or completely immune (like the KotHaar). Assuming one can manage the weight and inventory slot, taking this staff for fire magic and another for the others is a viable strategy. Also, although the fire cape doesn't have great synergy (since it requires blocking or taking damage to cause Burning and only melee kills on Burning targets restore stamina), the zamorak cape on the other hand will cause Afterimage to explode, for those mages with a penchant for explosives.",
 			"recipes": [
 				{
 					"outputLabel": "Zamorak Staff",
