@@ -1,5 +1,804 @@
 [
 	{
+		"date": "2026-12-15",
+		"added": [
+			{
+				"slug": "ancient-ceremonial-legs",
+				"name": "Ancient Ceremonial Legs"
+			},
+			{
+				"slug": "ancient-ceremonial-mask",
+				"name": "Ancient Ceremonial Mask"
+			},
+			{
+				"slug": "ancient-ceremonial-top",
+				"name": "Ancient Ceremonial Top"
+			},
+			{
+				"slug": "anvil",
+				"name": "Anvil"
+			},
+			{
+				"slug": "aromatic-incense-sticks",
+				"name": "Aromatic Incense Sticks"
+			},
+			{
+				"slug": "aromatic-oil",
+				"name": "Aromatic Oil"
+			},
+			{
+				"slug": "ashes",
+				"name": "Ashes"
+			},
+			{
+				"slug": "big-bones",
+				"name": "Big Bones"
+			},
+			{
+				"slug": "blessed-vessel",
+				"name": "Blessed Vessel"
+			},
+			{
+				"slug": "blue-partyhat",
+				"name": "Blue Partyhat"
+			},
+			{
+				"slug": "bones",
+				"name": "Bones"
+			},
+			{
+				"slug": "burnt-ashes",
+				"name": "Burnt Ashes"
+			},
+			{
+				"slug": "christmas-cracker",
+				"name": "Christmas Cracker"
+			},
+			{
+				"slug": "church-pew",
+				"name": "Church Pew"
+			},
+			{
+				"slug": "disgleiried-crossbow",
+				"name": "Disgleiried Crossbow"
+			},
+			{
+				"slug": "disgleiried-crossbow-limbs",
+				"name": "Disgleiried Crossbow Limbs"
+			},
+			{
+				"slug": "disgleiried-dagger",
+				"name": "Disgleiried Dagger"
+			},
+			{
+				"slug": "disgleiried-greataxe",
+				"name": "Disgleiried Greataxe"
+			},
+			{
+				"slug": "disgleiried-greatsword",
+				"name": "Disgleiried Greatsword"
+			},
+			{
+				"slug": "disgleiried-longbow",
+				"name": "Disgleiried Longbow"
+			},
+			{
+				"slug": "disgleiried-mace",
+				"name": "Disgleiried Mace"
+			},
+			{
+				"slug": "disgleiried-scimitar",
+				"name": "Disgleiried Scimitar"
+			},
+			{
+				"slug": "disgleiried-shield",
+				"name": "Disgleiried Shield"
+			},
+			{
+				"slug": "disgleiried-shortbow",
+				"name": "Disgleiried Shortbow"
+			},
+			{
+				"slug": "disgleiried-staff",
+				"name": "Disgleiried Staff"
+			},
+			{
+				"slug": "disgleiried-sword",
+				"name": "Disgleiried Sword"
+			},
+			{
+				"slug": "disgleiried-wand",
+				"name": "Disgleiried Wand"
+			},
+			{
+				"slug": "disgleiried-warhammer",
+				"name": "Disgleiried Warhammer"
+			},
+			{
+				"slug": "dowdun-reach-letter",
+				"name": "Dowdun Reach Letter"
+			},
+			{
+				"slug": "dowdun-reach-postbox",
+				"name": "Dowdun Reach Postbox"
+			},
+			{
+				"slug": "dragon-bones",
+				"name": "Dragon Bones"
+			},
+			{
+				"slug": "elegant-incense-sticks",
+				"name": "Elegant Incense Sticks"
+			},
+			{
+				"slug": "elegant-oil",
+				"name": "Elegant Oil"
+			},
+			{
+				"slug": "elixir",
+				"name": "Elixir"
+			},
+			{
+				"slug": "elven-wall-mounted-torch-1",
+				"name": "Elven Wall-Mounted Torch 1"
+			},
+			{
+				"slug": "elven-wall-mounted-torch-2",
+				"name": "Elven Wall-Mounted Torch 2"
+			},
+			{
+				"slug": "ensouled-black-dragon-bone",
+				"name": "Ensouled Black Dragon Bone"
+			},
+			{
+				"slug": "ensouled-blue-dragon-bone",
+				"name": "Ensouled Blue Dragon Bone"
+			},
+			{
+				"slug": "ensouled-cow-bone",
+				"name": "Ensouled Cow Bone"
+			},
+			{
+				"slug": "ensouled-demon-ashes",
+				"name": "Ensouled Demon Ashes"
+			},
+			{
+				"slug": "ensouled-garou-bone",
+				"name": "Ensouled Garou Bone"
+			},
+			{
+				"slug": "ensouled-goblin-bone",
+				"name": "Ensouled Goblin Bone"
+			},
+			{
+				"slug": "ensouled-green-dragon-bone",
+				"name": "Ensouled Green Dragon Bone"
+			},
+			{
+				"slug": "ensouled-kalphite-ashes",
+				"name": "Ensouled Kalphite Ashes"
+			},
+			{
+				"slug": "ensouled-kothaar-ashes",
+				"name": "Ensouled KotHaar Ashes"
+			},
+			{
+				"slug": "ensouled-rat-king-bone",
+				"name": "Ensouled Rat King Bone"
+			},
+			{
+				"slug": "ensouled-red-dragon-bone",
+				"name": "Ensouled Red Dragon Bone"
+			},
+			{
+				"slug": "ensouled-skeleton-bone",
+				"name": "Ensouled Skeleton Bone"
+			},
+			{
+				"slug": "ensouled-thane-bone",
+				"name": "Ensouled Thane Bone"
+			},
+			{
+				"slug": "ensouled-zamorakian-bone",
+				"name": "Ensouled Zamorakian Bone"
+			},
+			{
+				"slug": "ensouled-zogre-bone",
+				"name": "Ensouled Zogre Bone"
+			},
+			{
+				"slug": "ensouled-zombie-bone",
+				"name": "Ensouled Zombie Bone"
+			},
+			{
+				"slug": "evergreen-logs",
+				"name": "Evergreen Logs"
+			},
+			{
+				"slug": "fellhollow-letter",
+				"name": "Fellhollow Letter"
+			},
+			{
+				"slug": "festive-mistletoe-red",
+				"name": "Festive Mistletoe (Red)"
+			},
+			{
+				"slug": "festive-mistletoe-white",
+				"name": "Festive Mistletoe (White)"
+			},
+			{
+				"slug": "focused-prayer-potion",
+				"name": "Focused Prayer Potion"
+			},
+			{
+				"slug": "gilded-blessed-vessel",
+				"name": "Gilded Blessed Vessel"
+			},
+			{
+				"slug": "gilded-guthix-altar",
+				"name": "Gilded Guthix Altar"
+			},
+			{
+				"slug": "gilded-holy-sanctifier",
+				"name": "Gilded Holy Sanctifier"
+			},
+			{
+				"slug": "gilded-oil-burner",
+				"name": "Gilded Oil Burner"
+			},
+			{
+				"slug": "gilded-sanctifier-of-balance",
+				"name": "Gilded Sanctifier of Balance"
+			},
+			{
+				"slug": "gilded-saradomin-altar",
+				"name": "Gilded Saradomin Altar"
+			},
+			{
+				"slug": "gilded-unholy-sanctifier",
+				"name": "Gilded Unholy Sanctifier"
+			},
+			{
+				"slug": "gilded-zamorak-altar",
+				"name": "Gilded Zamorak Altar"
+			},
+			{
+				"slug": "god-statue-guthix",
+				"name": "God Statue - Guthix"
+			},
+			{
+				"slug": "god-statue-guthix-small",
+				"name": "God Statue - Guthix (Small)"
+			},
+			{
+				"slug": "god-statue-saradomin",
+				"name": "God Statue - Saradomin"
+			},
+			{
+				"slug": "god-statue-saradomin-small",
+				"name": "God Statue - Saradomin (Small)"
+			},
+			{
+				"slug": "god-statue-zamorak",
+				"name": "God Statue - Zamorak"
+			},
+			{
+				"slug": "god-statue-zamorak-small",
+				"name": "God Statue - Zamorak (Small)"
+			},
+			{
+				"slug": "gold-guthix",
+				"name": "Gold Guthix"
+			},
+			{
+				"slug": "granite-altar",
+				"name": "Granite Altar"
+			},
+			{
+				"slug": "green-partyhat",
+				"name": "Green Partyhat"
+			},
+			{
+				"slug": "harmonised-crystal",
+				"name": "Harmonised Crystal"
+			},
+			{
+				"slug": "holy-elixir",
+				"name": "Holy Elixir"
+			},
+			{
+				"slug": "holy-symbol",
+				"name": "Holy Symbol"
+			},
+			{
+				"slug": "holy-water",
+				"name": "Holy Water"
+			},
+			{
+				"slug": "incense-burner",
+				"name": "Incense Burner"
+			},
+			{
+				"slug": "incense-sticks",
+				"name": "Incense Sticks"
+			},
+			{
+				"slug": "infernal-ashes",
+				"name": "Infernal Ashes"
+			},
+			{
+				"slug": "inspiring-ring-of-prayer",
+				"name": "Inspiring Ring of Prayer"
+			},
+			{
+				"slug": "lesser-focused-prayer-potion",
+				"name": "Lesser Focused Prayer Potion"
+			},
+			{
+				"slug": "light-dancer-hood",
+				"name": "Light Dancer Hood"
+			},
+			{
+				"slug": "light-dancer-legs",
+				"name": "Light Dancer Legs"
+			},
+			{
+				"slug": "light-dancer-robes",
+				"name": "Light Dancer Robes"
+			},
+			{
+				"slug": "limestone-altar",
+				"name": "Limestone Altar"
+			},
+			{
+				"slug": "plan-church-stained-glass-window",
+				"name": "PLAN: Church Stained Glass Window"
+			},
+			{
+				"slug": "plan-god-statue-guthix",
+				"name": "PLAN: God Statue - Guthix"
+			},
+			{
+				"slug": "plan-god-statue-guthix-small",
+				"name": "PLAN: God Statue - Guthix (Small)"
+			},
+			{
+				"slug": "plan-god-statue-saradomin",
+				"name": "PLAN: God Statue - Saradomin"
+			},
+			{
+				"slug": "plan-god-statue-saradomin-small",
+				"name": "PLAN: God Statue - Saradomin (Small)"
+			},
+			{
+				"slug": "plan-god-statue-zamorak",
+				"name": "PLAN: God Statue - Zamorak"
+			},
+			{
+				"slug": "plan-god-statue-zamorak-small",
+				"name": "PLAN: God Statue - Zamorak (Small)"
+			},
+			{
+				"slug": "plan-narrow-church-stained-glass-window",
+				"name": "PLAN: Narrow Church Stained Glass Window"
+			},
+			{
+				"slug": "plan-narrow-stained-glass-window-guthix",
+				"name": "PLAN: Narrow Stained Glass Window - Guthix"
+			},
+			{
+				"slug": "plan-narrow-stained-glass-window-saradomin",
+				"name": "PLAN: Narrow Stained Glass Window - Saradomin"
+			},
+			{
+				"slug": "plan-narrow-stained-glass-window-zamorak",
+				"name": "PLAN: Narrow Stained Glass Window - Zamorak"
+			},
+			{
+				"slug": "plan-religious-rug-guthix",
+				"name": "PLAN: Religious Rug - Guthix"
+			},
+			{
+				"slug": "plan-religious-rug-saradomin",
+				"name": "PLAN: Religious Rug - Saradomin"
+			},
+			{
+				"slug": "plan-religious-rug-zamorak",
+				"name": "PLAN: Religious Rug - Zamorak"
+			},
+			{
+				"slug": "plan-religious-wall-symbol-guthix",
+				"name": "PLAN: Religious Wall Symbol - Guthix"
+			},
+			{
+				"slug": "plan-religious-wall-symbol-guthix-wooden",
+				"name": "PLAN: Religious Wall Symbol - Guthix (Wooden)"
+			},
+			{
+				"slug": "plan-religious-wall-symbol-saradomin",
+				"name": "PLAN: Religious Wall Symbol - Saradomin"
+			},
+			{
+				"slug": "plan-religious-wall-symbol-saradomin-wooden",
+				"name": "PLAN: Religious Wall Symbol - Saradomin (Wooden)"
+			},
+			{
+				"slug": "plan-religious-wall-symbol-zamorak",
+				"name": "PLAN: Religious Wall Symbol - Zamorak"
+			},
+			{
+				"slug": "plan-religious-wall-symbol-zamorak-wooden",
+				"name": "PLAN: Religious Wall Symbol - Zamorak (Wooden)"
+			},
+			{
+				"slug": "plan-stained-glass-window-guthix",
+				"name": "PLAN: Stained Glass Window - Guthix"
+			},
+			{
+				"slug": "plan-stained-glass-window-saradomin",
+				"name": "PLAN: Stained Glass Window - Saradomin"
+			},
+			{
+				"slug": "plan-stained-glass-window-zamorak",
+				"name": "PLAN: Stained Glass Window - Zamorak"
+			},
+			{
+				"slug": "prayer-cape",
+				"name": "Prayer Cape"
+			},
+			{
+				"slug": "prayer-cape-trimmed",
+				"name": "Prayer Cape (Trimmed)"
+			},
+			{
+				"slug": "purple-partyhat",
+				"name": "Purple Partyhat"
+			},
+			{
+				"slug": "ranaar-weed",
+				"name": "Ranaar weed"
+			},
+			{
+				"slug": "ranarr-seeds",
+				"name": "Ranarr Seeds"
+			},
+			{
+				"slug": "ranarr-weed",
+				"name": "Ranarr Weed"
+			},
+			{
+				"slug": "red-partyhat",
+				"name": "Red Partyhat"
+			},
+			{
+				"slug": "religious-rug-guthix",
+				"name": "Religious Rug - Guthix"
+			},
+			{
+				"slug": "religious-rug-saradomin",
+				"name": "Religious Rug - Saradomin"
+			},
+			{
+				"slug": "religious-rug-zamorak",
+				"name": "Religious Rug - Zamorak"
+			},
+			{
+				"slug": "ring-of-devotion",
+				"name": "Ring of Devotion"
+			},
+			{
+				"slug": "ring-of-retribution",
+				"name": "Ring of Retribution"
+			},
+			{
+				"slug": "roving-scout-body",
+				"name": "Roving Scout Body"
+			},
+			{
+				"slug": "roving-scout-chaps",
+				"name": "Roving Scout Chaps"
+			},
+			{
+				"slug": "roving-scout-cowl",
+				"name": "Roving Scout Cowl"
+			},
+			{
+				"slug": "royal-dragonhide-body",
+				"name": "Royal Dragonhide Body"
+			},
+			{
+				"slug": "royal-dragonhide-coif",
+				"name": "Royal Dragonhide Coif"
+			},
+			{
+				"slug": "royal-dragonhide-legs",
+				"name": "Royal Dragonhide Legs"
+			},
+			{
+				"slug": "sanctifier",
+				"name": "Sanctifier"
+			},
+			{
+				"slug": "skill-tome-prayer",
+				"name": "Skill Tome - Prayer"
+			},
+			{
+				"slug": "skill-tome-standing-prayer",
+				"name": "Skill Tome (Standing) - Prayer"
+			},
+			{
+				"slug": "small-bones",
+				"name": "Small Bones"
+			},
+			{
+				"slug": "snape-grass",
+				"name": "Snape Grass"
+			},
+			{
+				"slug": "snape-grass-seeds",
+				"name": "Snape Grass Seeds"
+			},
+			{
+				"slug": "stoic-sentry-helmet",
+				"name": "Stoic Sentry Helmet"
+			},
+			{
+				"slug": "stoic-sentry-platebody",
+				"name": "Stoic Sentry Platebody"
+			},
+			{
+				"slug": "stoic-sentry-platelegs",
+				"name": "Stoic Sentry Platelegs"
+			},
+			{
+				"slug": "super-focused-prayer-potion",
+				"name": "Super Focused Prayer Potion"
+			},
+			{
+				"slug": "superior-dragon-bones",
+				"name": "Superior Dragon Bones"
+			},
+			{
+				"slug": "symbol-of-balance",
+				"name": "Symbol of Balance"
+			},
+			{
+				"slug": "textile-storage",
+				"name": "Textile Storage"
+			},
+			{
+				"slug": "titan-bones",
+				"name": "Titan Bones"
+			},
+			{
+				"slug": "tome-of-prayer-vol-1",
+				"name": "Tome of Prayer - Vol 1"
+			},
+			{
+				"slug": "tome-of-prayer-vol-2",
+				"name": "Tome of Prayer - Vol 2"
+			},
+			{
+				"slug": "umbral-sands-letter",
+				"name": "Umbral Sands Letter"
+			},
+			{
+				"slug": "umbral-sands-postbox",
+				"name": "Umbral Sands Postbox"
+			},
+			{
+				"slug": "undead-oil",
+				"name": "Undead Oil"
+			},
+			{
+				"slug": "weak-focused-prayer-potion",
+				"name": "Weak Focused Prayer Potion"
+			},
+			{
+				"slug": "white-partyhat",
+				"name": "White Partyhat"
+			},
+			{
+				"slug": "wind-chime",
+				"name": "Wind Chime"
+			},
+			{
+				"slug": "wintumber-wreath",
+				"name": "Wintumber Wreath"
+			},
+			{
+				"slug": "wooden-altar",
+				"name": "Wooden Altar"
+			},
+			{
+				"slug": "yellow-partyhat",
+				"name": "Yellow Partyhat"
+			}
+		],
+		"removed": [
+			"Animal Bone",
+			"Small Animal Fang"
+		],
+		"changed": [
+			{
+				"slug": "bone-club",
+				"name": "Bone Club"
+			},
+			{
+				"slug": "bone-dagger",
+				"name": "Bone Dagger"
+			},
+			{
+				"slug": "bone-pickaxe",
+				"name": "Bone Pickaxe"
+			},
+			{
+				"slug": "bronze-dagger",
+				"name": "Bronze Dagger"
+			},
+			{
+				"slug": "chieftains-blade",
+				"name": "Chieftain's Blade"
+			},
+			{
+				"slug": "compost",
+				"name": "Compost"
+			},
+			{
+				"slug": "evasive-infusion",
+				"name": "Evasive Infusion"
+			},
+			{
+				"slug": "fang-arrow",
+				"name": "Fang Arrow"
+			},
+			{
+				"slug": "ferocious-infusion",
+				"name": "Ferocious Infusion"
+			},
+			{
+				"slug": "focused-attack-potion",
+				"name": "Focused Attack Potion"
+			},
+			{
+				"slug": "garou-hanging-ornament-01",
+				"name": "Garou Hanging Ornament 01"
+			},
+			{
+				"slug": "garou-hanging-ornament-02",
+				"name": "Garou Hanging Ornament 02"
+			},
+			{
+				"slug": "garou-hanging-ornament-03",
+				"name": "Garou Hanging Ornament 03"
+			},
+			{
+				"slug": "garou-hanging-ornament-04",
+				"name": "Garou Hanging Ornament 04"
+			},
+			{
+				"slug": "garou-trophy-01",
+				"name": "Garou Trophy 01"
+			},
+			{
+				"slug": "garou-trophy-02",
+				"name": "Garou Trophy 02"
+			},
+			{
+				"slug": "garou-trophy-03",
+				"name": "Garou Trophy 03"
+			},
+			{
+				"slug": "garou-trophy-04",
+				"name": "Garou Trophy 04"
+			},
+			{
+				"slug": "garou-tusks-01",
+				"name": "Garou Tusks 01"
+			},
+			{
+				"slug": "garou-tusks-02",
+				"name": "Garou Tusks 02"
+			},
+			{
+				"slug": "garou-tusks-03",
+				"name": "Garou Tusks 03"
+			},
+			{
+				"slug": "goblin-swingslash",
+				"name": "Goblin \"Swingslash\""
+			},
+			{
+				"slug": "grieving-moonstaff",
+				"name": "Grieving Moonstaff"
+			},
+			{
+				"slug": "leather-shield",
+				"name": "Leather Shield"
+			},
+			{
+				"slug": "lougrim-memorial-shrine",
+				"name": "Lougrim Memorial Shrine"
+			},
+			{
+				"slug": "peach",
+				"name": "Peach"
+			},
+			{
+				"slug": "plant-cure",
+				"name": "Plant Cure"
+			},
+			{
+				"slug": "reinforced-body",
+				"name": "Reinforced Body"
+			},
+			{
+				"slug": "reinforced-helmet",
+				"name": "Reinforced Helmet"
+			},
+			{
+				"slug": "reinforced-legs",
+				"name": "Reinforced Legs"
+			},
+			{
+				"slug": "rotridden-cow-trophy",
+				"name": "Rotridden Cow Trophy"
+			},
+			{
+				"slug": "sacred-oil",
+				"name": "Sacred Oil"
+			},
+			{
+				"slug": "shadow-crossbow",
+				"name": "Shadow Crossbow"
+			},
+			{
+				"slug": "sleeping-chinchompa",
+				"name": "Sleeping Chinchompa"
+			},
+			{
+				"slug": "stone-range",
+				"name": "Stone Range"
+			},
+			{
+				"slug": "tannery",
+				"name": "Tannery"
+			},
+			{
+				"slug": "terrorbird-trophy",
+				"name": "Terrorbird Trophy"
+			},
+			{
+				"slug": "ultra-compost",
+				"name": "Ultra Compost"
+			},
+			{
+				"slug": "ulvs-longbow",
+				"name": "Ulv's Longbow"
+			},
+			{
+				"slug": "weak-focused-attack-potion",
+				"name": "Weak Focused Attack Potion"
+			},
+			{
+				"slug": "weak-focused-mining-potion",
+				"name": "Weak Focused Mining Potion"
+			},
+			{
+				"slug": "zombie-arm",
+				"name": "Zombie Arm"
+			},
+			{
+				"slug": "zombie-cow-trophy",
+				"name": "Zombie Cow Trophy"
+			},
+			{
+				"slug": "zombie-rat-trophy",
+				"name": "Zombie Rat Trophy"
+			}
+		]
+	},
+	{
 		"date": "2026-12-07",
 		"added": [
 			{
