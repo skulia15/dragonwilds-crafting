@@ -1,5 +1,162 @@
 [
 	{
+		"date": "2026-12-21",
+		"added": [
+			{
+				"slug": "a-cuff-with-wanderlust",
+				"name": "A Cuff with Wanderlust"
+			},
+			{
+				"slug": "a-dappling-of-garou-blood",
+				"name": "A Dappling of Garou Blood"
+			},
+			{
+				"slug": "a-flash-of-brilliance",
+				"name": "A Flash of Brilliance"
+			},
+			{
+				"slug": "a-forestworn-staff-grip",
+				"name": "A Forestworn Staff Grip"
+			},
+			{
+				"slug": "a-mirrored-shieldback",
+				"name": "A Mirrored Shieldback"
+			},
+			{
+				"slug": "a-patch-with-serens-likeness",
+				"name": "A Patch with Seren's Likeness"
+			},
+			{
+				"slug": "a-scrap-conveying-elegance",
+				"name": "A Scrap Conveying Elegance"
+			},
+			{
+				"slug": "a-sense-of-weight",
+				"name": "A Sense of Weight"
+			},
+			{
+				"slug": "a-whispering-swatch",
+				"name": "A Whispering Swatch"
+			},
+			{
+				"slug": "an-unseemly-seam",
+				"name": "An Unseemly Seam"
+			},
+			{
+				"slug": "an-unwanted-splinter",
+				"name": "An Unwanted Splinter"
+			},
+			{
+				"slug": "barest-whisper-of-a-pommel",
+				"name": "Barest Whisper of a Pommel"
+			},
+			{
+				"slug": "ceridwens-lyre",
+				"name": "Ceridwen's Lyre"
+			},
+			{
+				"slug": "cloth-dancing-between-your-fingers",
+				"name": "Cloth Dancing Between Your Fingers"
+			},
+			{
+				"slug": "fabric-turning-in-the-air",
+				"name": "Fabric Turning in the Air"
+			},
+			{
+				"slug": "not-quite-a-warhammer",
+				"name": "Not Quite a Warhammer"
+			},
+			{
+				"slug": "notches-from-a-killers-hilt",
+				"name": "Notches from a Killer's Hilt"
+			},
+			{
+				"slug": "robust-stitches-and-hems",
+				"name": "Robust Stitches and Hems"
+			},
+			{
+				"slug": "shimmering-sawdust",
+				"name": "Shimmering Sawdust"
+			},
+			{
+				"slug": "stubbornly-stained-leather",
+				"name": "Stubbornly Stained Leather"
+			},
+			{
+				"slug": "the-forever-rolling-button",
+				"name": "The Forever Rolling Button"
+			},
+			{
+				"slug": "the-sight-of-a-hawk",
+				"name": "The Sight of a Hawk"
+			},
+			{
+				"slug": "tumbledown-sword-hilt",
+				"name": "Tumbledown Sword Hilt"
+			}
+		],
+		"removed": [
+			"Icthlarian Fetish",
+			"PLAN: Religious Rug - Guthix",
+			"PLAN: Religious Rug - Saradomin",
+			"PLAN: Religious Rug - Zamorak"
+		],
+		"changed": [
+			{
+				"slug": "aromatic-incense-sticks",
+				"name": "Aromatic Incense Sticks"
+			},
+			{
+				"slug": "disgleiried-crossbow-limbs",
+				"name": "Disgleiried Crossbow Limbs"
+			},
+			{
+				"slug": "holy-water",
+				"name": "Holy Water"
+			},
+			{
+				"slug": "sacred-oil",
+				"name": "Sacred Oil"
+			},
+			{
+				"slug": "super-compost",
+				"name": "Super Compost"
+			},
+			{
+				"slug": "super-focused-agility-potion",
+				"name": "Super Focused Agility Potion"
+			},
+			{
+				"slug": "super-focused-attack-potion",
+				"name": "Super Focused Attack Potion"
+			},
+			{
+				"slug": "super-focused-construction-potion",
+				"name": "Super Focused Construction Potion"
+			},
+			{
+				"slug": "super-focused-cooking-potion",
+				"name": "Super Focused Cooking Potion"
+			},
+			{
+				"slug": "super-focused-farming-potion",
+				"name": "Super Focused Farming Potion"
+			},
+			{
+				"slug": "super-focused-fishing-potion",
+				"name": "Super Focused Fishing Potion"
+			},
+			{
+				"slug": "super-focused-runecrafting-potion",
+				"name": "Super Focused Runecrafting Potion"
+			},
+			{
+				"slug": "super-focused-woodcutting-potion",
+				"name": "Super Focused Woodcutting Potion"
+			}
+		]
+	},
+	{
 		"date": "2026-12-15",
 		"added": [
 			{

@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-12-15T01:46:58.544Z",
+	"fetchedAt": "2026-12-21T15:25:17.585Z",
 	"categories": [
 		{
 			"slug": "weapons",
@@ -58,8 +58,8 @@
 		{
 			"slug": "materials",
 			"name": "Materials",
-			"count": 490,
-			"craftable": 99
+			"count": 488,
+			"craftable": 100
 		},
 		{
 			"slug": "potions",
@@ -118,7 +118,7 @@
 		{
 			"slug": "vestiges",
 			"name": "Vestiges",
-			"count": 117,
+			"count": 138,
 			"craftable": 0
 		}
 	],
@@ -3045,6 +3045,121 @@
 			]
 		},
 		{
+			"slug": "a-cuff-with-wanderlust",
+			"name": "A Cuff with Wanderlust",
+			"wiki": "A Cuff with Wanderlust",
+			"icon": "A Cuff with Wanderlust.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A cuff with wanderlust is a vestige that unlocks the roving scout body from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "a-dappling-of-garou-blood",
+			"name": "A Dappling of Garou Blood",
+			"wiki": "A Dappling of Garou Blood",
+			"icon": "A Dappling of Garou Blood.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A dappling of garou blood is a vestige that unlocks the disgleiried mace from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "a-flash-of-brilliance",
+			"name": "A Flash of Brilliance",
+			"wiki": "A Flash of Brilliance",
+			"icon": "A Flash of Brilliance.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A flash of brilliance is a vestige that unlocks the disgleiried scimitar from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "a-forestworn-staff-grip",
+			"name": "A Forestworn Staff Grip",
+			"wiki": "A Forestworn Staff Grip",
+			"icon": "A Forestworn Staff Grip.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A forestworn staff grip is a vestige that unlocks the disgleiried staff from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "a-mirrored-shieldback",
+			"name": "A Mirrored Shieldback",
+			"wiki": "A Mirrored Shieldback",
+			"icon": "A Mirrored Shieldback.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A mirrored shieldback is a vestige that unlocks the disgleiried shield from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
 			"slug": "a-mysterious-crescent-carving",
 			"name": "A Mysterious Crescent Carving",
 			"wiki": "A Mysterious Crescent Carving",
@@ -3059,7 +3174,7 @@
 				{
 					"source": "Garou Druid",
 					"qty": "1",
-					"rarity": "2/100"
+					"rarity": "1/50"
 				},
 				{
 					"source": "Wildcaller Druid",
@@ -3067,6 +3182,29 @@
 					"rarity": "6/100"
 				}
 			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "a-patch-with-serens-likeness",
+			"name": "A Patch with Seren's Likeness",
+			"wiki": "A Patch with Seren's Likeness",
+			"icon": "A Patch with Seren&#39;s Likeness.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A patch with Seren's likeness is a vestige that unlocks the stoic sentry platelegs from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
@@ -3098,6 +3236,52 @@
 				{
 					"label": "Stack size",
 					"value": "10"
+				}
+			]
+		},
+		{
+			"slug": "a-scrap-conveying-elegance",
+			"name": "A Scrap Conveying Elegance",
+			"wiki": "A Scrap Conveying Elegance",
+			"icon": "A Scrap Conveying Elegance.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A scrap conveying elegance is a vestige that unlocks the disgleiried longbow from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "a-sense-of-weight",
+			"name": "A Sense of Weight",
+			"wiki": "A Sense of Weight",
+			"icon": "A Sense of Weight.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A sense of weight is a vestige that unlocks the disgleiried greatsword from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
 				}
 			]
 		},
@@ -3177,6 +3361,29 @@
 					"rarity": "Always"
 				}
 			],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "a-whispering-swatch",
+			"name": "A Whispering Swatch",
+			"wiki": "A Whispering Swatch",
+			"icon": "A Whispering Swatch.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "A whispering swatch is a vestige that unlocks the light dancer robes from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
@@ -3377,7 +3584,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "The sinister remnants of an abyssal creature.",
-			"extract": "Abyssal ashes are dropped from killing the abyssal demon. They currently have no crafting use, but can be scattered to gain 10 Prayer XP.",
+			"extract": "Abyssal ashes are remains of an abyssal demon, used in the Prayer skill. They can be scattered for 10 Prayer experience, or offered at an altar which enhances the experience rewarded.\nThey currently have no known crafting use.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -5519,7 +5726,7 @@
 			"type": "Tool",
 			"category": "tools",
 			"description": "",
-			"extract": "The adamant watering can is a tool created at the blacksmith's bench. It hydrates farming plots and has a capacity of 350 units.\nThe can may be filled with either dirty water or clean water, but not both at once. Once filled, the can cannot be filled with the opposite type until it is emptied. Players can empty the can at any time and fill it with a different water type. To fill the can, players must fill the can at a water source. Players cannot use the physical items dirty water or clean water to fill the can.\nAlong with bodies of water, players may fill the can at the rain catcher, well, water barrel, or large water barrel.\nFully hydrating a farming plot requires 50 units of water.\nNOTE: This watering can distributes 40 units of water per use.  Since a plot only requires 50 units of water to be fully watered, you essentially waste 30 units of water per plot if watering manually.  The best use case for this can is with the Humidify spell, since it holds more total water.",
+			"extract": "The adamant watering can is a tool created at the blacksmith's bench. It hydrates farming plots and has a capacity of 350 units.\nThe can may be filled with either dirty water or clean water, but not both at once. Along with bodies of water, players may fill the can at the rain catcher, well, water barrel, or large water barrel. Once filled, the can cannot be filled with the opposite type until it is emptied. Players can empty the can at any time and fill it with a different water type. To fill the can, players must fill the can at a water source. Players cannot use the physical items dirty water or clean water to fill the can.\nFully hydrating a farming plot requires 50 units of water.\nNOTE: This watering can distributes 40 units of water per use.  Since a plot only requires 50 units of water to be fully watered, you essentially waste 30 units of water per plot if watering manually.  The best use case for this can is with the Humidify spell, since it holds more total water.",
 			"recipes": [
 				{
 					"outputLabel": "Adamant Watering Can",
@@ -6306,77 +6513,72 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/33.3"
+					"rarity": "1/40"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Zogre Pack",
@@ -6491,7 +6693,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "10–20",
-					"rarity": "1/8"
+					"rarity": "12.5/100"
 				}
 			],
 			"shops": [],
@@ -7041,6 +7243,52 @@
 			"category": "vestiges",
 			"description": "Perhaps you could learn from it",
 			"extract": "An ember edged remnant of cloth was a vestige that unlocks the fire cape.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "an-unseemly-seam",
+			"name": "An Unseemly Seam",
+			"wiki": "An Unseemly Seam",
+			"icon": "An Unseemly Seam.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "An unseemly seam is a vestige that unlocks the roving scout chaps from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "an-unwanted-splinter",
+			"name": "An Unwanted Splinter",
+			"wiki": "An Unwanted Splinter",
+			"icon": "An Unwanted Splinter.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "An unwanted splinter is a vestige that unlocks the disgleiried wand from Saer - Elven Crafter's shop.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
@@ -7964,7 +8212,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "3–6",
-					"rarity": "1/19"
+					"rarity": "1/6.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -8047,7 +8295,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "3–9",
-					"rarity": "1/35"
+					"rarity": "1/11.7"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
@@ -8083,6 +8331,36 @@
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "3–6",
 					"rarity": "20/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/31.3"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–9",
+					"rarity": "1/9.7"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/26.4"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "3–6",
+					"rarity": "1/5"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "3–9",
+					"rarity": "1/7"
 				}
 			],
 			"shops": [],
@@ -8841,6 +9119,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1–2",
 					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/20.2"
 				}
 			],
 			"shops": [],
@@ -9657,7 +9940,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A richly scented incense stick made from potent herbs, offering an even more powerful burn.",
-			"extract": "Aromatic incense sticks are a processed material used in the incense burner to boost Prayer XP while offering Bones and Ashes at an Altar.\nAromatic incense sticks are also used in the secondary quest Restoring Balance.",
+			"extract": "Aromatic incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.\nAromatic incense sticks are also used in the secondary quest Restoring Balance.",
 			"recipes": [
 				{
 					"outputLabel": "Aromatic Incense Sticks",
@@ -9683,11 +9966,8 @@
 							"slug": "irit"
 						}
 					],
-					"id": "aaadd40adb",
-					"station": {
-						"name": "Crafting Table",
-						"slug": "crafting-table"
-					}
+					"id": "58302fd6d9",
+					"station": null
 				}
 			],
 			"usedIn": [],
@@ -9711,7 +9991,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A refined oil used as fuel in Incense Burners. Burns very slowly and massively increases experience gained.",
-			"extract": "Aromatic oil is a Burnable Oil used with the gilded oil burner to boost Prayer XP while sacrificing Bones and Ashes at an Altar. It is also used in the secondary quest Restoring Balance.",
+			"extract": "Aromatic oil is a burnable oil used in the gilded oil burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is also used in the secondary quest Restoring Balance.",
 			"recipes": [
 				{
 					"outputLabel": "Aromatic Oil",
@@ -10164,7 +10444,7 @@
 			"type": "Magic Weapon",
 			"category": "weapons",
 			"description": "A magical weapon carved from ash wood.",
-			"extract": "The ash battlestaff is a power level 2 magic weapon. It can be created at a crafting table using 12 ash logs, 6 rune essence, and 2 coarse thread. Unlocked after building Spinning Wheel.",
+			"extract": "The ash battlestaff is a power level 2 magic weapon. It can be created at a crafting table using 12 ash logs, 6 rune essence, and 2 coarse thread. Unlocked after obtaining coarse thread.",
 			"recipes": [
 				{
 					"outputLabel": "Ash Battlestaff",
@@ -10672,22 +10952,22 @@
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "12–24",
-					"rarity": "1/16.7"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "12–24",
-					"rarity": "1/35.2"
+					"rarity": "1/11.7"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "12–24",
-					"rarity": "1/2.5"
+					"rarity": "1/10"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "12–24",
-					"rarity": "1/7.1"
+					"rarity": "1/8.6"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
@@ -10723,6 +11003,26 @@
 					"source": "Ash Sapling",
 					"qty": "1",
 					"rarity": "Always"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "12–24",
+					"rarity": "1/31.3"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "12–24",
+					"rarity": "1/9.8"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "12–24",
+					"rarity": "1/5"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "12–24",
+					"rarity": "1/7"
 				}
 			],
 			"shops": [
@@ -10852,7 +11152,7 @@
 				},
 				{
 					"source": "Delrom",
-					"qty": "1",
+					"qty": "2",
 					"rarity": "Always"
 				},
 				{
@@ -11244,7 +11544,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "A small pile of ashes left behind by a fallen creature.",
-			"extract": "Ashes",
+			"extract": "Ashes are remains of enemies, used in the Prayer skill. They can be scattered for 10xp in Prayer, or offered at an altar which enhances the experience rewarded.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -11255,6 +11555,11 @@
 				},
 				{
 					"source": "Vault Guardian Sentinel",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Vault Overlord",
 					"qty": "1",
 					"rarity": "Always"
 				}
@@ -11328,77 +11633,72 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/33.3"
+					"rarity": "1/40"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Zogre Pack",
@@ -11493,7 +11793,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "10–20",
-					"rarity": "1/8"
+					"rarity": "12.5/100"
 				}
 			],
 			"shops": [],
@@ -11707,7 +12007,8 @@
 			"usedIn": [
 				"elegant-oil",
 				"focused-agility-potion",
-				"stamina-potion"
+				"stamina-potion",
+				"super-compost"
 			],
 			"drops": [
 				{
@@ -12563,6 +12864,29 @@
 					"currency": "Garou Chit"
 				}
 			],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "barest-whisper-of-a-pommel",
+			"name": "Barest Whisper of a Pommel",
+			"wiki": "Barest Whisper of a Pommel",
+			"icon": "Barest Whisper of a Pommel.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Barest whisper of a pommel is a vestige that unlocks the disgleiried greataxe from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -13432,7 +13756,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "Large and sturdy bones from a sizeable creature.",
-			"extract": "Big bones provide 17exp  when buried and are buriable items like bones, where players can receive these from certain creatures.\nWhen Bones to Peaches is cast on big bones, the player receives 15 cooking experience and no peaches in return.",
+			"extract": "Big bones are the remains obtained from killing monsters, which give 15 experience inPrayer when buried.\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches. However, when Bones to Peaches is cast on big bones, the player receives 15 cooking experience and no peaches in return.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -15160,7 +15484,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Blessed vessel is a type of buildable container used in the Prayer skill, they are used to hold holy water and provide additional Prayer XP when sacrificing Bones and Ashes at an Altar. There is an upgraded version unlocked at level 63 Prayer called gilded blessed vessel.",
+			"extract": "a blessed vessel is a type of vessel facility that uses holy water or sacred oil to boost Prayer experience while sacrificing remains to an altar within range. It cannot use holy elixir.\nIt is unlocked withSanctifier and Blessed Vessel at level 14 Prayer.\nAt level 63 Prayer, an enhanced vessel facility is unlocked, the gilded blessed vessel. The gilded version inherits all functionality of the standard blessed vessel, except it can utilize holy elixir.",
 			"recipes": [
 				{
 					"outputLabel": "Blessed Vessel",
@@ -15782,7 +16106,7 @@
 				{
 					"source": "KotHaar-Ket",
 					"qty": "1",
-					"rarity": "2/100"
+					"rarity": "1/50"
 				}
 			],
 			"shops": [],
@@ -16574,7 +16898,27 @@
 			"usedIn": [],
 			"drops": [
 				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
 					"source": "Buried Treasure (Brynmoor)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "1/40"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
 					"qty": "1",
 					"rarity": "1/100"
 				}
@@ -17592,7 +17936,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "A sturdy bone from a sizable creature.",
-			"extract": "Bones provide 10 Prayer xp when buried, and are retrieved from killing animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Players can also receive it by casting Bark To Bones on a tree. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.",
+			"extract": "Bones are the remains of monsters with an animalistic or humanoid appearance, which give 10 experience inPrayer when buried.\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches, or cast Bark To Bones on a tree to receive bones.\nBones can be dropped by animals such as cows, deer, and sheep. They can also be found on the ground in a cave in the Stormtouched Highlands. Upon receiving a bone for the first time, players can unlock the tannery and the stone range.",
 			"recipes": [],
 			"usedIn": [
 				"bone-club",
@@ -17716,7 +18060,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "2–4",
-					"rarity": "1/35"
+					"rarity": "1/11.7"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
@@ -17730,6 +18074,31 @@
 				},
 				{
 					"source": "Dragon Wolf",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Mage of Zamorak",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Zamorakian Acolyte",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Houndmaster Rexiton",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Rat Master Skrexis",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Summoner Flament",
 					"qty": "1",
 					"rarity": "Always"
 				},
@@ -17749,9 +18118,34 @@
 					"rarity": "1/100"
 				},
 				{
+					"source": "Vulture",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1–5",
 					"rarity": "80/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/9.7"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/26.4"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "2–4",
+					"rarity": "1/7"
 				}
 			],
 			"shops": [],
@@ -18390,7 +18784,7 @@
 			"drops": [],
 			"shops": [],
 			"unlockedBy": [],
-			"weight": 1,
+			"weight": 0.2,
 			"power": null,
 			"stats": [
 				{
@@ -21161,12 +21555,17 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "A pile of heavily scorched ashes from a creature consumed by fire.",
-			"extract": "Burnt ashes are an item.",
+			"extract": "Burnt ashes are remains of enemies, used in the Prayer skill. They can be scattered for 10xp in Prayer, or offered at an altar which enhances the experience rewarded.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
 				{
 					"source": "KotHaar-Xil",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "KotHaar-Kal",
 					"qty": "1",
 					"rarity": "Always"
 				},
@@ -24386,6 +24785,11 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "1.1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/20.2"
 				}
 			],
 			"shops": [],
@@ -24769,6 +25173,24 @@
 					"value": "50"
 				}
 			]
+		},
+		{
+			"slug": "ceridwens-lyre",
+			"name": "Ceridwen's Lyre",
+			"wiki": "Ceridwen's Lyre",
+			"icon": "Ceridwen's Lyre.png",
+			"type": "Basic Item",
+			"category": "materials",
+			"description": "A lyre attuned to the songstones and fairy rings of Disgleiried.",
+			"extract": "Ceridwen's Lyre is a musical instrument that is received from the Roving Elves quest, which also rewards the ability to craft more. Players will need the lyre to navigate through Fairy Rings and collect Harmonised Crystals by playing songs on Songstones. It previously belonged to Ceridwen, who later lets you keep it during the Roving Elves quest.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 5,
+			"power": null,
+			"stats": []
 		},
 		{
 			"slug": "chair",
@@ -25895,7 +26317,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "4–8",
-					"rarity": "1/19"
+					"rarity": "1/6.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -25926,6 +26348,21 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–6",
 					"rarity": "4.25/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/26.4"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–6",
+					"rarity": "1/5.6"
 				}
 			],
 			"shops": [
@@ -26549,6 +26986,29 @@
 			]
 		},
 		{
+			"slug": "cloth-dancing-between-your-fingers",
+			"name": "Cloth Dancing Between Your Fingers",
+			"wiki": "Cloth Dancing Between Your Fingers",
+			"icon": "Cloth Dancing Between Your Fingers.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Cloth dancing between your fingers is a vestige that unlocks the light dancer legs from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
 			"slug": "cloying-damp-cowl",
 			"name": "Cloying Damp Cowl",
 			"wiki": "Cloying Damp Cowl",
@@ -26638,6 +27098,11 @@
 					"source": "Chest (Umbral Sands)",
 					"qty": "4–8",
 					"rarity": "1.46/100"
+				},
+				{
+					"source": "Chest (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "1/1.2"
 				}
 			],
 			"shops": [
@@ -26756,12 +27221,12 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "3–9",
-					"rarity": "1/35"
+					"rarity": "1/11.7"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "3–6",
-					"rarity": "1/19"
+					"rarity": "1/6.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -26812,6 +27277,26 @@
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "3–6",
 					"rarity": "20/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/31.3"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–9",
+					"rarity": "1/9.7"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "3–6",
+					"rarity": "1/5"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "3–9",
+					"rarity": "1/7"
 				}
 			],
 			"shops": [],
@@ -27021,6 +27506,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "3–6",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -29570,7 +30065,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1–4",
-					"rarity": "1/133.3"
+					"rarity": "1/44.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -29596,6 +30091,16 @@
 					"source": "Garou Lightning Berserker",
 					"qty": "2–3",
 					"rarity": "Always"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–5",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–5",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [
@@ -32401,6 +32906,11 @@
 					"rarity": "Always"
 				},
 				{
+					"source": "Wild Jade Vine",
+					"qty": "1–2",
+					"rarity": "Always"
+				},
+				{
 					"source": "Black Dragon",
 					"qty": "12–15",
 					"rarity": "Always"
@@ -32524,18 +33034,52 @@
 			"name": "Disgleiried Crossbow Limbs",
 			"wiki": "Disgleiried Crossbow Limbs",
 			"icon": "Disgleiried Crossbow Limbs.png",
-			"type": null,
+			"type": "Component",
 			"category": "materials",
-			"description": "",
-			"extract": "",
-			"recipes": [],
+			"description": "A pair of elven crossbow limbs. Essential for creating a Disgleiried crossbow.",
+			"extract": "Disgleiried crossbow limbs are used for creating a Disgleiried crossbow. Players will need to unlock the Shimmering Sawdust vestige from Saer - Elven Crafter's shop.",
+			"recipes": [
+				{
+					"outputLabel": "Disgleiried Crossbow Limbs",
+					"outputQty": 1,
+					"requires": {
+						"label": "Shimmering Sawdust",
+						"slug": "shimmering-sawdust"
+					},
+					"skills": [
+						{
+							"name": "Artisan",
+							"xp": 40
+						}
+					],
+					"materials": [
+						{
+							"label": "Iron Bar",
+							"qty": 1,
+							"icon": "Iron Bar.png",
+							"slug": "iron-bar"
+						},
+						{
+							"label": "Harmonised Crystal",
+							"qty": 2,
+							"icon": "Harmonised Crystal.png",
+							"slug": "harmonised-crystal"
+						}
+					],
+					"id": "ce0ccb7e5a",
+					"station": {
+						"name": "Blacksmith's Bench",
+						"slug": "blacksmiths-bench"
+					}
+				}
+			],
 			"usedIn": [
 				"disgleiried-crossbow"
 			],
 			"drops": [],
 			"shops": [],
 			"unlockedBy": [],
-			"weight": null,
+			"weight": 4.5,
 			"power": null,
 			"stats": []
 		},
@@ -32546,13 +33090,16 @@
 			"icon": "Disgleiried Dagger.png",
 			"type": "Melee Weapon",
 			"category": "weapons",
-			"description": "A. elegant dagger, in the style of Disgleiried elves",
-			"extract": "The Disgleiried dagger is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Notches From A Killer's Hilt vestige.",
+			"description": "An elegant dagger, in the style of Disgleiried elves",
+			"extract": "The Disgleiried dagger is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Notches from a Killer's Hilt vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Dagger",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "Notches from a Killer's Hilt",
+						"slug": "notches-from-a-killers-hilt"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -32643,12 +33190,15 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "An elegant greataxe, in the style of Disgleiried elves.",
-			"extract": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Barest Whisper Of A Pommel vestige.",
+			"extract": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Barest Whisper of a Pommel vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Greataxe",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "Barest Whisper of a Pommel",
+						"slug": "barest-whisper-of-a-pommel"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -32733,12 +33283,15 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "An elegant greatsword, in the style of Disgleiried elves.",
-			"extract": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the A Sense Of Weight vestige.",
+			"extract": "Disgleiried greataxe is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the A Sense of Weight vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Greatsword",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "A Sense of Weight",
+						"slug": "a-sense-of-weight"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -32829,14 +33382,14 @@
 			"type": "Ranged Weapon",
 			"category": "weapons",
 			"description": "An elegant longbow, in the style of Disgleiried elves.",
-			"extract": "The Disgleiried longbow is a power level 4 longbow that can be crafted at a fletching bench after unlocking The Sight Of A Hawk vestige.",
+			"extract": "The Disgleiried longbow is a power level 4 longbow that can be crafted at a fletching bench after unlocking A Scrap Conveying Elegance vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Longbow",
 					"outputQty": 1,
 					"requires": {
-						"label": "A String of Sinew",
-						"slug": "a-string-of-sinew"
+						"label": "A Scrap Conveying Elegance",
+						"slug": "a-scrap-conveying-elegance"
 					},
 					"skills": [
 						{
@@ -32914,14 +33467,14 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "An elegant mace, in the style of Disgleiried elves.",
-			"extract": "Disgleiried mace is a power level 4 one-handed weapon that can be crafted using a blacksmith's bench after unlocking A Dappling Of Garou Blood vestige.",
+			"extract": "Disgleiried mace is a power level 4 one-handed weapon that can be crafted using a blacksmith's bench after unlocking A Dappling of Garou Blood vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Mace",
 					"outputQty": 1,
 					"requires": {
-						"label": "Remnants of a Shattered Skull",
-						"slug": "remnants-of-a-shattered-skull"
+						"label": "A Dappling of Garou Blood",
+						"slug": "a-dappling-of-garou-blood"
 					},
 					"skills": [
 						{
@@ -33007,14 +33560,14 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "An elegant scimitar, in the style of Disgleiried elves",
-			"extract": "Disgleiried scimitar is a power level 4 scimitar, crafted at a blacksmith's bench, after unlocking A Flash Of Brilliance vestige.",
+			"extract": "The Disgleiried scimitar is a power level 4 scimitar, crafted at a blacksmith's bench, after unlocking A Flash of Brilliance vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Scimitar",
 					"outputQty": 1,
 					"requires": {
-						"label": "Serrated Claw",
-						"slug": "serrated-claw"
+						"label": "A Flash of Brilliance",
+						"slug": "a-flash-of-brilliance"
 					},
 					"skills": [
 						{
@@ -33072,11 +33625,11 @@
 				},
 				{
 					"label": "Base damage",
-					"value": "51 - 107"
+					"value": "37 - 78"
 				},
 				{
 					"label": "Block",
-					"value": "52"
+					"value": "46"
 				},
 				{
 					"label": "Combo",
@@ -33105,7 +33658,10 @@
 				{
 					"outputLabel": "Disgleiried Shield",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "A Mirrored Shieldback",
+						"slug": "a-mirrored-shieldback"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -33169,13 +33725,16 @@
 			"icon": "Disgleiried Shortbow.png",
 			"type": "Ranged Weapon",
 			"category": "weapons",
-			"description": "",
+			"description": "An elegant shortbow, in the style of Disgleiried elves.",
 			"extract": "The Disgleiried shortbow is a power level 4 shortbow that can be crafted on the fletching bench after unlocking A Scrap Conveying Elegance vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Shortbow",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "The Sight of a Hawk",
+						"slug": "the-sight-of-a-hawk"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -33252,12 +33811,15 @@
 			"type": "Magic Weapon",
 			"category": "weapons",
 			"description": "An elegant staff in the style of Disgleiried elves.",
-			"extract": "Disgleiried staff is a Power level 4 Staff that can be unlocked by studying A Forestworn Staff Grip Vestige. They can be crafted on the Mystic Forge.",
+			"extract": "The Disgleiried staff is a Power level 4 Staff that can be unlocked by studying A Forestworn Staff Grip Vestige. They can be crafted on the Mystic Forge.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Staff",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "A Forestworn Staff Grip",
+						"slug": "a-forestworn-staff-grip"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -33338,14 +33900,14 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "An elegant sword, in the style of Disgleiried elves.",
-			"extract": "The Disgleiried sword is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Tumbles Down Sword Hilt vestige.",
+			"extract": "The Disgleiried sword is a power level 4 one-handed melee weapon that can be crafted at a blacksmith's bench after unlocking the Tumbledown Sword Hilt vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Sword",
 					"outputQty": 1,
 					"requires": {
-						"label": "An Educational Blade",
-						"slug": "an-educational-blade"
+						"label": "Tumbledown Sword Hilt",
+						"slug": "tumbledown-sword-hilt"
 					},
 					"skills": [
 						{
@@ -33436,7 +33998,10 @@
 				{
 					"outputLabel": "Disgleiried Wand",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "An Unwanted Splinter",
+						"slug": "an-unwanted-splinter"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -33509,12 +34074,15 @@
 			"type": "Melee Weapon",
 			"category": "weapons",
 			"description": "An elegant warhammer, in the style of Disgleiried elves.",
-			"extract": "Disgleiried warhammer is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Not Quite A Warhammer vestige.",
+			"extract": "Disgleiried warhammer is a power level 4 two-handed melee weapon created using a blacksmith's bench after unlocking the Not Quite a Warhammer vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Disgleiried Warhammer",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "Not Quite a Warhammer",
+						"slug": "not-quite-a-warhammer"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -33810,7 +34378,7 @@
 			"type": "Ranged Weapon",
 			"category": "weapons",
 			"description": "The signature weapon of the Dorgeshuun Goblin tribe. It fires Bone bolts and is surprisingly well made!",
-			"extract": "The dorgeshuun crossbow is a power level 5 crossbow that can be crafted at a fletching bench. The recipe is unlocked from the quest Even More Restless Ghosts. It can be ascended at a mystic forge using ascension cores.\nIts special effect is a hidden -25% Reload Duration, making it reload faster than other crossbows. It also can only fire bone bolts, which can similarly only be fired from this crossbow. Unlike other crossbows and bolts that split the damage between them, all of it is on the crossbow. This is to ensure that the weapon ascends correctly, and isn't forced to use weaker bolts than other crossbows. The bone bolts additionally build Bleed, and with three hits in a short time, deal 40 damage. This damage does not scale with power level.\nExcluding the bleed damage from the bone bolts, this weapon has the same base damage, reload speed, and durability as the blurite crossbow at similar power levels. With that in mind, the choice comes down to what bolts are desired, particularly enchanted bolts, as the difference is entirely down to their effects. The shadow crossbow is a notable mention as it can squeeze more damage out of enchanted bolts with +15% weakpoint damage, but it does so far slower than this or the blurite crossbow.",
+			"extract": "The dorgeshuun crossbow is a power level 5 crossbow that can be crafted at a fletching bench using bone crossbow limbs. The recipe is unlocked from the quest Even More Restless Ghosts. It can be ascended at a mystic forge using ascension cores.\nIts special effect is a hidden -25% Reload Duration, making it reload faster than other crossbows. It also can only fire bone bolts, which can similarly only be fired from this crossbow. Unlike other crossbows and bolts that split the damage between them, all of it is on the crossbow. This is to ensure that the weapon ascends correctly, and isn't forced to use weaker bolts than other crossbows. The bone bolts additionally build Bleed, and with three hits in a short time, deal 40 damage. This damage does not scale with power level.\nExcluding the bleed damage from the bone bolts, this weapon has the same base damage, reload speed, and durability as the blurite crossbow at similar power levels. With that in mind, the choice comes down to what bolts are desired, particularly enchanted bolts, as the difference is entirely down to their effects. The shadow crossbow is a notable mention as it can squeeze more damage out of enchanted bolts with +15% weakpoint damage, but it does so far slower than this or the blurite crossbow.",
 			"recipes": [
 				{
 					"outputLabel": "Dorgeshuun Crossbow",
@@ -34940,7 +35508,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "Large, sturdy bones from a mighty dragon.",
-			"extract": "Dragon Bones are associated with the Prayer skill, and are dropped by dragons.\nWhen Bones to Peaches is cast on dragon bones, the player receives 15 cooking experience and no peaches in return.",
+			"extract": "Dragon Bones are the remains obtained from killing dragons, which give 30 experience inPrayer when buried.\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches. However, when Bones to Peaches is cast on dragon bones, the player receives 15 cooking experience and no peaches in return.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -34981,6 +35549,11 @@
 				},
 				{
 					"source": "Black Dragon",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Dragon Hatchling",
 					"qty": "1",
 					"rarity": "Always"
 				}
@@ -36738,6 +37311,11 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "3–6",
 					"rarity": "1.8/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/11.1"
 				}
 			],
 			"shops": [],
@@ -36831,6 +37409,11 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "3–6",
 					"rarity": "1.8/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/11.1"
 				}
 			],
 			"shops": [],
@@ -37004,6 +37587,11 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–4",
 					"rarity": "1.8/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/11.1"
 				}
 			],
 			"shops": [],
@@ -37102,6 +37690,11 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "3–6",
 					"rarity": "1.8/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/11.1"
 				}
 			],
 			"shops": [],
@@ -37412,7 +38005,7 @@
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "2–4",
-					"rarity": "1/66.7"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
@@ -37422,7 +38015,7 @@
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "2–4",
-					"rarity": "1/28.6"
+					"rarity": "1/8.6"
 				},
 				{
 					"source": "Dwellberries (Farming)",
@@ -37708,6 +38301,11 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1–2",
 					"rarity": "1.1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–2",
+					"rarity": "1/20.2"
 				}
 			],
 			"shops": [],
@@ -37865,77 +38463,72 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/33.3"
+					"rarity": "1/40"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Zogre Pack",
@@ -38055,7 +38648,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "10–20",
-					"rarity": "1/8"
+					"rarity": "12.5/100"
 				}
 			],
 			"shops": [],
@@ -38405,7 +38998,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A refined incense stick made from fragrant herbs, burning longer and more effectively than the basic variety.",
-			"extract": "Elegant incense sticks are a processed material used in the incense burner to boost Prayer XP while offering Bones and Ashes at an Altar.",
+			"extract": "Elegant incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.",
 			"recipes": [
 				{
 					"outputLabel": "Elegant Incense Sticks",
@@ -38459,7 +39052,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A fragrant oil used as fuel in Incense Burners. Burns even more slowly than incense sticks and moderately increases experience.",
-			"extract": "Elegant oil is a Burnable Oil used with the gilded oil burner to boost Prayer XP while sacrificing Bones and Ashes at an Altar. It is also used in the secondary quest Restoring Balance.",
+			"extract": "Elegant oil is a burnable oil used in the gilded oil burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is also used in the secondary quest Restoring Balance.",
 			"recipes": [
 				{
 					"outputLabel": "Elegant Oil",
@@ -38513,7 +39106,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A potent herbal mixture brewed from rare ingredients and holy water.",
-			"extract": "Elixir is a processed material, unlocked at level 63 Prayer (along with the gilded sanctifier and gilded blessed vessel) used in making holy elixir by sanctifying it in a gilded sanctifier.",
+			"extract": "Elixir is a processed material, unlocked withGilded Sanctifier and Gilded Blessed Vessel, at level 63 Prayer. It is used in making holy elixir by sanctifying it in a gilded sanctifier.\nThis item cannot be used in a Blessed Vessel or Gilded Blessed Vessel.",
 			"recipes": [
 				{
 					"outputLabel": "Elixir",
@@ -38593,7 +39186,7 @@
 				{
 					"source": "KotHaar-Hur",
 					"qty": "1",
-					"rarity": "2/100"
+					"rarity": "1/50"
 				}
 			],
 			"shops": [],
@@ -39370,6 +39963,11 @@
 					"source": "Black Dragon",
 					"qty": "1",
 					"rarity": "1/33"
+				},
+				{
+					"source": "Dragon Hatchling",
+					"qty": "1",
+					"rarity": "1/33.4"
 				}
 			],
 			"shops": [],
@@ -39401,6 +39999,11 @@
 					"source": "Blue Dragon",
 					"qty": "1",
 					"rarity": "1/33"
+				},
+				{
+					"source": "Dragon Hatchling",
+					"qty": "1",
+					"rarity": "1/33.4"
 				}
 			],
 			"shops": [],
@@ -39456,10 +40059,86 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "A rare ensouled bone from a Demon, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
-			"extract": "Ensouled demon ashes are associated with the Prayer skill, and are dropped by lesser demons. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.",
+			"extract": "Ensouled demon ashes are associated with the Prayer skill, and are dropped by lesser demons, hellhounds, and hellrats. They must be used at the Dark Altar to summon the creature and kill it for Prayer experience.",
 			"recipes": [],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Hellhound",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Shardbound Lesser Demon",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Delrom",
+					"qty": "1",
+					"rarity": "1/33.3"
+				},
+				{
+					"source": "Hellrat",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Gnasher",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Fido",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Lurch",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Tiny",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Rufus",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Boggs",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Curly",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Nosey",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Pip",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Reek",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Patch (Hellrat)",
+					"qty": "1",
+					"rarity": "1/33.4"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 2,
@@ -39482,7 +40161,13 @@
 			"extract": "Ensouled garou bones are associated with the Prayer skill, and are dropped by garous. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.",
 			"recipes": [],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Garou Druid",
+					"qty": "1",
+					"rarity": "1/33.4"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 2,
@@ -39540,6 +40225,11 @@
 					"source": "Blightscale",
 					"qty": "1",
 					"rarity": "1/33"
+				},
+				{
+					"source": "Dragon Hatchling",
+					"qty": "1",
+					"rarity": "1/33.4"
 				}
 			],
 			"shops": [],
@@ -39612,22 +40302,27 @@
 				{
 					"source": "Tok-Xil",
 					"qty": "1",
-					"rarity": "1/33"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "KotHaar-Xil",
 					"qty": "1",
-					"rarity": "1/33"
+					"rarity": "1/33.3"
+				},
+				{
+					"source": "KotHaar-Kal",
+					"qty": "1",
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "KotHaar-Ket",
 					"qty": "1",
-					"rarity": "1/33"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "KotHaar-Hur",
 					"qty": "1",
-					"rarity": "1/33"
+					"rarity": "1/33.3"
 				}
 			],
 			"shops": [],
@@ -39688,6 +40383,11 @@
 					"source": "Red Dragon",
 					"qty": "1",
 					"rarity": "1/33"
+				},
+				{
+					"source": "Dragon Hatchling",
+					"qty": "1",
+					"rarity": "1/33.4"
 				}
 			],
 			"shops": [],
@@ -39766,7 +40466,33 @@
 			"extract": "Ensouled Zamorakian bones are associated with the Prayer skill, and are dropped by Black Knights. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.",
 			"recipes": [],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Mage of Zamorak",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Zamorakian Acolyte",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Houndmaster Rexiton",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Rat Master Skrexis",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Summoner Flament",
+					"qty": "1",
+					"rarity": "1/33.4"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 2,
@@ -39930,6 +40656,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1–2",
 					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/20.2"
 				}
 			],
 			"shops": [],
@@ -40050,7 +40781,7 @@
 			"drops": [
 				{
 					"source": "Evergreen Tree",
-					"qty": "39–40",
+					"qty": "44–45",
 					"rarity": "Always"
 				}
 			],
@@ -40229,6 +40960,29 @@
 					"currency": "Infernal Fragment"
 				}
 			],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "fabric-turning-in-the-air",
+			"name": "Fabric Turning in the Air",
+			"wiki": "Fabric Turning in the Air",
+			"icon": "Fabric Turning in the Air.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Fabric turning in the air is a vestige that unlocks the light dancer hood from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -41160,7 +41914,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "2–4",
-					"rarity": "1/35"
+					"rarity": "1/11.7"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
@@ -41196,6 +41950,16 @@
 					"source": "Aggressive Terrorbird",
 					"qty": "2–3",
 					"rarity": "1/2"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/9.7"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "2–4",
+					"rarity": "1/7"
 				}
 			],
 			"shops": [],
@@ -41573,6 +42337,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1–2",
 					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/20.2"
 				}
 			],
 			"shops": [],
@@ -42241,77 +43010,72 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/33.3"
+					"rarity": "1/40"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Zogre Pack",
@@ -42451,12 +43215,12 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "10–20",
-					"rarity": "1/8"
+					"rarity": "12.5/100"
 				},
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "10–20",
-					"rarity": "1/8"
+					"rarity": "12.5/100"
 				}
 			],
 			"shops": [],
@@ -42992,7 +43756,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/44.4"
+					"rarity": "1/14.8"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -43111,6 +43875,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1–2",
 					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/20.2"
 				}
 			],
 			"shops": [],
@@ -46658,7 +47427,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "A gilded blessed vessel is an upgraded blessed vessel unlocked at level 63 Prayer that can hold sanctified liquids others can not. It is the only blessed vessel that can hold and use holy elixir for additional Prayer XP when sacrificing Bones and Ashes at an Altar.",
+			"extract": "A gilded blessed vessel is a type of vessel facility that uses holy water, sacred oil, or holy elixir to boost Prayer experience while sacrificing remains to an altar within range.\nIt is unlocked withGilded Sanctifier and Gilded Blessed Vessel at level 63 Prayer.\nIt serves as an upgraded vessel facility compared to the blessed vessel. The gilded version inherits all functionality of the standard blessed vessel, except it can utilize holy elixir.",
 			"recipes": [
 				{
 					"outputLabel": "Gilded Blessed Vessel",
@@ -46667,7 +47436,7 @@
 					"skills": [
 						{
 							"name": "Construction",
-							"xp": 0
+							"xp": 12
 						}
 					],
 					"materials": [
@@ -46713,7 +47482,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "The highest tier Altar in the game, this one praises Guthix.\nIt is used to train the Prayer skill and to refill your prayer points.",
+			"extract": "The gilded Guthix altar is a buildable prayer altar that allows players to offer remains to gain experience in Prayer, and allows prayer points to be recharged.\nThe altar is unlocked withGilded God Altars at level 70 Prayer.\nIt is functionally equivalent to the other Gilded God Altars, being the highest tier altars in the game, though this one praises Guthix.",
 			"recipes": [
 				{
 					"outputLabel": "Gilded Guthix Altar",
@@ -46836,7 +47605,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "The gilded holy sanctifier is one of the 3 gilded sanctifiers unlocked at level 63 Prayer, this one praises Saradomin.\nIt is used to bless clean water into holy water and to turn elixir into holy elixir.",
+			"extract": "A gilded holy sanctifier is one of the three gilded sanctifiers unlocked withGilded Sanctifier and Gilded Blessed Vessel, at level 63 Prayer. All gilded sanctifiers share the same functionality, though this one praises Saradomin.\nIt is used to bless clean water into holy water, undead oil into sacred oil, and elixir into holy elixir.",
 			"recipes": [
 				{
 					"outputLabel": "Gilded Holy Sanctifier",
@@ -46891,7 +47660,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "A gilded oil burner is an upgraded building of the incense burner, unlocked at level 52 Prayer. It is used along with elegant oil or aromatic oil to boost Prayer XP when sacrificing bones and ashes at an altar.",
+			"extract": "A gilded oil burner is a burner facility that uses elegant oil or aromatic oil to boost Prayer experience while sacrificing remains to an altar within range.\nIt is unlocked withGilded Oil Burner at level 52 Prayer.\nIt serves as an upgraded burner facility compared to the Incense Burner.",
 			"recipes": [
 				{
 					"outputLabel": "Gilded Oil Burner",
@@ -47288,7 +48057,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "A gilded sanctifier of balance is one of the 3 gilded sanctifiers unlocked at level 63 Prayer, this one praises Guthix.\nIt is used to bless clean water into holy water and to turn elixir into holy elixir.",
+			"extract": "A gilded sanctifier of balance is one of the three gilded sanctifiers unlocked withGilded Sanctifier and Gilded Blessed Vessel, at level 63 Prayer. All gilded sanctifiers share the same functionality, though this one praises Guthix.\nIt is used to bless clean water into holy water, undead oil into sacred oil, and elixir into holy elixir.",
 			"recipes": [
 				{
 					"outputLabel": "Gilded Sanctifier of Balance",
@@ -47343,7 +48112,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "The highest tier Altar in the game, this one praises Saradomin.\nIt is used to train the Prayer skill and to refill your prayer points.",
+			"extract": "The gilded Saradomin altar is a buildable prayer altar that allows players to offer remains to gain experience in Prayer, and allows prayer points to be recharged.\nThe altar is unlocked withGilded God Altars at level 70 Prayer.\nIt is functionally equivalent to the other Gilded God Altars, being the highest tier altars in the game, though this one praises Saradomin.",
 			"recipes": [
 				{
 					"outputLabel": "Gilded Saradomin Altar",
@@ -47404,7 +48173,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Gilded unholy sanctifier is one of the 3 gilded sanctifiers unlocked at level 63 Prayer, this one praises Zamorak.\n\nIt is used to bless clean water into holy water and to turn elixir into holy elixir.",
+			"extract": "A gilded unholy sanctifier is one of the three gilded sanctifiers unlocked withGilded Sanctifier and Gilded Blessed Vessel, at level 63 Prayer. All gilded sanctifiers share the same functionality, though this one praises Zamorak.\nIt is used to bless clean water into holy water, undead oil into sacred oil, and elixir into holy elixir.",
 			"recipes": [
 				{
 					"outputLabel": "Gilded Unholy Sanctifier",
@@ -47459,7 +48228,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "The highest tier Altar in the game, this one praises Zamorak.\nIt is used to train the Prayer skill and to refill your prayer points.",
+			"extract": "The gilded Zamorak altar is a buildable prayer altar that allows players to offer remains to gain experience in Prayer, and allows prayer points to be recharged.\nThe altar is unlocked withGilded God Altars at level 70 Prayer.\nIt is functionally equivalent to the other Gilded God Altars, being the highest tier altars in the game, though this one praises Zamorak.",
 			"recipes": [
 				{
 					"outputLabel": "Gilded Zamorak Altar",
@@ -48746,6 +49515,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–4",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [
@@ -48943,7 +49722,7 @@
 			"type": null,
 			"category": "materials",
 			"description": "",
-			"extract": "Granite altar is a buildable facility used in the Prayer skill. The building unlocks at level 30 Prayer.",
+			"extract": "The granite altar is a buildable Prayer altar that allows players to offer remains to gain experience in Prayer, with a 300% (3x) increase compared to bury/scatter base xp. It also allows prayer points to be recharged.\nThe altar is unlocked withGranite Altar at level 30 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Granite Altar",
@@ -50085,7 +50864,27 @@
 			"usedIn": [],
 			"drops": [
 				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
 					"source": "Buried Treasure (Brynmoor)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "1/40"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
 					"qty": "1",
 					"rarity": "1/100"
 				}
@@ -52811,6 +53610,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1–2",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–2",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–2",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -53124,6 +53933,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–4",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -53242,6 +54061,7 @@
 			"recipes": [],
 			"usedIn": [
 				"disgleiried-crossbow",
+				"disgleiried-crossbow-limbs",
 				"disgleiried-dagger",
 				"disgleiried-greataxe",
 				"disgleiried-greatsword",
@@ -53311,21 +54131,6 @@
 					"source": "Harralander (node)",
 					"qty": "1",
 					"rarity": "Always"
-				},
-				{
-					"source": "Chest (Stormtouched Highlands)",
-					"qty": "1–2",
-					"rarity": "1/44.4"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "1–2",
-					"rarity": "1/6.7"
-				},
-				{
-					"source": "Chest (Bloodblight Swamp)",
-					"qty": "1–2",
-					"rarity": "1/19"
 				},
 				{
 					"source": "Plant Salvage",
@@ -53968,7 +54773,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A godly catalyst crafted in a Sanctifier, it is the best way to amplify offerings. Place some in the Blessed Vessel to massively increase offering experience.",
-			"extract": "Holy elixir is a processed material used in a gilded blessed vessel to boost Prayer XP when sacrificing Bones and Ashes at an Altar. It is made by Sanctifying elixir at a gilded sanctifier.",
+			"extract": "Holy elixir is a processed material used in a gilded blessed vessel to boost experience in Prayer when sacrificing remains at a prayer altar. It cannot be used in the standard blessed vessel.\nIt is made by Sanctifying elixir at a gilded sanctifier, which is unlocked withGilded Sanctifier and Gilded Blessed Vessel at level 63 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Holy Elixir",
@@ -54070,7 +54875,7 @@
 				},
 				{
 					"label": "Special effect",
-					"value": "* NATURE: Slightly increases therecharge rate of Prayer Point Charges. * SARADOMIN ALIGNMENT: Moderately increases the chance of lighting from Saradomin Prayer"
+					"value": "* NATURE: Slightly increases the charge rate of Prayer Point Charges. * SARADOMIN ALIGNMENT: Moderately increases the chance of lighting from Saradomin Prayer"
 				}
 			]
 		},
@@ -54082,7 +54887,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "Blessed water from a Sanctifier, use during Offering to slightly improve experience gained.",
-			"extract": "Holy water is a type of processed material made with four clean waters in a sanctifier. It may take 15 to 30 seconds for the water to process, depending on several factors.",
+			"extract": "Holy water is a processed material used in a blessed vessel or gilded blessed vessel to boost experience in Prayer when sacrificing remains at a prayer altar.\nIt is made by Sanctifying four clean water at a sanctifier, which is unlocked withSanctifier and Blessed Vessel at level 14 Prayer. It may take 15 to 30 seconds for the water to process, depending on several factors.",
 			"recipes": [
 				{
 					"outputLabel": "Holy Water",
@@ -54106,6 +54911,30 @@
 					"station": {
 						"name": "Sanctifier",
 						"slug": "sanctifier"
+					}
+				},
+				{
+					"outputLabel": "Holy Water",
+					"outputQty": 1,
+					"requires": null,
+					"skills": [
+						{
+							"name": "Artisan",
+							"xp": 20
+						}
+					],
+					"materials": [
+						{
+							"label": "Clean Water",
+							"qty": 4,
+							"icon": "Clean Water.png",
+							"slug": "clean-water"
+						}
+					],
+					"id": "d98c297628",
+					"station": {
+						"name": "Gilded Sanctifier",
+						"slug": null
 					}
 				}
 			],
@@ -54535,29 +55364,6 @@
 			]
 		},
 		{
-			"slug": "icthlarian-fetish",
-			"name": "Icthlarian Fetish",
-			"wiki": "Icthlarian Fetish",
-			"icon": "Icthlarian Fetish.png",
-			"type": "Vestige",
-			"category": "vestiges",
-			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
-			"extract": "Icthlarian fetish was the vestige that is used to unlock the pharaoh's sceptre. It used be collected after completing the quest Contact!, as long as the player has one inventory space.",
-			"recipes": [],
-			"usedIn": [],
-			"drops": [],
-			"shops": [],
-			"unlockedBy": [],
-			"weight": 0,
-			"power": null,
-			"stats": [
-				{
-					"label": "Stack size",
-					"value": "99"
-				}
-			]
-		},
-		{
 			"slug": "icthlarins-little-helper-reward-pack",
 			"name": "Icthlarin's Little Helper Reward Pack",
 			"wiki": "Icthlarin's Little Helper Reward Pack",
@@ -54938,7 +55744,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "The incense burner can be used to burn incense sticks to boost Prayer experience while sacrificing bones to an altar within range.",
+			"extract": "The incense burner is a burner facility that uses incense sticks to boost Prayer experience while sacrificing remains to an altar within range.\nIt is unlocked withIncense Burner at level 26 Prayer.\nAt level 52 Prayer, an enhanced burner facility is unlocked, the gilded oil burner.",
 			"recipes": [
 				{
 					"outputLabel": "Incense Burner",
@@ -54947,7 +55753,7 @@
 					"skills": [
 						{
 							"name": "Prayer",
-							"xp": 26
+							"xp": 12
 						}
 					],
 					"materials": [
@@ -54993,7 +55799,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A smelly incense stick made from herbs. Burns very quickly and slightly increases experience from offerings.",
-			"extract": "Incense sticks are a processed material used in the incense burner to boost Prayer XP while offering Bones and Ashes at an Altar.\nThis version of icense sticks are the lowest tier, followed by elegant incense sticks and aromatic incense sticks as the highest tier.",
+			"extract": "Incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.\nThis version of incense sticks are the lowest tier, followed by elegant incense sticks and aromatic incense sticks as the highest tier.",
 			"recipes": [
 				{
 					"outputLabel": "Incense Sticks",
@@ -55070,7 +55876,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "A smouldering pile of ashes from a creature touched by infernal fire.",
-			"extract": "Infernal ashes are an item.",
+			"extract": "Infernal ashes are remains of a Tok-Xil, used in the Prayer skill. They can be scattered for 20xp in Prayer, or offered at an altar which enhances the experience rewarded.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -56816,6 +57622,7 @@
 				"blast-furnace",
 				"blightwood-longbow",
 				"blightwood-shortbow",
+				"disgleiried-crossbow-limbs",
 				"disgleiried-dagger",
 				"disgleiried-greataxe",
 				"disgleiried-greatsword",
@@ -58004,6 +58811,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–4",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [
@@ -60629,77 +61446,72 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/26.7"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/33.3"
+					"rarity": "1/40"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "10–20",
-					"rarity": "1/6.7"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Zogre Pack",
@@ -60769,7 +61581,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "10–20",
-					"rarity": "1/8"
+					"rarity": "12.5/100"
 				}
 			],
 			"shops": [],
@@ -61005,6 +61817,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–3",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–3",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–3",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -61463,6 +62285,16 @@
 					"source": "Potion Salvage",
 					"qty": "1–2",
 					"rarity": "5/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -61592,7 +62424,18 @@
 				}
 			],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 1,
@@ -61666,6 +62509,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.57/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -61741,6 +62594,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.49/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -61816,6 +62679,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.49/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -61891,6 +62764,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.49/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -61961,6 +62844,16 @@
 					"source": "Potion Salvage",
 					"qty": "1–2",
 					"rarity": "5/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -62031,6 +62924,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.45/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -62106,6 +63009,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.49/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -62245,6 +63158,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.49/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -62320,6 +63243,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.54/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -62418,6 +63351,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.49/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -62552,6 +63495,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1",
 					"rarity": "0.49/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13.1"
 				}
 			],
 			"shops": [],
@@ -62577,12 +63530,15 @@
 			"type": "Magic Armour",
 			"category": "armour",
 			"description": "A fetching hood, styled after crystal-growing elves.",
-			"extract": "The Light Dancer Hood is a power level 4 Magic piece that is crafted with an armour bench after unlocking the Fabric Turning In The Air vestige.",
+			"extract": "The Light Dancer Hood is a power level 4 Magic piece that is crafted with an armour bench after unlocking the Fabric Turning in the Air vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Light Dancer Hood",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "Fabric Turning in the Air",
+						"slug": "fabric-turning-in-the-air"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -62672,7 +63628,10 @@
 				{
 					"outputLabel": "Light Dancer Legs",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "Cloth Dancing Between Your Fingers",
+						"slug": "cloth-dancing-between-your-fingers"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -62762,7 +63721,10 @@
 				{
 					"outputLabel": "Light Dancer Robes",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "A Whispering Swatch",
+						"slug": "a-whispering-swatch"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -62975,7 +63937,7 @@
 			"type": null,
 			"category": "materials",
 			"description": "",
-			"extract": "A wooden altar is a buildable facility used in the Prayer skill. The building unlocks at level 45 Prayer.",
+			"extract": "The limestone altar is a buildable Prayer altar that allows players to offer remains to gain experience in Prayer, with a 500% (5x) increase compared to bury/scatter base xp. It also allows prayer points to be recharged.\nThe altar is unlocked withLimestone Altar at level 45 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Limestone Altar",
@@ -64970,7 +65932,7 @@
 			"type": "Food",
 			"category": "food",
 			"description": "A sweet lunch made with maple syrup and dried redberry.",
-			"extract": "Maple toastie is a consumable food item that provides 70 health, 80 sustenance, as well as the perks Foreman's Feast and Coagulated. These perks reduce the stamina cost of Woodcutting and Mining by 33%, and reduce Bleed buildup for 600 seconds. It is made with dried redberries, maple syrup, and bread at a cooking range after receiving the recipe from Snotpit near The Grand Hall in Dowdun Reach as part of the Black Knight's Fortress (quest).",
+			"extract": "Maple toastie is a consumable food item that provides 70 health, 80 sustenance, as well as the perks Foreman's Feast and Coagulated. These perks reduce the stamina cost of Woodcutting and Mining by 33%, and reduce Bleed buildup for 600 seconds. It is made with dried redberries, maple syrup, and bread at a cooking range.",
 			"recipes": [
 				{
 					"outputLabel": "Maple Toastie",
@@ -65211,21 +66173,6 @@
 					"rarity": "Always"
 				},
 				{
-					"source": "Chest (Stormtouched Highlands)",
-					"qty": "1–2",
-					"rarity": "1/44.4"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "1–2",
-					"rarity": "1/6.7"
-				},
-				{
-					"source": "Chest (Bloodblight Swamp)",
-					"qty": "1–2",
-					"rarity": "1/19"
-				},
-				{
 					"source": "Plant Salvage",
 					"qty": "3–5",
 					"rarity": "16.67/100"
@@ -65412,7 +66359,7 @@
 				},
 				{
 					"label": "Rune damage",
-					"value": "8.4"
+					"value": "8.3"
 				},
 				{
 					"label": "Combo",
@@ -72587,6 +73534,11 @@
 					"rarity": "1/100"
 				},
 				{
+					"source": "KotHaar-Xil",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
 					"source": "KotHaar-Kal",
 					"qty": "1",
 					"rarity": "1/100"
@@ -72599,7 +73551,7 @@
 				{
 					"source": "Chest (Umbral Sands)",
 					"qty": "1",
-					"rarity": "0.33/100"
+					"rarity": "1/303.03"
 				},
 				{
 					"source": "The Radiant",
@@ -72694,6 +73646,11 @@
 					"rarity": "1/100"
 				},
 				{
+					"source": "KotHaar-Xil",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
 					"source": "KotHaar-Kal",
 					"qty": "1",
 					"rarity": "1/100"
@@ -72706,7 +73663,7 @@
 				{
 					"source": "Chest (Umbral Sands)",
 					"qty": "1",
-					"rarity": "0.33/100"
+					"rarity": "1/303.03"
 				},
 				{
 					"source": "The Radiant",
@@ -72749,6 +73706,11 @@
 				},
 				{
 					"source": "Shardbound Lesser Demon",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Delrom",
 					"qty": "1",
 					"rarity": "1/100"
 				},
@@ -72815,6 +73777,16 @@
 					"source": "Spectral Chest",
 					"qty": "1",
 					"rarity": "0.33/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/303"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/303"
 				}
 			],
 			"shops": [],
@@ -72893,6 +73865,16 @@
 					"source": "Spectral Chest",
 					"qty": "1",
 					"rarity": "0.33/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/303"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/303"
 				}
 			],
 			"shops": [],
@@ -72913,7 +73895,7 @@
 			"icon": "Magic Carpet.png",
 			"type": "Basic Item",
 			"category": "materials",
-			"description": "",
+			"description": "A carpet, woven from enchanted thread. Summon it to carry you across the desert. Unlike terrorbirds, the carpet will glide smoothly across the desert, showing you a whole new world of sandy sights.",
 			"extract": "",
 			"recipes": [],
 			"usedIn": [],
@@ -73047,6 +74029,11 @@
 					"rarity": "1/100"
 				},
 				{
+					"source": "KotHaar-Xil",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
 					"source": "KotHaar-Kal",
 					"qty": "1",
 					"rarity": "1/100"
@@ -73059,7 +74046,7 @@
 				{
 					"source": "Chest (Umbral Sands)",
 					"qty": "1",
-					"rarity": "0.34/100"
+					"rarity": "1/294.12"
 				},
 				{
 					"source": "The Radiant",
@@ -73132,6 +74119,16 @@
 					"source": "Spectral Chest",
 					"qty": "1",
 					"rarity": "0.33/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/294.1"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/294.1"
 				}
 			],
 			"shops": [],
@@ -73169,6 +74166,11 @@
 				},
 				{
 					"source": "Shardbound Lesser Demon",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Delrom",
 					"qty": "1",
 					"rarity": "1/100"
 				},
@@ -73223,6 +74225,11 @@
 				},
 				{
 					"source": "Shardbound Lesser Demon",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Delrom",
 					"qty": "1",
 					"rarity": "1/100"
 				},
@@ -74475,77 +75482,72 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "10–20",
-					"rarity": "1/16"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "10–20",
-					"rarity": "1/16"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "10–20",
-					"rarity": "1/16"
+					"rarity": "1/32"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "1/20"
+					"rarity": "1/40"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "10–20",
-					"rarity": "1/4"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "10–20",
-					"rarity": "1/4"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Zogre Pack",
@@ -74590,7 +75592,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "10–20",
-					"rarity": "1/8"
+					"rarity": "12.5/100"
 				}
 			],
 			"shops": [],
@@ -75080,6 +76082,52 @@
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 1,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "not-quite-a-warhammer",
+			"name": "Not Quite a Warhammer",
+			"wiki": "Not Quite a Warhammer",
+			"icon": "Not Quite a Warhammer.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Not quite a warhammer is a vestige that unlocks the disgleiried warhammer from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "notches-from-a-killers-hilt",
+			"name": "Notches from a Killer's Hilt",
+			"wiki": "Notches from a Killer's Hilt",
+			"icon": "Notches from a Killer&#39;s Hilt.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Notches from a killer's hilt is a vestige that unlocks the disgleiried dagger from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
 			"power": null,
 			"stats": [
 				{
@@ -76625,7 +77673,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "An open book is a type of literature decoration that is unlocked after crafting leather for the first time.",
+			"extract": "An open book is a type of literature decoration that is unlocked after crafting leather for the first time and only after discovering a Skill Tome Vol. 1.",
 			"recipes": [
 				{
 					"outputLabel": "Open Book",
@@ -80126,7 +81174,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/5.9"
+					"rarity": "1/10"
 				}
 			],
 			"shops": [],
@@ -80391,7 +81439,7 @@
 			"slug": "plan-desert-vase-collection-02",
 			"name": "PLAN: Desert Vase Collection 02",
 			"wiki": "PLAN: Desert Vase Collection 02",
-			"icon": "PLAN- Desert Vase Collection 02.png",
+			"icon": "PLAN: Desert Vase Collection 02.png",
 			"type": "Consumable",
 			"category": "materials",
 			"description": "",
@@ -80420,7 +81468,7 @@
 			"slug": "plan-desert-vase-collection-03",
 			"name": "PLAN: Desert Vase Collection 03",
 			"wiki": "PLAN: Desert Vase Collection 03",
-			"icon": "PLAN- Desert Vase Collection 03.png",
+			"icon": "PLAN: Desert Vase Collection 03.png",
 			"type": "Consumable",
 			"category": "materials",
 			"description": "",
@@ -80449,7 +81497,7 @@
 			"slug": "plan-desert-vase-collection-04",
 			"name": "PLAN: Desert Vase Collection 04",
 			"wiki": "PLAN: Desert Vase Collection 04",
-			"icon": "PLAN- Desert Vase Collection 04.png",
+			"icon": "PLAN: Desert Vase Collection 04.png",
 			"type": "Consumable",
 			"category": "materials",
 			"description": "",
@@ -80830,22 +81878,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/111.1"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -80874,22 +81922,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/111.1"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -80918,22 +81966,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/111.1"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -80962,22 +82010,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/111.1"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -81006,22 +82054,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/111.1"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -81050,22 +82098,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/111.1"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -81094,22 +82142,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/111.1"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -81138,22 +82186,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/95.2"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -81182,22 +82230,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/95.2"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -81226,22 +82274,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/95.2"
+					"rarity": "1/33.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/150.2"
 				}
 			],
 			"shops": [],
@@ -81270,22 +82318,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/95.2"
+					"rarity": "1/33.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/142.9"
+					"rarity": "1/150.2"
 				}
 			],
 			"shops": [],
@@ -81314,22 +82362,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/83.3"
+					"rarity": "1/33.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				}
 			],
 			"shops": [],
@@ -81358,22 +82406,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/83.3"
+					"rarity": "1/33.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				}
 			],
 			"shops": [],
@@ -81402,22 +82450,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/83.3"
+					"rarity": "1/33.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/125"
+					"rarity": "1/150.2"
 				}
 			],
 			"shops": [],
@@ -81446,22 +82494,22 @@
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/111.1"
+					"rarity": "1/33.3"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/166.7"
+					"rarity": "1/149.9"
 				}
 			],
 			"shops": [],
@@ -82943,7 +83991,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/5.9"
+					"rarity": "1/10"
 				}
 			],
 			"shops": [],
@@ -82972,7 +84020,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/5.9"
+					"rarity": "1/10"
 				}
 			],
 			"shops": [],
@@ -83001,7 +84049,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/5.9"
+					"rarity": "1/10"
 				}
 			],
 			"shops": [],
@@ -83240,75 +84288,6 @@
 					"rarity": "1/53.3"
 				}
 			],
-			"shops": [],
-			"unlockedBy": [],
-			"weight": 0,
-			"power": null,
-			"stats": [
-				{
-					"label": "Stack size",
-					"value": "99"
-				}
-			]
-		},
-		{
-			"slug": "plan-religious-rug-guthix",
-			"name": "PLAN: Religious Rug - Guthix",
-			"wiki": "PLAN: Religious Rug - Guthix",
-			"icon": "PLAN- Religious Rug - Guthix.png",
-			"type": "Consumable",
-			"category": "materials",
-			"description": "",
-			"extract": "Religious rug - Guthix",
-			"recipes": [],
-			"usedIn": [],
-			"drops": [],
-			"shops": [],
-			"unlockedBy": [],
-			"weight": 0,
-			"power": null,
-			"stats": [
-				{
-					"label": "Stack size",
-					"value": "99"
-				}
-			]
-		},
-		{
-			"slug": "plan-religious-rug-saradomin",
-			"name": "PLAN: Religious Rug - Saradomin",
-			"wiki": "PLAN: Religious Rug - Saradomin",
-			"icon": "PLAN- Religious Rug - Saradomin.png",
-			"type": "Consumable",
-			"category": "materials",
-			"description": "",
-			"extract": "Religious rug - Saradomin",
-			"recipes": [],
-			"usedIn": [],
-			"drops": [],
-			"shops": [],
-			"unlockedBy": [],
-			"weight": 0,
-			"power": null,
-			"stats": [
-				{
-					"label": "Stack size",
-					"value": "99"
-				}
-			]
-		},
-		{
-			"slug": "plan-religious-rug-zamorak",
-			"name": "PLAN: Religious Rug - Zamorak",
-			"wiki": "PLAN: Religious Rug - Zamorak",
-			"icon": "PLAN- Religious Rug - Zamorak.png",
-			"type": "Consumable",
-			"category": "materials",
-			"description": "",
-			"extract": "Religious rug - Zamorak",
-			"recipes": [],
-			"usedIn": [],
-			"drops": [],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
@@ -83925,6 +84904,11 @@
 					"source": "Burial Mound",
 					"qty": "1",
 					"rarity": "Always"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "Always"
 				}
 			],
 			"shops": [],
@@ -83953,7 +84937,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/5.9"
+					"rarity": "1/10"
 				}
 			],
 			"shops": [],
@@ -84420,7 +85404,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/5.9"
+					"rarity": "1/10"
 				}
 			],
 			"shops": [],
@@ -86103,7 +87087,7 @@
 			"type": "Basic Item",
 			"category": "capes",
 			"description": "Congratulations! Reaching level 99 in Prayer is an astonishing feat. Wear this cape with pride.",
-			"extract": "The Prayer cape is a Cape of Accomplishment that requires 99 Prayer to craft and wear.\nIt's Special Effect states: While worn, increases the recharge rate of Prayer Point charges.",
+			"extract": "The Prayer cape is a Cape of Accomplishment that requires 99 Prayer to craft and wear.\nIt's Special Effect states: While worn, it increases the recharge rate of Prayer Point charges by 66%.",
 			"recipes": [
 				{
 					"outputLabel": "Prayer Cape",
@@ -86876,6 +87860,11 @@
 					"source": "Net Fishing Spot",
 					"qty": "1",
 					"rarity": "1.5/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "1.5/100"
 				}
 			],
 			"shops": [],
@@ -86954,6 +87943,11 @@
 			"drops": [
 				{
 					"source": "Net Fishing Spot",
+					"qty": "1",
+					"rarity": "1.5/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1.5/100"
 				}
@@ -87759,6 +88753,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1–2",
 					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/20.2"
 				}
 			],
 			"shops": [],
@@ -88204,7 +89203,27 @@
 			"usedIn": [],
 			"drops": [
 				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
 					"source": "Buried Treasure (Brynmoor)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "1/40"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
 					"qty": "1",
 					"rarity": "1/100"
 				}
@@ -89306,7 +90325,7 @@
 			"type": "Raw Ingredient",
 			"category": "food",
 			"description": "Doesn't look like much now, but sear it on a bonfire and receive a delicious treat.",
-			"extract": "Raw anchovies are a Power Level 3 raw ingredient, which means they can be cooked at a campfire or grill into seared anchovies starting at Cooking level 27, and not burnt into burnt anchovies at level 41. They can also be used to make anchovy bait. They can be gathered from net fishing spots with at least a wool net in Fractured Plains and Stormtouched Highlands.",
+			"extract": "Raw anchovies are a Power Level 3 raw ingredient, which means they can be cooked at a campfire or grill into seared anchovies starting at Cooking level 27, and not burnt into burnt anchovies at level 41. They can also be used to make anchovy bait. They can be gathered from net fishing spots with at least a wool net in Fractured Plains, Stormtouched Highlands, and at the Scorned Wilderness.",
 			"recipes": [],
 			"usedIn": [
 				"agony-auntchovy",
@@ -89328,6 +90347,21 @@
 				},
 				{
 					"source": "Net Fishing Spot",
+					"qty": "3",
+					"rarity": "10/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "60/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "2",
+					"rarity": "30/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
 					"qty": "3",
 					"rarity": "10/100"
 				}
@@ -89697,6 +90731,21 @@
 					"source": "Net Fishing Spot",
 					"qty": "3",
 					"rarity": "10/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "60/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "2",
+					"rarity": "30/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "3",
+					"rarity": "10/100"
 				}
 			],
 			"shops": [],
@@ -89807,6 +90856,21 @@
 					"source": "Net Fishing Spot",
 					"qty": "3",
 					"rarity": "10/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "60/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "2",
+					"rarity": "30/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "3",
+					"rarity": "10/100"
 				}
 			],
 			"shops": [],
@@ -89849,6 +90913,21 @@
 				},
 				{
 					"source": "Net Fishing Spot",
+					"qty": "3",
+					"rarity": "10/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "60/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "2",
+					"rarity": "30/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
 					"qty": "3",
 					"rarity": "10/100"
 				}
@@ -90019,6 +91098,21 @@
 				},
 				{
 					"source": "Net Fishing Spot",
+					"qty": "3",
+					"rarity": "10/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "60/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "2",
+					"rarity": "30/100"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
 					"qty": "3",
 					"rarity": "10/100"
 				}
@@ -90879,9 +91973,29 @@
 			"usedIn": [],
 			"drops": [
 				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/20"
+				},
+				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
 					"rarity": "5/100"
+				},
+				{
+					"source": "Chest (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "1/40"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/20"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/20"
 				}
 			],
 			"shops": [],
@@ -91326,17 +92440,17 @@
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "4–8",
-					"rarity": "1/33.3"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "4–8",
-					"rarity": "1/5"
+					"rarity": "1/10"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "4–8",
-					"rarity": "1/14.3"
+					"rarity": "1/8.6"
 				},
 				{
 					"source": "Redberries (Farming)",
@@ -91539,6 +92653,11 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "1–3",
 					"rarity": "1.2/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–3",
+					"rarity": "1/18.5"
 				}
 			],
 			"shops": [],
@@ -92168,6 +93287,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1–2",
 					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/20.2"
 				}
 			],
 			"shops": [],
@@ -93451,6 +94575,29 @@
 			]
 		},
 		{
+			"slug": "robust-stitches-and-hems",
+			"name": "Robust Stitches and Hems",
+			"wiki": "Robust Stitches and Hems",
+			"icon": "Robust Stitches and Hems.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Robust stitches and hems is a vestige that unlocks the stoic sentry helmet from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
 			"slug": "rolled-moon-garou-carpet-01",
 			"name": "Rolled Moon Garou Carpet 01",
 			"wiki": "Rolled Moon Garou Carpet 01",
@@ -93924,12 +95071,15 @@
 			"type": "Ranged Armour",
 			"category": "armour",
 			"description": "A lightweight body, styled after the ranger elves of Disgleiried.",
-			"extract": "The roving scout body is a power level 4 Ranged piece that is crafted with an armour bench after unlocking the A Cuff With Wanderlust Vestige.",
+			"extract": "The roving scout body is a power level 4 Ranged piece that is crafted with an armour bench after unlocking the A Cuff with Wanderlust Vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Roving Scout Body",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "A Cuff with Wanderlust",
+						"slug": "a-cuff-with-wanderlust"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -94025,7 +95175,10 @@
 				{
 					"outputLabel": "Roving Scout Chaps",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "An Unseemly Seam",
+						"slug": "an-unseemly-seam"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -94121,7 +95274,10 @@
 				{
 					"outputLabel": "Roving Scout Cowl",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "The Forever Rolling Button",
+						"slug": "the-forever-rolling-button"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -95301,9 +96457,9 @@
 					"rarity": "1/17.8"
 				},
 				{
-					"source": "Chest (Fellhollow)",
-					"qty": "Unknown",
-					"rarity": "Unknown"
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "5/100"
 				}
 			],
 			"shops": [],
@@ -96772,7 +97928,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A sanctified oil used in Offering Rituals to moderately boost Prayer Experience.",
-			"extract": "Sacred oil is one of the materials required for making power level 5 armour. It can also be used in a Blessed Vessel to provide an experience boost when offering bones and ashes at an altar.",
+			"extract": "Sacred oil is one of the materials required for making power level 5 armour.  The oil can also be used in a blessed vessel or gilded blessed vessel to boost experience in Prayer when sacrificing remains at a prayer altar.\nIt is made by Sanctifying undead oil at a sanctifier, which is unlocked withSanctifier and Blessed Vessel at level 14 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Sacred Oil",
@@ -96796,6 +97952,30 @@
 					"station": {
 						"name": "Sanctifier",
 						"slug": "sanctifier"
+					}
+				},
+				{
+					"outputLabel": "Sacred Oil",
+					"outputQty": 1,
+					"requires": null,
+					"skills": [
+						{
+							"name": "Artisan",
+							"xp": 20
+						}
+					],
+					"materials": [
+						{
+							"label": "Undead Oil",
+							"qty": 1,
+							"icon": "Undead Oil.png",
+							"slug": "undead-oil"
+						}
+					],
+					"id": "9615137a7c",
+					"station": {
+						"name": "Gilded Sanctifier",
+						"slug": null
 					}
 				}
 			],
@@ -96968,7 +98148,7 @@
 			"type": null,
 			"category": "crafting-stations",
 			"description": "",
-			"extract": "A sanctifier is a buildable object unlocked at level 14 Prayer, it is used to bless clean water into holy water. \n\nAt level 63 Prayer there is an upgraded version in 3 different god variants (gilded holy sanctifier, gilded sanctifier of balance and gilded unholy sanctifier) unlocked, which can turn elixir into holy elixir as well as bless clean water into holy water.",
+			"extract": "A sanctifier is a buildable object unlocked withSanctifier and Blessed Vessel at level 14 Prayer. It is used to bless clean water into holy water, and undead oil into sacred oil. \nThis sanctifier cannot create holy elixir. At level 63 Prayer, Gilded Sanctifier and Gilded Blessed Vessel, unlocks gilded sanctifiers, which are upgraded variants of the sanctifier. The upgraded variants can create holy elixir, along with anything the normal sanctifier can create.",
 			"recipes": [
 				{
 					"outputLabel": "Sanctifier",
@@ -97073,7 +98253,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "3–6",
-					"rarity": "1/133.3"
+					"rarity": "1/44.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -98346,7 +99526,13 @@
 			"extract": "Scratchy Sackcloth is a vestige used to unlock the Shroud of Noggin. It can be obtained from the buried chest at the end of X Marks the Spot.",
 			"recipes": [],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "Always"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 0,
@@ -99383,7 +100569,7 @@
 				{
 					"source": "KotHaar-Kal",
 					"qty": "1",
-					"rarity": "2/100"
+					"rarity": "1/50"
 				}
 			],
 			"shops": [],
@@ -99439,6 +100625,29 @@
 			"weight": null,
 			"power": null,
 			"stats": []
+		},
+		{
+			"slug": "shimmering-sawdust",
+			"name": "Shimmering Sawdust",
+			"wiki": "Shimmering Sawdust",
+			"icon": "Shimmering Sawdust.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Shimmering sawdust is a vestige that unlocks both the disgleiried crossbow limbs and the Disgleiried Crossbow.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
 		},
 		{
 			"slug": "shimmerscale-powder",
@@ -101135,6 +102344,16 @@
 					"source": "Aggressive Terrorbird",
 					"qty": "2–4",
 					"rarity": "Always"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–2",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–2",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -101155,7 +102374,7 @@
 			"icon": "Shred of Sunbleached Weave.png",
 			"type": "Vestige",
 			"category": "vestiges",
-			"description": "Perhaps you could learn from it",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
 			"extract": "Shred of sunbleached weave is a vestige that unlocks the creation of the Umbral Sands cape.",
 			"recipes": [],
 			"usedIn": [],
@@ -101869,6 +103088,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–4",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [
@@ -102612,7 +103841,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Skill tome - Prayer is a decorative version of the Tome of Prayer - Vol 1.",
+			"extract": "Skill tome - Prayer is a decorative version of the Tome of Prayer - Vol 1.\nThe decoration is unlocked after completing Know It In Your Bones, a secondary quest.",
 			"recipes": [
 				{
 					"outputLabel": "Skill Tome - Prayer",
@@ -103151,7 +104380,7 @@
 			"type": null,
 			"category": "buildings",
 			"description": "",
-			"extract": "Skill tome (standing) - Prayer is a decorative version of the Tome of Prayer - Vol 1. It is a standing version of the skill tome - Prayer.",
+			"extract": "Skill tome (standing) - Prayer is a decorative version of the Tome of Prayer - Vol 1. It is a standing version of the skill tome - Prayer.\nThe decoration is unlocked after completing Know It In Your Bones, a secondary quest.",
 			"recipes": [
 				{
 					"outputLabel": "Skill Tome (Standing) - Prayer",
@@ -104424,7 +105653,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "",
-			"extract": "Small bones provide 5 when buried.",
+			"extract": "Small bones  are the remains obtained from killing monsters, which give 5 experience inPrayer when buried. Players may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.",
 			"recipes": [],
 			"usedIn": [
 				"bone-dagger",
@@ -104482,7 +105711,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "2–4",
-					"rarity": "1/35"
+					"rarity": "1/11.7"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
@@ -104531,8 +105760,33 @@
 				},
 				{
 					"source": "Chest (Fellhollow)",
-					"qty": "Unknown",
-					"rarity": "Unknown"
+					"qty": "1–3",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/31.3"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/9.7"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–3",
+					"rarity": "1/26.4"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "2–4",
+					"rarity": "1/5"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "2–4",
+					"rarity": "1/7"
 				}
 			],
 			"shops": [],
@@ -106010,8 +107264,8 @@
 				},
 				{
 					"source": "Chest (Fellhollow)",
-					"qty": "Unknown",
-					"rarity": "Unknown"
+					"qty": "3–6",
+					"rarity": "1/6.3"
 				}
 			],
 			"shops": [],
@@ -106176,7 +107430,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1–2",
-					"rarity": "1/44.4"
+					"rarity": "1/14.8"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -106541,8 +107795,18 @@
 				},
 				{
 					"source": "Chest (Fellhollow)",
-					"qty": "Unknown",
-					"rarity": "Unknown"
+					"qty": "10–15",
+					"rarity": "70/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "15–25",
+					"rarity": "20/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "25–40",
+					"rarity": "10/100"
 				}
 			],
 			"shops": [],
@@ -110822,7 +112086,10 @@
 				{
 					"outputLabel": "Stoic Sentry Helmet",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "Robust Stitches and Hems",
+						"slug": "robust-stitches-and-hems"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -110918,7 +112185,10 @@
 				{
 					"outputLabel": "Stoic Sentry Platebody",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "Stubbornly Stained Leather",
+						"slug": "stubbornly-stained-leather"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -111009,12 +112279,15 @@
 			"type": "Melee Armour",
 			"category": "armour",
 			"description": "A robust platelegs, styled after the guards of Fynedfa.",
-			"extract": "The stoic sentry platelegs is a power level 4 melee armour piece that is crafted with an armour bench after unlocking A Patch With Seren's Likeness vestige.",
+			"extract": "The stoic sentry platelegs is a power level 4 melee armour piece that is crafted with an armour bench after unlocking A Patch with Seren's Likeness vestige.",
 			"recipes": [
 				{
 					"outputLabel": "Stoic Sentry Platelegs",
 					"outputQty": 1,
-					"requires": null,
+					"requires": {
+						"label": "A Patch with Seren's Likeness",
+						"slug": "a-patch-with-serens-likeness"
+					},
 					"skills": [
 						{
 							"name": "Artisan",
@@ -111272,13 +112545,18 @@
 				},
 				{
 					"source": "Chest (Fractured Plains)",
-					"qty": "12–24",
-					"rarity": "1/35"
+					"qty": "1",
+					"rarity": "1/1.1"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "12–24",
-					"rarity": "1/13.3"
+					"rarity": "1/11.7"
+				},
+				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "12–24",
+					"rarity": "1/4.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -111412,8 +112690,38 @@
 				},
 				{
 					"source": "Chest (Fellhollow)",
-					"qty": "Unknown",
-					"rarity": "Unknown"
+					"qty": "1",
+					"rarity": "1/1.1"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "12–24",
+					"rarity": "1/31.3"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "12–24",
+					"rarity": "1/9.7"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "20/100"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "12–24",
+					"rarity": "1/5"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "12–24",
+					"rarity": "1/7"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/1.1"
 				}
 			],
 			"shops": [
@@ -112465,6 +113773,29 @@
 					"label": "Hydration",
 					"value": "10"
 				},
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
+			"slug": "stubbornly-stained-leather",
+			"name": "Stubbornly Stained Leather",
+			"wiki": "Stubbornly Stained Leather",
+			"icon": "Stubbornly Stained Leather.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Stubbornly stained leather is a vestige that unlocks the stoic sentry platebody from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
 				{
 					"label": "Stack size",
 					"value": "99"
@@ -113620,6 +114951,25 @@
 					"skills": [],
 					"materials": [
 						{
+							"label": "Avantoe",
+							"qty": 1,
+							"icon": "Avantoe.png",
+							"slug": "avantoe"
+						}
+					],
+					"id": "d00298f4db",
+					"station": {
+						"name": "Super Compost Bin",
+						"slug": "super-compost-bin"
+					}
+				},
+				{
+					"outputLabel": "Super Compost",
+					"outputQty": 10,
+					"requires": null,
+					"skills": [],
+					"materials": [
+						{
 							"label": "Pristine Inconsolable Catfish",
 							"qty": 1,
 							"icon": "Pristine Inconsolable Catfish.png",
@@ -113716,15 +115066,9 @@
 							"qty": 1,
 							"icon": "Focused Agility Potion.png",
 							"slug": "focused-agility-potion"
-						},
-						{
-							"label": "Wild Anima",
-							"qty": 1,
-							"icon": "Wild Anima.png",
-							"slug": "wild-anima"
 						}
 					],
-					"id": "73cf49c93e",
+					"id": "87bbc111fb",
 					"station": {
 						"name": "Imbuing Barrel",
 						"slug": "imbuing-barrel"
@@ -113832,15 +115176,9 @@
 							"qty": 1,
 							"icon": "Focused Attack Potion.png",
 							"slug": "focused-attack-potion"
-						},
-						{
-							"label": "Wild Anima",
-							"qty": 1,
-							"icon": "Wild Anima.png",
-							"slug": "wild-anima"
 						}
 					],
-					"id": "cd0bf757ac",
+					"id": "028cce4388",
 					"station": {
 						"name": "Imbuing Barrel",
 						"slug": "imbuing-barrel"
@@ -113896,15 +115234,9 @@
 							"qty": 1,
 							"icon": "Focused Construction Potion.png",
 							"slug": "focused-construction-potion"
-						},
-						{
-							"label": "Wild Anima",
-							"qty": 1,
-							"icon": "Wild Anima.png",
-							"slug": "wild-anima"
 						}
 					],
-					"id": "21280fa94d",
+					"id": "0a90e6ea52",
 					"station": {
 						"name": "Imbuing Barrel",
 						"slug": "imbuing-barrel"
@@ -113960,15 +115292,9 @@
 							"qty": 1,
 							"icon": "Focused Cooking Potion.png",
 							"slug": "focused-cooking-potion"
-						},
-						{
-							"label": "Wild Anima",
-							"qty": 1,
-							"icon": "Wild Anima.png",
-							"slug": "wild-anima"
 						}
 					],
-					"id": "3ded13780d",
+					"id": "ada1b902dd",
 					"station": {
 						"name": "Imbuing Barrel",
 						"slug": "imbuing-barrel"
@@ -114024,15 +115350,9 @@
 							"qty": 1,
 							"icon": "Focused Farming Potion.png",
 							"slug": "focused-farming-potion"
-						},
-						{
-							"label": "Wild Anima",
-							"qty": 1,
-							"icon": "Wild Anima.png",
-							"slug": "wild-anima"
 						}
 					],
-					"id": "88e1a8bc40",
+					"id": "dbbb3aa977",
 					"station": {
 						"name": "Imbuing Barrel",
 						"slug": "imbuing-barrel"
@@ -114088,15 +115408,9 @@
 							"qty": 1,
 							"icon": "Focused Fishing Potion.png",
 							"slug": "focused-fishing-potion"
-						},
-						{
-							"label": "Wild Anima",
-							"qty": 1,
-							"icon": "Wild Anima.png",
-							"slug": "wild-anima"
 						}
 					],
-					"id": "17eecfdae3",
+					"id": "bd1c354e44",
 					"station": {
 						"name": "Imbuing Barrel",
 						"slug": "imbuing-barrel"
@@ -114249,7 +115563,7 @@
 				},
 				{
 					"label": "Stack size",
-					"value": "99"
+					"value": "50"
 				}
 			]
 		},
@@ -114279,15 +115593,9 @@
 							"qty": 1,
 							"icon": "Focused Runecrafting Potion.png",
 							"slug": "focused-runecrafting-potion"
-						},
-						{
-							"label": "Wild Anima",
-							"qty": 1,
-							"icon": "Wild Anima.png",
-							"slug": "wild-anima"
 						}
 					],
-					"id": "941adc461d",
+					"id": "f7947aea6f",
 					"station": {
 						"name": "Imbuing Barrel",
 						"slug": "imbuing-barrel"
@@ -114343,15 +115651,9 @@
 							"qty": 1,
 							"icon": "Focused Woodcutting Potion.png",
 							"slug": "focused-woodcutting-potion"
-						},
-						{
-							"label": "Wild Anima",
-							"qty": 1,
-							"icon": "Wild Anima.png",
-							"slug": "wild-anima"
 						}
 					],
-					"id": "50a6aa3200",
+					"id": "35e9843659",
 					"station": {
 						"name": "Imbuing Barrel",
 						"slug": "imbuing-barrel"
@@ -114505,7 +115807,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "Exceptionally large and sturdy bones from a powerful dragon.",
-			"extract": "Superior Dragon Bones provide 55exp and are drops exclusively from defeating Kuldra, the God-Eater and Fuzan. Players can obtain two or three bones from redeeming Kuldra's Head to Commander Zilyana along with the queenslayer's reward pack. Players can also receive at least 1 bone from Fuzan when running through the Fight Cave.\nWhen Bones to Peaches is cast on superior dragon bones, the player receives 15 cooking experience and no peaches in return.",
+			"extract": "Superior Dragon Bones  are the remains obtained from defeating Kuldra, the God-Eater and Fuzan, which give 50 experience inPrayer when buried.\nPlayers can obtain two or three bones from redeeming Kuldra's Head to Commander Zilyana along with the queenslayer's reward pack. Players can also receive at least 1 bone from Fuzan when running through the Fight Cave.\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches. However, when Bones to Peaches is cast on superior dragon bones, the player receives 15 cooking experience and no peaches in return.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -114960,8 +116262,18 @@
 				},
 				{
 					"source": "Chest (Fellhollow)",
-					"qty": "Unknown",
-					"rarity": "Unknown"
+					"qty": "3–6",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/26.4"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–6",
+					"rarity": "1/1.9"
 				}
 			],
 			"shops": [
@@ -116104,6 +117416,29 @@
 			]
 		},
 		{
+			"slug": "the-forever-rolling-button",
+			"name": "The Forever Rolling Button",
+			"wiki": "The Forever Rolling Button",
+			"icon": "The Forever Rolling Button.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "The forever rolling button is a vestige that unlocks the roving scout cowl from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
+		},
+		{
 			"slug": "the-importance-of-chaos",
 			"name": "The Importance of Chaos",
 			"wiki": "The Importance of Chaos",
@@ -116172,6 +117507,29 @@
 			"weight": null,
 			"power": null,
 			"stats": []
+		},
+		{
+			"slug": "the-sight-of-a-hawk",
+			"name": "The Sight of a Hawk",
+			"wiki": "The Sight of a Hawk",
+			"icon": "The Sight of a Hawk.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "The sight of a hawk is a vestige that unlocks the disgleiried shortbow from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
 		},
 		{
 			"slug": "the-wrath-of-baba-potterington",
@@ -116343,7 +117701,7 @@
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1–4",
-					"rarity": "1/133.3"
+					"rarity": "1/44.4"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
@@ -116369,6 +117727,16 @@
 					"source": "Garou Lightning Berserker",
 					"qty": "2–3",
 					"rarity": "Always"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–5",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–5",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [
@@ -116447,8 +117815,8 @@
 			"icon": "Titan Bones.png",
 			"type": "Basic Item",
 			"category": "materials",
-			"description": "Massive bones from a creature of immense strength",
-			"extract": "Titan bones are bones obtained from killing Black Knight Titan. \nWhen Bones to Peaches is cast on Titan bones, the player receives 15 Cooking experience and no peaches in return.",
+			"description": "Massive bones from a creature of immense strength.",
+			"extract": "Titan bones are the remains obtained from killing Black Knight Titan, which give 30 Prayer experience when buried.\nPlayers may also use the Bones to Peaches spell to turn normal bones into peaches. However, when Bones to Peaches is cast on titan bones, the player receives 15 Cooking experience and no peaches in return.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -116985,37 +118353,42 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117037,9 +118410,19 @@
 			"usedIn": [],
 			"drops": [
 				{
+					"source": "Chest (Umbral Sands)",
+					"qty": "1",
+					"rarity": "1/11.9"
+				},
+				{
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117068,37 +118451,42 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117148,6 +118536,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117171,37 +118564,42 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117256,6 +118654,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117279,42 +118682,47 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Restless Ghosts Reward Pack",
 					"qty": "1",
 					"rarity": "Always"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117359,6 +118767,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117382,37 +118795,42 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117467,6 +118885,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117495,37 +118918,42 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117580,6 +119008,11 @@
 					"source": "A Reel Downer Reward Pack",
 					"qty": "1",
 					"rarity": "Always"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117608,37 +119041,42 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117688,6 +119126,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117711,42 +119154,47 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Restless Ghosts Reward Pack",
 					"qty": "1",
 					"rarity": "Always"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117796,6 +119244,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117815,7 +119268,48 @@
 			"extract": "Tome of Prayer - Vol 1 is a skill tome that grants 100 Prayer experience.",
 			"recipes": [],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Chest (Skeklac Kara)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Takla Kara)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Chaktan Kara)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Kletterbuja Kara)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Vertentis Kara)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Crasorak Kara)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Thishepen Kara)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 2,
@@ -117843,6 +119337,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "2",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117871,37 +119370,42 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -117946,6 +119450,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -117969,37 +119478,42 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -118044,6 +119558,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -118067,42 +119586,47 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/129.9"
 				},
 				{
 					"source": "Restless Ghosts Reward Pack",
 					"qty": "1",
 					"rarity": "Always"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -118157,6 +119681,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -118291,42 +119820,47 @@
 				{
 					"source": "Chest (Skeklac Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Takla Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/119"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Restless Ghosts Reward Pack",
 					"qty": "1",
 					"rarity": "Always"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
+					"qty": "1",
+					"rarity": "1/13"
 				}
 			],
 			"shops": [],
@@ -118371,6 +119905,11 @@
 					"source": "Chest (Scorned Wilderness)",
 					"qty": "1",
 					"rarity": "1/28.9"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/72.2"
 				}
 			],
 			"shops": [],
@@ -118950,6 +120489,29 @@
 			"weight": null,
 			"power": null,
 			"stats": []
+		},
+		{
+			"slug": "tumbledown-sword-hilt",
+			"name": "Tumbledown Sword Hilt",
+			"wiki": "Tumbledown Sword Hilt",
+			"icon": "Tumbledown Sword Hilt.png",
+			"type": "Vestige",
+			"category": "vestiges",
+			"description": "Perhaps you could learn from it<sup class=\"noprint\">&#91;<span class=\"fact-text\" title=\"no full stop\">sic</span>&#93;</sup>",
+			"extract": "Tumbledown sword hilt is a vestige that unlocks the disgleiried sword from Saer - Elven Crafter's shop.",
+			"recipes": [],
+			"usedIn": [],
+			"drops": [],
+			"shops": [],
+			"unlockedBy": [],
+			"weight": 0,
+			"power": null,
+			"stats": [
+				{
+					"label": "Stack size",
+					"value": "99"
+				}
+			]
 		},
 		{
 			"slug": "tuxedo-patch",
@@ -120306,7 +121868,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "Dropped from the restless dead. Use as a crafting material, or process at a grindstone.",
-			"extract": "Undead bones are drops from enemies in Fellhollow and Dowdun Reach.",
+			"extract": "Undead bones are the remains obtained from killing undead enemies, which give 10 experience inPrayer when buried.\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches and gain 15 cooking experience.\nThe enemies that drop these bones are found in Fellhollow and Dowdun Reach.",
 			"recipes": [],
 			"usedIn": [
 				"bone-bolts",
@@ -120421,6 +121983,16 @@
 					"source": "Skeletal Blightshot",
 					"qty": "2–3",
 					"rarity": "Always"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -120609,6 +122181,16 @@
 					"source": "Zombie Rat",
 					"qty": "1",
 					"rarity": "Always"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -122170,7 +123752,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "Remains of a demonic creature. A crafting material used to make demonic oil.",
-			"extract": "Vile ashes are a processed material required for making demonic oil and giant krill bait.",
+			"extract": "Vile ashes are remains of enemies, used in the Prayer skill. They can be scattered for 10xp in Prayer, or offered at an altar which enhances the experience rewarded.\nThe ashes are required for making demonic oil and giant krill bait.",
 			"recipes": [],
 			"usedIn": [
 				"demonic-oil",
@@ -123138,6 +124720,76 @@
 					"rarity": "10/100"
 				},
 				{
+					"source": "Chest (Skeklac Kara)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Takla Kara)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Chaktan Kara)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Kletterbuja Kara)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Vertentis Kara)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Vertentis Kara)",
+					"qty": "10–20",
+					"rarity": "1/32"
+				},
+				{
+					"source": "Chest (Crasorak Kara)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Crasorak Kara)",
+					"qty": "10–20",
+					"rarity": "1/32"
+				},
+				{
+					"source": "Chest (Thishepen Kara)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Thishepen Kara)",
+					"qty": "10–20",
+					"rarity": "1/32"
+				},
+				{
+					"source": "Chest (Brynmoor)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Brynmoor)",
+					"qty": "10–20",
+					"rarity": "1/40"
+				},
+				{
+					"source": "Chest (Stormtouched Highlands)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
+					"source": "Chest (Bloodblight Swamp)",
+					"qty": "10–20",
+					"rarity": "1/8"
+				},
+				{
 					"source": "Zogre Pack",
 					"qty": "15–30",
 					"rarity": "50/100"
@@ -123255,7 +124907,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "10–20",
-					"rarity": "1/8"
+					"rarity": "12.5/100"
 				}
 			],
 			"shops": [],
@@ -123421,6 +125073,11 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–4",
 					"rarity": "1.8/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/11.1"
 				}
 			],
 			"shops": [],
@@ -123468,6 +125125,11 @@
 					"source": "Watermelon (Farming)",
 					"qty": "1",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "3–6",
+					"rarity": "1/6.3"
 				}
 			],
 			"shops": [],
@@ -123533,52 +125195,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -123644,7 +125306,58 @@
 				}
 			],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Chest (Chaktan Kara)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Kletterbuja Kara)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Vertentis Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Crasorak Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Thishepen Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Brynmoor)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Stormtouched Highlands)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Bloodblight Swamp)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Whispering Swamp)",
+					"qty": "1",
+					"rarity": "1/260"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 1,
@@ -123712,52 +125425,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -123827,52 +125540,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -123942,52 +125655,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -124057,52 +125770,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -124168,7 +125881,58 @@
 				}
 			],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Chest (Chaktan Kara)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Kletterbuja Kara)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Vertentis Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Crasorak Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Thishepen Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Brynmoor)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Stormtouched Highlands)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Bloodblight Swamp)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Whispering Swamp)",
+					"qty": "1",
+					"rarity": "1/260"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 1,
@@ -124232,7 +125996,58 @@
 				}
 			],
 			"usedIn": [],
-			"drops": [],
+			"drops": [
+				{
+					"source": "Chest (Chaktan Kara)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Kletterbuja Kara)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Vertentis Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Crasorak Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Thishepen Kara)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Brynmoor)",
+					"qty": "1",
+					"rarity": "1/130"
+				},
+				{
+					"source": "Chest (Stormtouched Highlands)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/86.7"
+				},
+				{
+					"source": "Chest (Bloodblight Swamp)",
+					"qty": "1",
+					"rarity": "1/260"
+				},
+				{
+					"source": "Chest (Whispering Swamp)",
+					"qty": "1",
+					"rarity": "1/260"
+				}
+			],
 			"shops": [],
 			"unlockedBy": [],
 			"weight": 1,
@@ -124300,52 +126115,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -124479,52 +126294,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -124594,52 +126409,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -124673,56 +126488,6 @@
 					"source": "Garou Pack",
 					"qty": "1",
 					"rarity": "10/100"
-				},
-				{
-					"source": "Chest (Chaktan Kara)",
-					"qty": "1",
-					"rarity": "1/100"
-				},
-				{
-					"source": "Chest (Kletterbuja Kara)",
-					"qty": "1",
-					"rarity": "1/100"
-				},
-				{
-					"source": "Chest (Vertentis Kara)",
-					"qty": "1",
-					"rarity": "1/33.3"
-				},
-				{
-					"source": "Chest (Crasorak Kara)",
-					"qty": "1",
-					"rarity": "1/33.3"
-				},
-				{
-					"source": "Chest (Thishepen Kara)",
-					"qty": "1",
-					"rarity": "1/33.3"
-				},
-				{
-					"source": "Chest (Brynmoor)",
-					"qty": "1",
-					"rarity": "1/50"
-				},
-				{
-					"source": "Chest (Stormtouched Highlands)",
-					"qty": "1",
-					"rarity": "1/100"
-				},
-				{
-					"source": "Chest (Fractured Plains)",
-					"qty": "1",
-					"rarity": "1/100"
-				},
-				{
-					"source": "Chest (Bloodblight Swamp)",
-					"qty": "1",
-					"rarity": "1/100"
-				},
-				{
-					"source": "Chest (Whispering Swamp)",
-					"qty": "1",
-					"rarity": "1/100"
 				}
 			],
 			"shops": [],
@@ -124788,52 +126553,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/91.3"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/137"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/274"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -124903,52 +126668,52 @@
 				{
 					"source": "Chest (Chaktan Kara)",
 					"qty": "1",
-					"rarity": "1/20"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Kletterbuja Kara)",
 					"qty": "1",
-					"rarity": "1/20"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Vertentis Kara)",
 					"qty": "1",
-					"rarity": "1/6.7"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Crasorak Kara)",
 					"qty": "1",
-					"rarity": "1/6.7"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Thishepen Kara)",
 					"qty": "1",
-					"rarity": "1/6.7"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Brynmoor)",
 					"qty": "1",
-					"rarity": "1/10"
+					"rarity": "1/130"
 				},
 				{
 					"source": "Chest (Stormtouched Highlands)",
 					"qty": "1",
-					"rarity": "1/20"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Fractured Plains)",
 					"qty": "1",
-					"rarity": "1/20"
+					"rarity": "1/86.7"
 				},
 				{
 					"source": "Chest (Bloodblight Swamp)",
 					"qty": "1",
-					"rarity": "1/20"
+					"rarity": "1/260"
 				},
 				{
 					"source": "Chest (Whispering Swamp)",
 					"qty": "1",
-					"rarity": "1/20"
+					"rarity": "1/260"
 				}
 			],
 			"shops": [],
@@ -125265,6 +127030,11 @@
 					"source": "Wild Ruby Vine",
 					"qty": "2",
 					"rarity": "1/2"
+				},
+				{
+					"source": "Net Fishing Spot (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "70/100"
 				}
 			],
 			"shops": [],
@@ -125843,7 +127613,27 @@
 			"usedIn": [],
 			"drops": [
 				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
 					"source": "Buried Treasure (Brynmoor)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "1/40"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
 					"qty": "1",
 					"rarity": "1/100"
 				}
@@ -126108,16 +127898,8 @@
 				"staff-of-light",
 				"super-antifire-potion",
 				"super-antipoison-potion",
-				"super-focused-agility-potion",
-				"super-focused-attack-potion",
-				"super-focused-construction-potion",
-				"super-focused-cooking-potion",
-				"super-focused-farming-potion",
-				"super-focused-fishing-potion",
 				"super-focused-mining-potion",
 				"super-focused-prayer-potion",
-				"super-focused-runecrafting-potion",
-				"super-focused-woodcutting-potion",
 				"wild-anima-decoration",
 				"wizard-hat",
 				"wizard-robe-legs",
@@ -127449,6 +129231,16 @@
 					"source": "Rotsworn Reanimator",
 					"qty": "2–3",
 					"rarity": "Always"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–3",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1–3",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -127934,7 +129726,7 @@
 			"type": null,
 			"category": "materials",
 			"description": "",
-			"extract": "Wooden altar is a buildable facility used in the Prayer skill. The building unlocks at level 5 Prayer.",
+			"extract": "The wooden altar is a buildable Prayer altar that allows players to offer remains to gain experience in Prayer, with a 100% (1x) increase compared to bury/scatter base xp. It also allows prayer points to be recharged.\nThe altar is unlocked withWooden Altar at level 5 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Wooden Altar",
@@ -128739,6 +130531,16 @@
 					"source": "Chest (Dowdun Reach)",
 					"qty": "2–4",
 					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/19"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "2–4",
+					"rarity": "1/26.4"
 				}
 			],
 			"shops": [],
@@ -129079,7 +130881,27 @@
 			"usedIn": [],
 			"drops": [
 				{
+					"source": "Chest (Fractured Plains)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
 					"source": "Buried Treasure (Brynmoor)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Chest (Scorned Wilderness)",
+					"qty": "1",
+					"rarity": "1/40"
+				},
+				{
+					"source": "Chest (Fellhollow)",
+					"qty": "1",
+					"rarity": "1/100"
+				},
+				{
+					"source": "Buried Treasure (X Marks the Spot)",
 					"qty": "1",
 					"rarity": "1/100"
 				}
