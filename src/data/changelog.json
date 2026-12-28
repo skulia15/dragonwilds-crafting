@@ -1,5 +1,30 @@
 [
 	{
+		"date": "2026-12-28",
+		"added": [],
+		"removed": [
+			"Gold Guthix"
+		],
+		"changed": [
+			{
+				"slug": "god-statue-guthix",
+				"name": "God Statue - Guthix"
+			},
+			{
+				"slug": "infinity-robe-body",
+				"name": "Infinity Robe Body"
+			},
+			{
+				"slug": "infinity-robe-hat",
+				"name": "Infinity Robe Hat"
+			},
+			{
+				"slug": "infinity-robe-legs",
+				"name": "Infinity Robe Legs"
+			}
+		]
+	},
+	{
 		"date": "2026-12-21",
 		"added": [
 			{

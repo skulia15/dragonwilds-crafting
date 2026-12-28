@@ -1,5 +1,5 @@
 {
-	"fetchedAt": "2026-12-21T15:25:17.585Z",
+	"fetchedAt": "2026-12-28T16:42:09.910Z",
 	"categories": [
 		{
 			"slug": "weapons",
@@ -58,7 +58,7 @@
 		{
 			"slug": "materials",
 			"name": "Materials",
-			"count": 488,
+			"count": 487,
 			"craftable": 100
 		},
 		{
@@ -3056,7 +3056,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 60,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3079,7 +3085,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3102,7 +3114,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3125,7 +3143,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3148,7 +3172,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3205,7 +3235,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3251,7 +3287,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3274,7 +3316,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3384,7 +3432,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 60,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -3590,18 +3644,8 @@
 			"drops": [
 				{
 					"source": "Abyssal Demon",
-					"qty": "3",
+					"qty": "3–5",
 					"rarity": "Always"
-				},
-				{
-					"source": "Abyssal Demon",
-					"qty": "3",
-					"rarity": "75/100"
-				},
-				{
-					"source": "Abyssal Demon",
-					"qty": "3",
-					"rarity": "25/100"
 				}
 			],
 			"shops": [],
@@ -3717,7 +3761,7 @@
 				{
 					"source": "Abyssal Demon",
 					"qty": "1",
-					"rarity": "45/100"
+					"rarity": "1/2.2"
 				}
 			],
 			"shops": [],
@@ -6683,7 +6727,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "12.5/100"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Scorned Wilderness)",
@@ -7269,7 +7313,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -7292,7 +7342,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -8330,7 +8386,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "3–6",
-					"rarity": "20/100"
+					"rarity": "1/5.6"
 				},
 				{
 					"source": "Chest (Fellhollow)",
@@ -9940,7 +9996,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A richly scented incense stick made from potent herbs, offering an even more powerful burn.",
-			"extract": "Aromatic incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.\nAromatic incense sticks are also used in the secondary quest Restoring Balance.",
+			"extract": "Aromatic incense sticks are a processed material created at a crafting table. They are used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is unlocked withIncense Burner at level 26 Prayer.\nAromatic incense sticks are also used in the secondary quest Restoring Balance.",
 			"recipes": [
 				{
 					"outputLabel": "Aromatic Incense Sticks",
@@ -9991,7 +10047,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A refined oil used as fuel in Incense Burners. Burns very slowly and massively increases experience gained.",
-			"extract": "Aromatic oil is a burnable oil used in the gilded oil burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is also used in the secondary quest Restoring Balance.",
+			"extract": "Aromatic oil is a burnable oil used in the gilded oil burner to boost experience in Prayer when sacrificing remains at a prayer altar. Players can unlock the ability to make this item by unlockingGilded Oil Burner at Prayer level 52.\nIt is also used in the secondary quest Restoring Balance.",
 			"recipes": [
 				{
 					"outputLabel": "Aromatic Oil",
@@ -10145,7 +10201,7 @@
 			"icon": "Ascension Core (Power Level 4).png",
 			"type": "Basic Material",
 			"category": "materials",
-			"description": "Used to upgrade Masterwork Weapons and Vestiges from a lower Power level to Power Level 4.",
+			"description": "",
 			"extract": "Ascension cores are items used and crafted in the mystic forge to ascend certain equipment from their base power level to the next tier. They are made by combining ascension shards or by collecting them as rewards for completing Nightmare Crucible instances in Umbral Sands. For most cores, players can gain core shards by killing mini-bosses (such as black dragons, green dragons, and blue dragons) or region bosses like Velgar.\nThe only core that cannot be crafted thus far is the power level 7 ascension core, which can only be acquired by completing the Nightmare Crucible.",
 			"recipes": [
 				{
@@ -10286,9 +10342,9 @@
 					],
 					"materials": [
 						{
-							"label": "Ascension Shard (Power Level 7)",
+							"label": "Ascension Shard (Power Level 8)",
 							"qty": 99,
-							"icon": "Ascension Shard (Power Level 7).png",
+							"icon": "Ascension Shard (Power Level 8).png",
 							"slug": "ascension-shard"
 						},
 						{
@@ -10377,7 +10433,7 @@
 				{
 					"source": "Zogre",
 					"qty": "12–19",
-					"rarity": "20/100"
+					"rarity": "1/5"
 				},
 				{
 					"source": "Blue Dragon",
@@ -10392,7 +10448,7 @@
 				{
 					"source": "Ulgo the Zogre",
 					"qty": "12–19",
-					"rarity": "20/100"
+					"rarity": "1/5"
 				},
 				{
 					"source": "Reward Pack: Dowdun Reach Gold",
@@ -10415,14 +10471,9 @@
 					"rarity": "1/20"
 				},
 				{
-					"source": "Reward Pack: Umbral Sands Gold",
-					"qty": "1–2",
-					"rarity": "1/20"
-				},
-				{
-					"source": "Reward Pack: Umbral Sands Silver",
-					"qty": "1–2",
-					"rarity": "1/20"
+					"source": "Chest (Scorned Wilderness)",
+					"qty": "8–12",
+					"rarity": "1/13.33"
 				}
 			],
 			"shops": [],
@@ -10997,7 +11048,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "12–24",
-					"rarity": "20/100"
+					"rarity": "1/5.6"
 				},
 				{
 					"source": "Ash Sapling",
@@ -11718,7 +11769,7 @@
 				{
 					"source": "Zamorakian Mage Pack",
 					"qty": "15–20",
-					"rarity": "10/100"
+					"rarity": "1/10"
 				},
 				{
 					"source": "Chest (Umbral Sands)",
@@ -11783,7 +11834,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "12.5/100"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Scorned Wilderness)",
@@ -12886,7 +12937,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -13783,6 +13840,11 @@
 				{
 					"source": "Zogre",
 					"qty": "2–4",
+					"rarity": "Always"
+				},
+				{
+					"source": "Ulgo the Zogre",
+					"qty": "3–5",
 					"rarity": "Always"
 				}
 			],
@@ -15165,7 +15227,7 @@
 				{
 					"source": "Zamorakian Mage Pack",
 					"qty": "1–2",
-					"rarity": "10/100"
+					"rarity": "1/10"
 				},
 				{
 					"source": "Metal Salvage",
@@ -18099,6 +18161,11 @@
 				},
 				{
 					"source": "Summoner Flament",
+					"qty": "1",
+					"rarity": "Always"
+				},
+				{
+					"source": "Goat",
 					"qty": "1",
 					"rarity": "Always"
 				},
@@ -26997,7 +27064,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -27276,7 +27349,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "3–6",
-					"rarity": "20/100"
+					"rarity": "1/5.6"
 				},
 				{
 					"source": "Chest (Fellhollow)",
@@ -32901,8 +32974,18 @@
 			],
 			"drops": [
 				{
+					"source": "Abyssal Demon",
+					"qty": "5–7",
+					"rarity": "Always"
+				},
+				{
 					"source": "Garou Thane",
 					"qty": "Unknown",
+					"rarity": "Always"
+				},
+				{
+					"source": "Chinchompa",
+					"qty": "1",
 					"rarity": "Always"
 				},
 				{
@@ -32912,7 +32995,7 @@
 				},
 				{
 					"source": "Black Dragon",
-					"qty": "12–15",
+					"qty": "7–9",
 					"rarity": "Always"
 				},
 				{
@@ -35470,7 +35553,7 @@
 				},
 				{
 					"source": "Black Dragon",
-					"qty": "6–12",
+					"qty": "5–8",
 					"rarity": "Always"
 				},
 				{
@@ -35508,7 +35591,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "Large, sturdy bones from a mighty dragon.",
-			"extract": "Dragon Bones are the remains obtained from killing dragons, which give 30 experience inPrayer when buried.\nPlayers may also use Bones to Peaches spell to turn normal bones into Peaches. However, when Bones to Peaches is cast on dragon bones, the player receives 15 cooking experience and no peaches in return.",
+			"extract": "Dragon Bones are the remains obtained from killing dragons, which give 30 experience inPrayer when buried.\nPlayers may also use the Bones to Peaches spell to turn normal bones into Peaches. However, when Bones to Peaches is cast on dragon bones, the player receives 15 cooking experience and no peaches in return.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -36002,7 +36085,7 @@
 				},
 				{
 					"source": "Black Dragon",
-					"qty": "6–12",
+					"qty": "3–5",
 					"rarity": "Always"
 				},
 				{
@@ -38548,7 +38631,7 @@
 				{
 					"source": "Zamorakian Mage Pack",
 					"qty": "15–20",
-					"rarity": "5/100"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Chest (Umbral Sands)",
@@ -38638,7 +38721,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "12.5/100"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Scorned Wilderness)",
@@ -38998,7 +39081,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A refined incense stick made from fragrant herbs, burning longer and more effectively than the basic variety.",
-			"extract": "Elegant incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.",
+			"extract": "Elegant incense sticks  are a processed material created at a crafting table. They are used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is unlocked withIncense Burner at level 26 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Elegant Incense Sticks",
@@ -39052,7 +39135,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A fragrant oil used as fuel in Incense Burners. Burns even more slowly than incense sticks and moderately increases experience.",
-			"extract": "Elegant oil is a burnable oil used in the gilded oil burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is also used in the secondary quest Restoring Balance.",
+			"extract": "Elegant oil is a burnable oil used in the gilded oil burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is also used in the secondary quest Restoring Balance. Players can unlock the ability to make this item by unlockingGilded Oil Burner at Prayer level 52.",
 			"recipes": [
 				{
 					"outputLabel": "Elegant Oil",
@@ -40064,7 +40147,17 @@
 			"usedIn": [],
 			"drops": [
 				{
+					"source": "Abyssal Demon",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
 					"source": "Hellhound",
+					"qty": "1",
+					"rarity": "1/33.4"
+				},
+				{
+					"source": "Lesser Demon",
 					"qty": "1",
 					"rarity": "1/33.4"
 				},
@@ -40158,7 +40251,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "A rare ensouled bone from a Garou, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
-			"extract": "Ensouled garou bones are associated with the Prayer skill, and are dropped by garous. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.",
+			"extract": "Ensouled garou bones are associated with the Prayer skill, and are dropped by garous. They must be used at the Dark Altar in order to summon the creature and kill it for 250 Prayer XP.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -40187,7 +40280,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "A rare ensouled bone from a Goblin, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
-			"extract": "Ensouled goblin bones are associated with the Prayer skill, and are dropped by goblins. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.",
+			"extract": "Ensouled goblin bones are associated with the Prayer skill, and are dropped by goblins. They must be used at the Dark Altar in order to summon the creature and kill it for 210 Prayer XP.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
@@ -40344,7 +40437,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "A rare ensouled bone from a Rat, the bone seems to have a surplus of anima. If taken to The Dark Altar it could be reanimated.",
-			"extract": "Ensouled rat king bones are associated with the Prayer skill, and are dropped by garous. They must be used at the Dark Altar in order to summon the creature and kill it for Prayer XP.",
+			"extract": "Ensouled rat king bones are associated with the Prayer skill, and are dropped by garous. They must be used at the Dark Altar in order to summon the creature and kill it for 200 Prayer XP.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
@@ -40518,6 +40611,11 @@
 			"drops": [
 				{
 					"source": "Zogre",
+					"qty": "1",
+					"rarity": "1/33"
+				},
+				{
+					"source": "Ulgo the Zogre",
 					"qty": "1",
 					"rarity": "1/33"
 				}
@@ -40811,7 +40909,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "20/100"
+					"rarity": "1/50"
 				}
 			],
 			"shops": [],
@@ -40840,7 +40938,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "20/100"
+					"rarity": "1/50"
 				}
 			],
 			"shops": [],
@@ -40869,7 +40967,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "20/100"
+					"rarity": "1/50"
 				}
 			],
 			"shops": [],
@@ -40898,7 +40996,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "20/100"
+					"rarity": "1/50"
 				}
 			],
 			"shops": [],
@@ -40927,7 +41025,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "20/100"
+					"rarity": "1/50"
 				}
 			],
 			"shops": [],
@@ -40982,7 +41080,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -42695,7 +42799,7 @@
 				{
 					"source": "Zamorakian Mage Pack",
 					"qty": "1",
-					"rarity": "5/100"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Textile Salvage",
@@ -43095,7 +43199,7 @@
 				{
 					"source": "Zamorakian Mage Pack",
 					"qty": "1",
-					"rarity": "5/100"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Chest (Umbral Sands)",
@@ -43195,12 +43299,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "12.5/100"
-				},
-				{
-					"source": "Buried Treasure (Brynmoor)",
-					"qty": "10–20",
-					"rarity": "12.5/100"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Scorned Wilderness)",
@@ -44619,7 +44718,7 @@
 			"type": "Potion",
 			"category": "potions",
 			"description": "PERK: Focused Prayer II<br><br>Grants a 30% XP BOOST for the Prayer Skill",
-			"extract": "Focused Prayer potion grants the perk Focused Prayer II, which provides a 5-minute (300-second) +30% XP boost for the Prayer skill. It is made with Snape Grass, Undead Bone, and Sacred Oil in a brewing cauldron.",
+			"extract": "Focused Prayer potion grants the perk Focused Prayer II, which provides a 5-minute (300-second) +30% XP boost for the Prayer skill. It is made with Snape Grass, Undead Bone, and Sacred Oil in a brewing cauldron.\nThis is unlocked with the ability to created sacred oil with the unlockSanctifier and Blessed Vessel, at level 14 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Focused Prayer Potion",
@@ -46970,8 +47069,6 @@
 				"desert-robe-legs",
 				"desert-robes",
 				"infinity-robe-body",
-				"infinity-robe-hat",
-				"infinity-robe-legs",
 				"kalphite-carapace-chest",
 				"kalphite-carapace-helmet",
 				"kalphite-carapace-legs",
@@ -48870,13 +48967,13 @@
 							"slug": "granite"
 						},
 						{
-							"label": "Gold Guthix",
+							"label": "Gold Leaf",
 							"qty": 5,
-							"icon": "Gold Guthix.png",
-							"slug": "gold-guthix"
+							"icon": "Gold Leaf.png",
+							"slug": "gold-leaf"
 						}
 					],
-					"id": "487e705bee",
+					"id": "1a9b50b3df",
 					"station": {
 						"name": "Build Menu",
 						"slug": null
@@ -49300,26 +49397,6 @@
 			"stats": []
 		},
 		{
-			"slug": "gold-guthix",
-			"name": "Gold Guthix",
-			"wiki": "Gold Guthix",
-			"icon": "Gold Guthix.png",
-			"type": null,
-			"category": "materials",
-			"description": "",
-			"extract": "",
-			"recipes": [],
-			"usedIn": [
-				"god-statue-guthix"
-			],
-			"drops": [],
-			"shops": [],
-			"unlockedBy": [],
-			"weight": null,
-			"power": null,
-			"stats": []
-		},
-		{
 			"slug": "gold-leaf",
 			"name": "Gold Leaf",
 			"wiki": "Gold Leaf",
@@ -49370,6 +49447,7 @@
 				"gilded-saradomin-altar",
 				"gilded-unholy-sanctifier",
 				"gilded-zamorak-altar",
+				"god-statue-guthix",
 				"god-statue-saradomin",
 				"god-statue-zamorak",
 				"gold-bar",
@@ -52948,7 +53026,6 @@
 				"desert-robe-legs",
 				"desert-robes",
 				"imbuing-barrel",
-				"infinity-robe-body",
 				"infinity-robe-hat",
 				"infinity-robe-legs",
 				"kalphite-carapace-chest",
@@ -53559,12 +53636,7 @@
 				{
 					"source": "Abyssal Demon",
 					"qty": "5",
-					"rarity": "75/100"
-				},
-				{
-					"source": "Abyssal Demon",
-					"qty": "5",
-					"rarity": "25/100"
+					"rarity": "1/2"
 				},
 				{
 					"source": "Zogre",
@@ -53907,7 +53979,7 @@
 				{
 					"source": "Zamorakian Mage Pack",
 					"qty": "1–2",
-					"rarity": "10/100"
+					"rarity": "1/10"
 				},
 				{
 					"source": "Leather Salvage",
@@ -55799,7 +55871,7 @@
 			"type": "Processed Material",
 			"category": "materials",
 			"description": "A smelly incense stick made from herbs. Burns very quickly and slightly increases experience from offerings.",
-			"extract": "Incense sticks are a processed material used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar.\nThis version of incense sticks are the lowest tier, followed by elegant incense sticks and aromatic incense sticks as the highest tier.",
+			"extract": "Incense sticks  are a processed material created at a crafting table. They are used in the incense burner to boost experience in Prayer when sacrificing remains at a prayer altar. It is unlocked withIncense Burner at level 26 Prayer.\nThis version of incense sticks are the lowest tier, followed by elegant incense sticks and aromatic incense sticks as the highest tier.",
 			"recipes": [
 				{
 					"outputLabel": "Incense Sticks",
@@ -56114,19 +56186,13 @@
 							"slug": "refined-obsidian"
 						},
 						{
-							"label": "Gypsum Wax",
-							"qty": 3,
-							"icon": "Gypsum Wax.png",
-							"slug": "gypsum-wax"
-						},
-						{
 							"label": "Garou Weave",
-							"qty": 6,
+							"qty": 12,
 							"icon": "Garou Weave.png",
 							"slug": "garou-weave"
 						}
 					],
-					"id": "93278349ea",
+					"id": "9d085ef348",
 					"station": {
 						"name": "Armour Bench",
 						"slug": "armour-bench"
@@ -56217,18 +56283,12 @@
 						},
 						{
 							"label": "Gypsum Wax",
-							"qty": 1,
+							"qty": 2,
 							"icon": "Gypsum Wax.png",
 							"slug": "gypsum-wax"
-						},
-						{
-							"label": "Garou Weave",
-							"qty": 2,
-							"icon": "Garou Weave.png",
-							"slug": "garou-weave"
 						}
 					],
-					"id": "91082478bd",
+					"id": "50b8f65aef",
 					"station": {
 						"name": "Armour Bench",
 						"slug": "armour-bench"
@@ -56321,18 +56381,12 @@
 						},
 						{
 							"label": "Gypsum Wax",
-							"qty": 2,
+							"qty": 4,
 							"icon": "Gypsum Wax.png",
 							"slug": "gypsum-wax"
-						},
-						{
-							"label": "Garou Weave",
-							"qty": 4,
-							"icon": "Garou Weave.png",
-							"slug": "garou-weave"
 						}
 					],
-					"id": "66fa641f70",
+					"id": "a9a0763320",
 					"station": {
 						"name": "Armour Bench",
 						"slug": "armour-bench"
@@ -61531,7 +61585,7 @@
 				{
 					"source": "Zamorakian Mage Pack",
 					"qty": "1",
-					"rarity": "5/100"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Chest (Umbral Sands)",
@@ -61571,7 +61625,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "12.5/100"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Scorned Wilderness)",
@@ -63044,7 +63098,7 @@
 			"type": "Potion",
 			"category": "potions",
 			"description": "PERK: Focused Prayer<br><br>Grants a 15% XP BOOST for the Prayer Skill",
-			"extract": "Lesser Focused Prayer potion grants the perk Focused Prayer, which provides a 10-minute (600-second) +15% XP boost for the Prayer skill. It is made with snapdragon, bones, and holy water in a brewing cauldron.",
+			"extract": "Lesser Focused Prayer potion grants the perk Focused Prayer, which provides a 10-minute (600-second) +15% XP boost for the Prayer skill. It is made with snapdragon, bones, and holy water in a brewing cauldron.\nThis is indirectly unlocked with the ability to created holy water with the unlockSanctifier and Blessed Vessel, at level 14 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Lesser Focused Prayer Potion",
@@ -66292,15 +66346,12 @@
 			"type": "Magic Weapon",
 			"category": "weapons",
 			"description": "A magical staff fashioned for a master of the mystic arts. It radiates with power.",
-			"extract": "The Master's staff is a power level 7 two-handed staff that can be crafted at a mystic forge.",
+			"extract": "The Master's staff is a power level 7 two-handed staff that can be crafted at a mystic forge after gaining Yew Logs.",
 			"recipes": [
 				{
 					"outputLabel": "Master's Staff",
 					"outputQty": 1,
-					"requires": {
-						"label": "Ornate Golden Scarab",
-						"slug": "ornate-golden-scarab"
-					},
+					"requires": null,
 					"skills": [
 						{
 							"name": "Artisan",
@@ -66367,7 +66418,7 @@
 				},
 				{
 					"label": "Durability",
-					"value": "1300"
+					"value": "1,300"
 				},
 				{
 					"label": "Special action",
@@ -72572,12 +72623,7 @@
 				{
 					"source": "Abyssal Demon",
 					"qty": "3",
-					"rarity": "75/100"
-				},
-				{
-					"source": "Abyssal Demon",
-					"qty": "3",
-					"rarity": "25/100"
+					"rarity": "1/2"
 				}
 			],
 			"shops": [],
@@ -73781,7 +73827,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "1",
-					"rarity": "1/303"
+					"rarity": "1/67.3"
 				},
 				{
 					"source": "Buried Treasure (X Marks the Spot)",
@@ -73869,7 +73915,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "1",
-					"rarity": "1/303"
+					"rarity": "1/67.3"
 				},
 				{
 					"source": "Buried Treasure (X Marks the Spot)",
@@ -73896,7 +73942,7 @@
 			"type": "Basic Item",
 			"category": "materials",
 			"description": "A carpet, woven from enchanted thread. Summon it to carry you across the desert. Unlike terrorbirds, the carpet will glide smoothly across the desert, showing you a whole new world of sandy sights.",
-			"extract": "",
+			"extract": "The magic carpet is the second mount unlocked during the game's progression, following the terrorbird. It is obtained by completing a specific portion of Icthlarin's Little Helper, the primary quest line for the Umbral Sands region.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
@@ -74123,7 +74169,7 @@
 				{
 					"source": "Chest (Fellhollow)",
 					"qty": "1",
-					"rarity": "1/294.1"
+					"rarity": "1/65.4"
 				},
 				{
 					"source": "Buried Treasure (X Marks the Spot)",
@@ -75567,7 +75613,7 @@
 				{
 					"source": "Zamorakian Mage Pack",
 					"qty": "1",
-					"rarity": "5/100"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Chest (Umbral Sands)",
@@ -75582,7 +75628,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "12.5/100"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Scorned Wilderness)",
@@ -76102,7 +76148,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -76125,7 +76177,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -79627,7 +79685,7 @@
 			"type": "Magic Weapon",
 			"category": "weapons",
 			"description": "This ancient and powerful weapon lets the wielder channel its sovereign authority into mind-controlling powers.",
-			"extract": "The pharaoh's sceptre is a power level 7 staff that can be crafted at a mystic forge. The recipe is learned after completing the quest Contact!. It can be ascended at the mystic forge using ascension cores.\nIts special effect is Royal Mandate: While holding the Sceptre, the wielder is able to use the Confuse spell without consuming runes. Its special action is Sworn Servant: This summons Buddy, a friendly kalphite to attack and distract enemies in combat. Buddy can be used for up to 3 minutes as long as it is still alive, and will take another five minutes for it to respawn when recasting the sceptre's special action. However, due to Hollow Vessel, while Buddy is active, the wielder regains stamina much slower (90% slower than normal). Fighting while Buddy is out can be dangerous due to the lack of stamina regen.\n\nBug: There is currently a bug where Buddy will not respawn, or spawn in a online world.",
+			"extract": "The pharaoh's sceptre is a power level 7 staff that can be crafted at a mystic forge. The recipe is learned after completing the quest Contact!. It can be ascended at the mystic forge using ascension cores.\nIts special effect is Royal Mandate: While holding the Sceptre, the wielder can use the Confuse spell without consuming runes. Its special action is Sworn Servant: This summons Buddy, a friendly kalphite, to attack and distract enemies in combat. Buddy can be used for up to 3 minutes as long as it is still alive, and it will take another five minutes to respawn when recasting the sceptre's special action. However, due to Hollow Vessel, while Buddy is active, the wielder regains stamina much slower (90% slower than normal). Fighting while Buddy is out can be dangerous due to the lack of stamina regen.",
 			"recipes": [
 				{
 					"outputLabel": "Pharaoh's Sceptre",
@@ -81027,7 +81085,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "11/100"
+					"rarity": "1/9.1"
 				}
 			],
 			"shops": [],
@@ -81282,7 +81340,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "11/100"
+					"rarity": "1/9.1"
 				}
 			],
 			"shops": [],
@@ -83303,7 +83361,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "11/100"
+					"rarity": "1/9.1"
 				}
 			],
 			"shops": [],
@@ -83846,7 +83904,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "11/100"
+					"rarity": "1/9.1"
 				}
 			],
 			"shops": [],
@@ -84816,7 +84874,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "11/100"
+					"rarity": "1/9.1"
 				}
 			],
 			"shops": [],
@@ -85011,7 +85069,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "11/100"
+					"rarity": "1/9.1"
 				}
 			],
 			"shops": [],
@@ -85478,7 +85536,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "12/100"
+					"rarity": "1/8.3"
 				}
 			],
 			"shops": [],
@@ -85552,7 +85610,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "11/100"
+					"rarity": "1/9.1"
 				}
 			],
 			"shops": [],
@@ -85626,7 +85684,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "11/100"
+					"rarity": "1/9.1"
 				}
 			],
 			"shops": [],
@@ -91980,7 +92038,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "5/100"
+					"rarity": "1/20"
 				},
 				{
 					"source": "Chest (Scorned Wilderness)",
@@ -94586,7 +94644,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -95838,7 +95902,7 @@
 			"type": "Bolt",
 			"category": "materials",
 			"description": "Carefully forged rune crossbow bolts that hit hard and fly true.",
-			"extract": "The rune bolts are a power level 8 ammunition crafted at a fletching bench. Despite being power level 8, these bolts deal the same damage as adamant bolts.",
+			"extract": "The rune bolts are a power level 8 ammunition crafted at a fletching bench.",
 			"recipes": [
 				{
 					"outputLabel": "Rune Bolt",
@@ -96318,8 +96382,8 @@
 				},
 				{
 					"source": "Zamorakian Mage Pack",
-					"qty": "1–2",
-					"rarity": "15/100"
+					"qty": "3–6",
+					"rarity": "1/6.7"
 				},
 				{
 					"source": "Vault Pyroclast",
@@ -100477,12 +100541,7 @@
 				{
 					"source": "Zogre",
 					"qty": "1",
-					"rarity": "Rare"
-				},
-				{
-					"source": "Ulgo the Zogre",
-					"qty": "1",
-					"rarity": "Rare"
+					"rarity": "1/10"
 				}
 			],
 			"shops": [],
@@ -100638,7 +100697,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -105756,7 +105821,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "2–4",
-					"rarity": "20/100"
+					"rarity": "1/5.6"
 				},
 				{
 					"source": "Chest (Fellhollow)",
@@ -112676,7 +112741,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "1",
-					"rarity": "94/100"
+					"rarity": "1/1.1"
 				},
 				{
 					"source": "Buried Treasure (Brynmoor)",
@@ -112686,7 +112751,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "12–24",
-					"rarity": "20/100"
+					"rarity": "1/5.6"
 				},
 				{
 					"source": "Chest (Fellhollow)",
@@ -113791,7 +113856,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 60,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -114548,7 +114619,7 @@
 			"type": "Potion",
 			"category": "potions",
 			"description": "PERK: Antifire<br><br>NEGATES and grants RESISTANCE to FIRE effects",
-			"extract": "Super Antifire potion grants the perk Antifire, which removes Burning stacks and grants 33% resistance from Burning buildup for 600 seconds (10 minutes). It is made by using an Antifire potion in an imbuing barrel.",
+			"extract": "Super Antifire potion grants the perk Antifire, which removes Burning stacks and grants 33% resistance from Burning buildup for 600 seconds (10 minutes). It is made by using an Antifire potion in an imbuing barrel, which uses wild anima as fuel.",
 			"recipes": [
 				{
 					"outputLabel": "Super Antifire Potion",
@@ -114612,7 +114683,7 @@
 			"type": "Potion",
 			"category": "potions",
 			"description": "PERK: Antipoison II<br><br>NEGATES and grants RESISTENCE to POISON effects",
-			"extract": "Super Antipoison potion grants the perk Antipoison II, which negates and grants resistance to Poison for 10 minutes (600 seconds).",
+			"extract": "Super Antipoison potion grants the perk Antipoison II, which negates and grants resistance to Poison for 10 minutes (600 seconds). It is made by using a Antipoison Potion in an imbuing barrel, which required wild anima as fuel.",
 			"recipes": [
 				{
 					"outputLabel": "Super Antipoison Potion",
@@ -115517,7 +115588,7 @@
 			"type": "Potion",
 			"category": "potions",
 			"description": "PERK: Focused Prayer II<br><br>Grants a 30% XP BOOST for the PRAYER Skill",
-			"extract": "Super Focused Prayer potion grants the perk Focused Prayer II, which provides a 10-minute (600-second) +30% XP boost for the Prayer skill. It is made by using a Focused Prayer potion in an imbuing barrel.",
+			"extract": "Super Focused Prayer potion grants the perk Focused Prayer II, which provides a 10-minute (600-second) +30% XP boost for the Prayer skill. It is made by using a Focused Prayer potion in an imbuing barrel.\nThis is unlocked with the ability to created sacred oil with the unlockSanctifier and Blessed Vessel, at level 14 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Super Focused Prayer Potion",
@@ -115814,6 +115885,11 @@
 				{
 					"source": "Kuldra",
 					"qty": "2–3",
+					"rarity": "Always"
+				},
+				{
+					"source": "Fuzan",
+					"qty": "1",
 					"rarity": "Always"
 				}
 			],
@@ -116201,7 +116277,7 @@
 			"type": "Basic Material",
 			"category": "materials",
 			"description": "It's sticky!",
-			"extract": "Swamp tar is obtained by havresting Swamp Tar (node) from the ground in the Whispering Swamp. It is used inside a kiln to create adhesive, or as a component of Naptha and Chandeliers.",
+			"extract": "Swamp tar is obtained by harvesting Swamp Tar (node) from the ground in the Whispering Swamp. It is used inside a kiln to create adhesive, or as a component of Naptha and Chandeliers.",
 			"recipes": [],
 			"usedIn": [
 				"adhesive",
@@ -117427,7 +117503,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -117520,7 +117602,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 45,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -120502,7 +120590,13 @@
 			"recipes": [],
 			"usedIn": [],
 			"drops": [],
-			"shops": [],
+			"shops": [
+				{
+					"seller": "Saer - Elven Crafter",
+					"cost": 30,
+					"currency": "Harmonised Crystal"
+				}
+			],
 			"unlockedBy": [],
 			"weight": 0,
 			"power": null,
@@ -121310,7 +121404,7 @@
 				},
 				{
 					"label": "Special effect",
-					"value": "Increased DAMAGE to UNSESPECTING targets."
+					"value": "Increased DAMAGE to UNSUSPECTING targets."
 				}
 			]
 		},
@@ -121957,11 +122051,6 @@
 				{
 					"source": "Skeletal Marauder",
 					"qty": "1–2",
-					"rarity": "Always"
-				},
-				{
-					"source": "Ulgo the Zogre",
-					"qty": "4–8",
 					"rarity": "Always"
 				},
 				{
@@ -124897,7 +124986,7 @@
 				{
 					"source": "Buried Treasure (Brynmoor)",
 					"qty": "10–20",
-					"rarity": "12.5/100"
+					"rarity": "1/8"
 				},
 				{
 					"source": "Chest (Scorned Wilderness)",
@@ -126186,7 +126275,7 @@
 			"type": "Potion",
 			"category": "potions",
 			"description": "PERK: Focused Prayer<br><br>Grants a 15% XP BOOST for the PRAYER Skill",
-			"extract": "Weak Focused Prayer potion grants the perk Focused Prayer, which provides a 5-minute (300-second) +15% XP boost for the Prayer skill. It is made with marrentil, small bones, and holy water in a brewing cauldron.",
+			"extract": "Weak Focused Prayer potion grants the perk Focused Prayer, which provides a 5-minute (300-second) +15% XP boost for the Prayer skill. It is made with marrentil, small bones, and holy water in a brewing cauldron.\nThis is indirectly unlocked with the ability to created holy water with the unlockSanctifier and Blessed Vessel, at level 14 Prayer.",
 			"recipes": [
 				{
 					"outputLabel": "Weak Focused Prayer Potion",
@@ -132334,8 +132423,8 @@
 			"icon": "Zamorakian Mage Pack.png",
 			"type": "Container",
 			"category": "packs",
-			"description": "",
-			"extract": "Zamorakian mage pack are a drop from mage of Zamorak and Zamorakian acolyte .",
+			"description": "A sack holding the personal effects of a Zamorakian.",
+			"extract": "Zamorakian mage pack are a drop from mage of Zamorak and Zamorakian acolytes.",
 			"recipes": [],
 			"usedIn": [],
 			"drops": [
